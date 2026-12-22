@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WMT CS handbook</title>
+<meta name="claude:search" content="An internal customer service handbook summarising WeMasterTrade trading rules in English and Vietnamese. Support agents search topics, check package limits in a quick-reference table, calculate a trader's loss levels and reward, copy ready-made English replies and see when to escalate to the Risk Team. Styled like a clean knowledge base with a pastel yellow header and expandable rule cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14110a);--alt:light-dark(#fffcf2,#1c170d);--ink:light-dark(#1a160d,#f2ecdf);--mut:light-dark(#625843,#b9ac8d);--rule:light-dark(#f0e3bd,#3b311d);--teal:#fbe08a;--on:#3a2d00;--tealhi:light-dark(#8a6800,#f3d36b);--lime:#fffaf0;--warn:light-dark(#b93a0c,#ff8a6b);--card:light-dark(#fff,#1e180e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,38px)}h3{font-size:19px}
+a{color:var(--tealhi)}.w{max-width:1240px;margin:0 auto;padding:0 20px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+button,input,select{font:inherit}input,select{font-size:16px}:focus-visible{outline:3px solid #ff6f59;outline-offset:2px}
+.mut{color:var(--mut)}.sm{font-size:14px}.note{font-size:13px;color:var(--mut);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{background:var(--teal);color:var(--on);position:sticky;top:0;z-index:5}
+.top .w{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+.brand{font:700 18px "Inter Tight",sans-serif;color:var(--on);text-decoration:none;margin-right:auto}
+.brand span{color:#7a5500;font-weight:600}
+.lang{color:#fff;background:var(--on);text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:99px;min-height:36px;display:inline-flex;align-items:center}
+.int{font-size:12px;font-weight:600;background:#ff6f59;color:#fff;padding:3px 9px;border-radius:99px}
+.top nav{display:flex;gap:2px;flex-wrap:wrap}
+.top nav a{color:var(--on);text-decoration:none;padding:10px 11px;border-radius:8px;font-size:15px}
+.top nav a:hover{background:#ffffff59}
+@media(max-width:900px){.top nav{display:none}}
+.top .w{row-gap:6px;padding-block:8px}
+</style>
+<header class="top"><div class="w">
+  <a class="brand" href="#top">WeMasterTrade <span>CS handbook</span></a>
+  <span class="int">Internal only</span>
+  <a class="lang" href="vi.html" lang="vi">Tiếng Việt</a>
+  <nav aria-label="Sections">
+    <a href="#ref">Quick reference</a><a href="#payout">Rewards &amp; payout</a><a href="#kb">Knowledge base</a><a href="#escalate">Escalation</a>
+  </nav>
+</div></header>
+
+<style>
+.rules{background:#b42318;color:#fff}
+.rules .w{padding-block:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;align-items:start}
+.rules h2{font-size:20px;margin:2px 0 0;color:#fff;white-space:nowrap}
+.rules ol{margin:0;padding-left:1.2em;display:grid;gap:4px;font-size:16px;line-height:1.45}
+.rules b{color:#ffe08a}
+@media(max-width:700px){.rules .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="rules" role="note" aria-label="Mandatory rules for CS"><div class="w">
+  <h2>Mandatory for CS</h2>
+  <ol>
+    <li>Answer traders <b>strictly by the rules</b>. <b>Never calculate</b> anything for a trader.</li>
+    <li>When a trader asks "is this right?", <b>do not confirm right or wrong</b>. Ask them to check the FAQ.</li>
+    <li>Anything about the market, charts, or that you don't fully understand: <b>ask the Risk Team before replying</b>.</li>
+    <li>If you are not sure, <b>do not reply on your own</b>. Ask the Risk Team first.</li>
+    <li>CS only <b>relays information</b> between the Risk Team and the trader.</li>
+  </ol>
+</div></section>
+<style>
+.hero{background:var(--teal);color:var(--on);padding:36px 0 52px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(32px,5vw,48px);line-height:1.05}
+.hero p{font-size:17px;color:#3d2c00;max-width:36em;margin:.4em 0}
+.search{display:flex;background:#fff;border-radius:12px;padding:6px;margin:22px 0 16px;max-width:560px}
+.search input{flex:1;border:0;padding:10px 12px;background:transparent;color:#14161a;outline:none}
+.search button{border:0;background:var(--on);color:#fff;border-radius:8px;padding:0 18px;min-height:44px;cursor:pointer;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;max-width:560px}
+.chips button{border:1px solid #3a2d0026;background:#ffffffa6;color:var(--on);border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer;font-size:14px}
+.chips button:hover{background:#ffffff99}
+.calc{background:var(--card);color:var(--ink);border-radius:16px;padding:22px;box-shadow:0 20px 50px #0004}
+.tabs{display:flex;gap:6px;margin-bottom:16px;background:var(--alt);padding:4px;border-radius:10px}
+.tabs button{flex:1;border:0;background:transparent;color:var(--ink);min-height:40px;border-radius:8px;cursor:pointer;font-weight:600;font-size:14px}
+.tabs button[aria-selected=true]{background:var(--teal);color:var(--on)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.calc label{display:block;font-size:13px;color:var(--mut);font-weight:500}
+.calc input,.calc select{width:100%;margin-top:4px;padding:10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.out{margin-top:16px;border-top:1px solid var(--rule);padding-top:14px;display:grid;gap:8px}
+.out div{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.out strong{font:700 20px "Inter Tight",sans-serif;color:var(--tealhi);text-align:right}
+.out .big strong{font-size:28px}
+.hero .calc .calcwarn{max-width:none;background:#fde8e6;color:#b42318;font-size:13px;font-weight:600;border-radius:8px;padding:6px 10px;margin:-4px 0 12px}
+.hero .calc .note{color:var(--mut);font-size:13px;margin:12px 0 0}
+</style>
+<section class="hero" id="top"><div class="w">
+  <div>
+    <h1>Answer traders fast, and get the rules right</h1>
+    <p>Trading rules summarised for internal support. Every topic has the rule, the penalty, a reply you can copy, and when to hand over to the Risk Team.</p>
+    <form class="search" id="sf" role="search">
+      <input id="q" type="search" placeholder="Search: pending payout, KYC, scalping, 510Zero…" aria-label="Search the handbook">
+      <button type="submit">Search</button>
+    </form>
+    <div class="chips" aria-label="Common searches">
+      <button type="button" data-q="pending">Payout pending</button><button type="button" data-q="rejected">Payout rejected</button><button type="button" data-q="daily loss">Daily loss breach</button><button type="button" data-q="profit consistency">PC too high</button><button type="button" data-q="interval">Trading interval</button><button type="button" data-q="refund">Refund</button><button type="button" data-q="KYC">KYC</button>
+    </div>
+  </div>
+
+  <div class="calc" aria-label="Account calculator">
+    <h3>Check a trader's numbers</h3>
+    <p class="calcwarn">Internal check only. Never send calculated numbers to a trader.</p>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-t="loss" id="t-loss">Loss levels</button>
+      <button role="tab" aria-selected="false" data-t="rw" id="t-rw">PC &amp; reward</button>
+    </div>
+    <div id="p-loss">
+      <div class="grid2">
+        <label>Initial balance ($)<input id="ib" type="number" value="100000" min="0" inputmode="decimal"></label>
+        <label>Package<select id="pk">
+          <option value="5,10">51010 / 510Zero (5% / 10%)</option>
+          <option value="3,6">Challenge &amp; Funded (3% / 6%)</option>
+          <option value="2,4">NoPC / Customize (2% / 4%)</option>
+        </select></label>
+        <label>Previous-day closing balance ($)<input id="cb" type="number" value="101000" inputmode="decimal"></label>
+        <label>Previous-day closing equity ($)<input id="ce" type="number" value="100500" inputmode="decimal"></label>
+      </div>
+      <div class="out">
+        <div class="big"><span>Today's daily-loss breach level</span><strong id="o-day">–</strong></div>
+        <div><span>Daily loss allowance</span><strong id="o-dl">–</strong></div>
+        <div><span>Max-loss breach level (never moves)</span><strong id="o-max">–</strong></div>
+      </div>
+      <p class="note">Both are checked on live equity. Touching the level counts as a breach.</p>
+    </div>
+    <div id="p-rw" hidden>
+      <div class="grid2">
+        <label>Best single-day profit ($)<input id="bd" type="number" value="1500" inputmode="decimal"></label>
+        <label>Total profit ($)<input id="tp" type="number" value="12000" inputmode="decimal"></label>
+        <label>Payout number<input id="pn" type="number" value="1" min="1" inputmode="numeric"></label>
+        <label>Package<select id="rk">
+          <option value="std">51010 / Customize</option>
+          <option value="zero">510Zero</option>
+          <option value="nopc">NoPC</option>
+          <option value="fund">Challenge Funded</option>
+        </select></label>
+        <label>510Zero market<select id="mk"><option value="6">Most markets (6%)</option><option value="8">Thailand / Indonesia (8%)</option></select></label>
+        <label>Initial balance ($)<input id="rib" type="number" value="100000" inputmode="decimal"></label>
+      </div>
+      <div class="out">
+        <div><span>PC</span><strong id="o-pc">–</strong></div>
+        <div><span>Reward rate</span><strong id="o-rate">–</strong></div>
+        <div class="big"><span>Trader receives</span><strong id="o-amt">–</strong></div>
+      </div>
+      <p class="note" id="o-why">Instant schedule applies to packages bought on or after 26 Nov 2026. Assumes no RC, interval or scalping penalty.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sec{padding:60px 0;border-bottom:1px solid var(--rule)}.sec.alt{background:var(--alt)}
+.lead{font-size:17px;color:var(--mut);max-width:46em;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600;background:var(--alt)}
+td b{font-family:"Inter Tight",sans-serif}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--tealhi) 16%,transparent);color:var(--tealhi);white-space:nowrap}
+.tag.o{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:22px}
+.facts div{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px}
+.facts b{display:block;font:700 26px "Inter Tight",sans-serif;color:var(--tealhi)}
+.facts span{font-size:14px;color:var(--mut)}
+</style>
+<section class="sec" id="ref"><div class="w">
+  <h2>Quick reference: package limits</h2>
+  <p class="lead">Daily and max loss end the account on touch. PC, RC and the trade-idea cap are checked at payout.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Package</th><th>Type</th><th>Daily loss</th><th>Max loss</th><th>Profit target</th><th>PC</th><th>RC</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td><b>51010</b></td><td><span class="tag">Instant</span></td><td>5%</td><td>10%</td><td>10%</td><td>≤ 30% (20–30% pays 10%)</td><td>2%¹</td><td>—</td></tr>
+      <tr><td><b>510Zero</b></td><td><span class="tag">Instant</span></td><td>5%</td><td>10%</td><td>None</td><td>≤ 20%</td><td>2%¹</td><td>Profit under 6% pays 10% (Thailand and Indonesia: under 8%)</td></tr>
+      <tr><td><b>Customize Instant</b> (no add-on)</td><td><span class="tag">Instant</span></td><td>2%</td><td>4%</td><td>6%</td><td>≤ 30% (20–30% pays 10%)</td><td>2%</td><td>$10K–$400K. EA needs add-on (+10% fee); Max Daily Loss add-on +45% lifts daily loss up to 5%</td></tr>
+      <tr><td><b>NoPC</b></td><td><span class="tag">Instant</span></td><td>2%</td><td>4%</td><td>6%</td><td>None</td><td>1%</td><td>Best trade idea ≤ 40% of profit; payout from 24 h after purchase, no minimum days</td></tr>
+      <tr><td><b>Challenge Phase 1</b></td><td><span class="tag o">Challenge</span></td><td>3%</td><td>6%</td><td>10%</td><td>≤ 30%</td><td>—</td><td>Leverage 1:100, swap-free. Customize Challenge $10K–$50K (EA allowed, no add-on)</td></tr>
+      <tr><td><b>Funded</b></td><td><span class="tag o">Challenge</span></td><td>3%</td><td>6%</td><td>None</td><td>—</td><td>1%²</td><td>90% reward, payout every 7 days, leverage 1:10 up to 1:100</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">¹ RC does not apply to $5K, $10K and $25K accounts; it applies to $50K, $100K and $200K. ² Breaching RC on a Funded account terminates it immediately, with no reset.</p>
+  <div class="facts">
+    <div><b>30 days</b><span>No login and no order within 30 days of purchase → account closed permanently (all packages)</span></div>
+    <div><b>$400K</b><span>Max combined capital per trader across all accounts using copy trading or running the same EA</span></div>
+    <div><b>60 min</b><span>Wait after closing a losing trade before the same or correlated symbol on another account</span></div>
+    <div><b>&lt; 2 min</b><span>Trades opened and closed in under 2 minutes count as scalping; scalping P/L and scalping profit each ≤ 40% of total profit</span></div>
+  </div>
+</div></section>
+
+<style>
+.pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:20px}
+.bars{display:grid;gap:10px;margin-top:10px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14px}
+.bar i{display:block;height:14px;border-radius:7px;background:#f2c94c}
+.bar.lo i{background:var(--warn)}.bar b{text-align:right}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px;margin:10px 0 0}
+.kv dt{color:var(--mut)}.kv dd{margin:0;font-weight:600}
+.box ol,.box ul{padding-left:1.2em;margin:.4em 0;font-size:15px}
+.box p{font-size:15px;margin:.4em 0}
+</style>
+<section class="sec alt" id="payout"><div class="w">
+  <h2>Rewards and payouts</h2>
+  <p class="lead">An approved payout goes to the trader's wallet first. Withdrawing from the wallet to a bank, crypto, Rise or Volet is a second, separate step.</p>
+  <div class="pay">
+    <div class="box">
+      <h3>Instant reward schedule</h3>
+      <p class="sm mut">Packages bought on or after 26 Nov 2026, 10:30 (GMT-7), PC below 20%, no rule breaches</p>
+      <div class="bars">
+        <div class="bar"><span>Payouts 1–3</span><i style="width:50%"></i><b>50%</b></div>
+        <div class="bar"><span>Payouts 4–5</span><i style="width:75%"></i><b>75%</b></div>
+        <div class="bar"><span>Payout 6+</span><i style="width:90%"></i><b>90%</b></div>
+        <div class="bar lo"><span>PC 20–30%</span><i style="width:10%"></i><b>10%</b></div>
+        <div class="bar lo"><span>After RC breach</span><i style="width:20%"></i><b>20%</b></div>
+        <div class="bar lo"><span>After reset*</span><i style="width:25%"></i><b>25%</b></div>
+      </div>
+      <p class="note">PC above 30%: no payout yet. Funded accounts: 90%. *Reset for a first trading-interval or scalping violation: the next payout pays 25%, then the schedule restarts from 50% (payouts 1–3).</p>
+    </div>
+    <div class="box">
+      <h3>Request flow</h3>
+      <ol><li>KYC verified and a payment method added.</li><li>Dashboard → Profit Request → choose the eligible account → Submit.</li><li>Processed within 24 working hours (Sat–Sun excluded). Email confirms Approved or Rejected.</li><li>Reward lands in the wallet; trader withdraws separately.</li><li>From the 2nd payout: the previous payout's quest must be approved before requesting, and the current quest before withdrawing. Quests are reviewed within 48 hours.</li></ol>
+      <p class="sm"><b>Worked example:</b> 51010 $100K, 12% profit = $12,000. Payout 1 at 50% → $6,000 to wallet.</p>
+    </div>
+    <div class="box">
+      <h3>Wallet withdrawal</h3>
+      <dl class="kv"><dt>Minimum</dt><dd>$50</dd><dt>Maximum</dt><dd>$10,000 per transaction</dd><dt>Processing</dt><dd>Within 24 working hours</dd><dt>Methods</dt><dd>Bank, Crypto, Rise, Volet</dd><dt>Fees</dt><dd>Depend on method</dd></dl>
+      <h3 style="margin-top:18px">24-hour guarantee</h3>
+      <p>Since 11 Sep 2026, if a payout request (not quests or wallet withdrawals) isn't processed within 24 working hours after the trader completed all requirements, they get a free package: $175 → $10K, $350 → $25K, $650 → $50K, Customize (total limit $400K) → $100K. Doesn't apply when the Risk Team needs an interview or more documents.</p>
+    </div>
+    <div class="box">
+      <h3>Quests</h3>
+      <p>Not needed for the first payout. Two quests, both submitted in the dashboard Evidence field:</p>
+      <ul><li><b>Community chat</b> (LINE OpenChat, Telegram, Discord or WhatsApp, depending on country): post the payout certificate with a short real review, upload a screenshot.</li><li><b>Facebook Community:</b> post the certificate with #WeMasterTrade, wait for admin approval, upload a screenshot and paste the post link in Related Link.</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.rl{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px}
+@media(max-width:900px){.rl{grid-template-columns:minmax(0,1fr)}.rl aside{position:static;display:flex;flex-wrap:wrap;gap:6px}}
+.rl aside{position:sticky;top:80px;align-self:start;display:grid;gap:2px}
+.rl aside a{text-decoration:none;color:var(--mut);padding:8px 10px;border-radius:8px;font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.rl aside a:hover{background:var(--alt);color:var(--ink)}
+.rl aside span{font-size:13px}
+.grp{font:700 22px "Inter Tight",sans-serif;margin:30px 0 12px;scroll-margin-top:80px}
+.grp:first-of-type{margin-top:0}
+details{background:var(--card);border:1px solid var(--rule);border-radius:12px;margin-bottom:10px;scroll-margin-top:80px}
+summary{cursor:pointer;list-style:none;padding:15px 48px 15px 18px;font:600 17px "Inter Tight",sans-serif;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:11px;font-size:24px;color:var(--tealhi);font-weight:400}
+details[open] summary::after{content:"–"}
+summary small{display:block;font:400 14px Inter,sans-serif;color:var(--mut);margin-top:2px}
+.bd{padding:0 18px 16px;font-size:15.5px}
+.tb{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--rule);padding-bottom:10px;margin-bottom:4px}
+.tb button{border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:99px;padding:0 14px;min-height:36px;cursor:pointer;font-size:14px;font-weight:500}
+.tb button[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.tb button.rt{border-color:color-mix(in srgb,var(--warn) 50%,transparent);color:var(--warn)}
+.tb button.rt[aria-selected=true]{background:var(--warn);color:#fff}
+.pn h4{margin:14px 0 6px;font-size:16px;font-family:"Inter Tight",sans-serif}
+.pn p{margin:.35em 0}.pn ul,.pn ol{margin:.35em 0;padding-left:1.25em}.pn li{margin:.25em 0}
+.tpl{position:relative;background:color-mix(in srgb,var(--tealhi) 7%,var(--card));border:1px solid color-mix(in srgb,var(--tealhi) 30%,transparent);border-radius:8px;padding:12px 90px 12px 14px;margin:8px 0;font-size:15px}
+.tpl p{margin:0}
+.cp{position:absolute;top:8px;right:8px;border:0;background:var(--teal);color:#fff;border-radius:6px;padding:0 12px;min-height:36px;cursor:pointer;font-size:13px;font-weight:600}
+.esc{border-left:3px solid var(--warn);padding:4px 0 4px 12px;margin:10px 0;font-size:15px}
+.esc b{color:var(--warn)}
+.warnline{background:color-mix(in srgb,var(--warn) 12%,transparent);color:var(--warn);border-radius:8px;padding:8px 12px;font-size:14px;font-weight:600;margin:0 0 10px}
+.src{font-size:13px;display:inline-block;margin-top:10px}
+.hide{display:none!important}
+#nores{padding:18px;background:var(--card);border:1px dashed var(--rule);border-radius:12px}
+.kbtools{display:flex;gap:8px;flex-wrap:wrap;margin:-8px 0 20px}
+.kbtools button{border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:8px;min-height:40px;padding:0 14px;cursor:pointer;font-size:14px}
+</style>
+<section class="sec" id="kb"><div class="w">
+  <h2>Knowledge base: all 30 topics</h2>
+  <p class="lead">Every topic from the trading guide, with each of its articles as a tab (What, Why, How, Example, Policy, Avoid, FAQ) plus a ready reply where CS gets asked most.</p>
+  <div class="kbtools"><button type="button" id="openall">Expand all</button><button type="button" id="closeall">Collapse all</button></div>
+  <div class="rl">
+    <aside aria-label="Knowledge base groups"><a href="#g-dashboard">Dashboard <span>7</span></a><a href="#g-package">Packages <span>6</span></a><a href="#g-trading-rules">Trading rules <span>14</span></a><a href="#g-payout">Payout <span>3</span></a></aside>
+    <div id="rlist">
+      <p id="nores" class="hide">Nothing matches. Try “loss”, “payout”, “KYC” or a package name.</p>
+      <div class="grp" id="g-dashboard">Dashboard</div>
+<details class="it" id="t-registration-email-verification-process-thai"><summary>Registration &amp; email verification<small>Sign-up, verification email, missing email</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="registration-email-verification-process-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-4">No email</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-5">Still missing</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="registration-email-verification-process-thai-r">CS reply</button></div><div class="pn" id="registration-email-verification-process-thai-0"><h4>What are registration and email verification</h4><ul>
+<li>Sign Up creates the WMT account for Dashboard access. Form: full name, email, phone, password + confirmation; referral code optional; accept terms. Use an email you own. Verification confirms ownership and activates the account; the verified email is used for login and notifications.</li>
+</ul></div><div class="pn" id="registration-email-verification-process-thai-1" hidden><h4>Why important</h4><ul>
+<li>Activates the account, enables notifications and Dashboard access, adds security. Account not fully usable until verified.</li>
+</ul></div><div class="pn" id="registration-email-verification-process-thai-2" hidden><h4>How to register and verify</h4><ol>
+<li>Open the official registration page. 2. Fill name, email, phone, password, optional referral code → Create Account. 3. Open the verification email → Verify Account. 4. Log in.</li>
+</ol></div><div class="pn" id="registration-email-verification-process-thai-3" hidden><h4>Example</h4><ul>
+<li>example@gmail.com → Create Account → open inbox → Verify Email → log in with email and password.</li>
+</ul></div><div class="pn" id="registration-email-verification-process-thai-4" hidden><h4>If the verification email doesn&#x27;t arrive</h4><ul>
+<li>Cannot access the site until verified. Check Spam/Junk, Promotions (Gmail), All Mail; move to inbox and mark "Not Spam".</li>
+<li>One profile per email; KYC is done only once – don't create extra profiles to get around this.</li>
+</ul></div><div class="pn" id="registration-email-verification-process-thai-5" hidden><h4>Still no email</h4><ol>
+<li>Check spelling (gmial.com vs gmail.com). 2. Check all folders. 3. Request a resend, wait a few minutes. 4. Check typos, spaces, Caps Lock; same email used to register. 5. Contact CS via the CS channels supported in the trader's country with the registered email.</li>
+</ol></div><div class="pn" id="registration-email-verification-process-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Cost to register?</b> Free.</li>
+<li><b>How many accounts?</b> One profile per email; no stated limit on accounts (ports) purchased.</li>
+<li><b>No verification email?</b> Check Spam/Junk; then contact CS via the CS channels supported in the trader's country.</li>
+</ul></div><div class="pn" id="registration-email-verification-process-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>Please check that the email address was typed correctly, then look in Inbox, Spam/Junk, Promotions and All Mail, and request a resend if needed. If it still hasn&#x27;t arrived after a few minutes, send me the email you registered with and I&#x27;ll ask our team to check it.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Risk Team, with the registered email.</p></div></div></details>
+<details class="it" id="t-dashboard-access-process-thai"><summary>Dashboard access<small>Login and what the dashboard shows</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="dashboard-access-process-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="dashboard-access-process-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="dashboard-access-process-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="dashboard-access-process-thai-3">Policy</button><button type="button" role="tab" aria-selected="false" data-p="dashboard-access-process-thai-4">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="dashboard-access-process-thai-5">FAQ</button></div><div class="pn" id="dashboard-access-process-thai-0"><h4>What is the Dashboard</h4><ul>
+<li>Where traders check account status, Balance, Equity, P/L, daily and max loss, RC and PC, rewards, payout conditions and history. No profit guarantee; traders monitor their own data.</li>
+</ul></div><div class="pn" id="dashboard-access-process-thai-1" hidden><h4>Why use it regularly</h4><ul>
+<li>Track Balance/Equity/P&amp;L, watch Daily and Max Loss, review RC/PC, confirm payout conditions, review history, contact Support if data looks wrong.</li>
+</ul></div><div class="pn" id="dashboard-access-process-thai-2" hidden><h4>How to log in</h4><ol>
+<li>Go to the WMT website, enter login details. 2. Click Login. 3. Redirected to Dashboard. 4. Select the trading account. Can't log in → check details, "Forgot Password", or Support.</li>
+</ol></div><div class="pn" id="dashboard-access-process-thai-3" hidden><h4>Usage rules</h4><ul>
+<li>Trader is the user and decision-maker; don't share login; Dashboard is for viewing, not a guarantee; follow account rules; contact Support for issues.</li>
+</ul></div><div class="pn" id="dashboard-access-process-thai-4" hidden><h4>What traders should do</h4><ul>
+<li>Log in regularly; watch Balance, Equity, Daily Loss, Max Loss; review RC and rules; check payout conditions before requesting; use history to adjust; report problems.</li>
+</ul></div><div class="pn" id="dashboard-access-process-thai-5" hidden><h4>FAQ</h4><ul>
+<li><b>What is it?</b> Account tracking for WMT.</li>
+<li><b>On phone?</b> Yes, mobile browser.</li>
+<li><b>Several devices?</b> Allowed; trader remains responsible.</li>
+<li><b>Forgot password?</b> "Forgot Password" or Support.</li>
+<li><b>What to check after login?</b> Account details and trading data.</li>
+<li><b>Shows trading rules?</b> Shows data related to your rules.</li>
+</ul></div></div></details>
+<details class="it" id="t-package-purchase-process-thai"><summary>Package purchase, payment &amp; refund<small>Checkout, bank transfer, no refunds</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="package-purchase-process-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-5">Before buying</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="package-purchase-process-thai-r">CS reply</button></div><div class="pn" id="package-purchase-process-thai-0"><h4>What is WeMasterTrade</h4><ul>
+<li>Prop firm giving traders funded accounts. Challenge Funding (prove skill against profit and risk rules) or Instant Funding (funded account immediately). Buy on the website, check out, receive login by email. Traders keep a share of profit under the firm's rules.</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-1" hidden><h4>Why choose the right package</h4><ul>
+<li>Compare account type, size, daily loss, max loss, target, PC, RC and reward split. Biggest isn't automatically best. At checkout confirm payment method, discount code and total.</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-2" hidden><h4>How to buy</h4><ul>
+<li>Log in → Dashboard → choose package → "Go to Checkout" → payment method → discount code → "Apply" → review total → pay → check email for trading account details (also Spam/Promotions).</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-3" hidden><h4>Example purchase</h4><ul>
+<li>Dashboard → package → Go to Checkout → method → code + Apply → check discount and total → pay → email with MT5 login, password, server → install MT5, log in, trade.</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-4" hidden><h4>Payment and refund policy</h4><ul>
+<li>Card, bank transfer, crypto. Once purchased, a package generally cannot be cancelled or refunded. No monthly or subscription fees. Read Terms and Conditions, Refund Policy and Trading Rules before "Check Out".</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-5" hidden><h4>Before purchasing</h4><ul>
+<li>Right package, payment method confirmed, code entered before "Apply". After payment check email (Spam, Junk, Promotions). Enter MT5 or cTrader login, password, server. Problems → contact CS via the CS channels supported in the trader's country.</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Payment methods?</b> Credit/debit card, bank transfer, crypto.</li>
+<li><b>Discount code?</b> Yes if available – on the dashboard or at checkout.</li>
+<li><b>Bank transfer?</b> Use bank details on the dashboard, exact amount, upload the slip, wait for confirmation.</li>
+<li><b>Paid but no email?</b> Check Spam/Junk/Promotions, then contact CS via the CS channels supported in the trader's country.</li>
+<li><b>Got account details?</b> Install MT5, log in with login/password/server, trade.</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>Thanks for reaching out. As set out in the Refund Policy accepted at checkout, a purchased package generally can&#x27;t be cancelled or refunded. I&#x27;m happy to help you get started on the account or pick a package that fits your trading better next time.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Payment issues or missing account email → Risk Team, with the registered email.</p></div></div></details>
+<details class="it" id="t-account-mt5-access-process-thai"><summary>MT5 account access<small>Login, server, usage rules</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="account-mt5-access-process-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="account-mt5-access-process-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="account-mt5-access-process-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="account-mt5-access-process-thai-3">Policy</button><button type="button" role="tab" aria-selected="false" data-p="account-mt5-access-process-thai-4">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="account-mt5-access-process-thai-5">FAQ</button></div><div class="pn" id="account-mt5-access-process-thai-0"><h4>What is MT5</h4><ul>
+<li>MetaTrader 5 for placing/cancelling orders, charts, analysis, open positions and history. Three login details: account number, password, server name. Dashboard = account management; MT5 = trade execution.</li>
+</ul></div><div class="pn" id="account-mt5-access-process-thai-1" hidden><h4>Why correct login matters</h4><ul>
+<li>Gives access to the right account (balance, equity, positions, trading). Wrong ID/password/server → can't log in, view data or manage positions.</li>
+</ul></div><div class="pn" id="account-mt5-access-process-thai-2" hidden><h4>How to log in</h4><ol>
+<li>Install MT5 on computer or phone. 2. Settings → New Account. 3. Enter the server from WMT (e.g. WeMasterTrade-Virtual). 4. Enter MT5 ID and password → Sign In. 5. Check account number, balance, equity, Market Watch, chart, trading functions appear. 6. If not, re-check ID, password, server, internet.</li>
+</ol></div><div class="pn" id="account-mt5-access-process-thai-3" hidden><h4>Usage rules</h4><ul>
+<li>Account holder logs in and trades personally; logins confidential; no sharing or fraud; stable connection (Wi-Fi, 4G/5G). MT5 doesn't exempt from WMT rules (Daily/Max Loss, RC, PC, hedging, scalping/tick scalping, trading interval, etc.).</li>
+</ul></div><div class="pn" id="account-mt5-access-process-thai-4" hidden><h4>What traders should do</h4><ol>
+<li>Save MT5 ID, password, server. 2. Check details before logging in. 3. Confirm the right account before trading. 4. Keep login private. 5. Stable internet. 6. Login fails → Support.</li>
+</ol></div><div class="pn" id="account-mt5-access-process-thai-5" hidden><h4>FAQ</h4><ul>
+<li><b>Login info?</b> MT5 ID, password, server.</li>
+<li><b>Phone and computer?</b> Yes – iOS, Android, Windows, macOS.</li>
+<li><b>Multiple devices?</b> Yes, if the trader is the sole operator.</li>
+<li><b>VPS?</b> Yes, sole operator.</li>
+<li><b>Login fails?</b> Check ID, password, server, internet.</li>
+<li><b>Most important rule?</b> Keep login confidential; only the owner uses the account.</li>
+</ul></div></div></details>
+<details class="it" id="t-kyc-verification-process-thai"><summary>KYC verification<small>Documents, file rules, 24–48 h review</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="kyc-verification-process-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="kyc-verification-process-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="kyc-verification-process-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="kyc-verification-process-thai-3">Policy</button><button type="button" role="tab" aria-selected="false" data-p="kyc-verification-process-thai-4">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="kyc-verification-process-thai-5">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="kyc-verification-process-thai-r">CS reply</button></div><div class="pn" id="kyc-verification-process-thai-0"><h4>What is KYC</h4><ul>
+<li>Know Your Customer: verifying identity with accurate, current information and documents.</li>
+<li>Identity: one document – ID card or passport. Address: one proof of address – driving licence, recent bank statement, or utility bill (electricity, internet, water). The ID card can also serve as proof of address.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-1" hidden><h4>Why complete KYC</h4><ul>
+<li>Required before payouts. Enter accurate info, use own documents, choose correct issuing country and document type, upload images that meet requirements. Someone else's identity or non-compliant documents → rejection.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-2" hidden><h4>How to complete KYC</h4><ul>
+<li>Dashboard → Profile → identity verification tab → "Verify now". Check name and date of birth match documents; choose document, enter details; upload clear images.</li>
+<li>Formats JPG/JPEG, PNG, DOCX, PDF; max 10 MB per file. Bank statement: most recent, not password-protected.</li>
+<li>Review usually 24–48 hours, Monday–Friday (excl. weekends and holidays). Questions: contact CS via the CS channels supported in the trader's country.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-3" hidden><h4>Policy</h4><ul>
+<li>True information, own documents only, correct country and type. One email and one profile per trader. Non-compliant submissions delay or block approval.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-4" hidden><h4>What traders should do</h4><ul>
+<li>Before: valid, unexpired document matching registration. During: select country and type, follow on-screen steps, check every image is clear and complete. Problems → contact CS via the CS channels supported in the trader's country. Time varies with request volume.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-5" hidden><h4>FAQ</h4><ul>
+<li><b>What is KYC?</b> Identity verification.</li>
+<li><b>Documents?</b> ID card or passport + proof of address.</li>
+<li><b>Someone else's documents?</b> No.</li>
+<li><b>More than one email?</b> No – one email, one profile.</li>
+<li><b>Forgot email or made a second profile?</b> Contact support.</li>
+<li><b>Contact?</b> CS, via the CS channels supported in the trader's country.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>For KYC please upload one identity document (ID card or passport) and one proof of address (driving licence, latest bank statement without a password, or a utility bill; your ID card can also count). Files can be JPG, PNG, DOCX or PDF up to 10 MB, and the details must match your profile. Review usually takes 24–48 hours on weekdays.</p><button class="cp" type="button">Copy</button></div></div></div></details>
+<details class="it" id="t-trading-history-thai"><summary>Trading history<small>WeTraders → account → Trading History</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="trading-history-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="trading-history-thai-1">Check</button><button type="button" role="tab" aria-selected="false" data-p="trading-history-thai-2">Screens</button><button type="button" role="tab" aria-selected="false" data-p="trading-history-thai-3">Why check</button><button type="button" role="tab" aria-selected="false" data-p="trading-history-thai-4">What to do</button><button type="button" role="tab" aria-selected="false" data-p="trading-history-thai-5">FAQ</button></div><div class="pn" id="trading-history-thai-0"><h4>What is Trading History</h4><ul>
+<li>Review account results and buy/sell activity: Symbol, Order ID, Type, Lots, Open/Close Price, P/L, Open/Close Time, Commission, Swap, SL/TP. Path: log in → WeTraders → select account → Trading History.</li>
+</ul></div><div class="pn" id="trading-history-thai-1" hidden><h4>How to check</h4><ul>
+<li>Log in → WeTraders → account → Trading History. Review open/close times, lot size, P/L to confirm trading followed the rules.</li>
+</ul></div><div class="pn" id="trading-history-thai-2" hidden><h4>How to view (with screenshots)</h4><ul>
+<li>Same path; compare the data against the Trading Rules to confirm compliance.</li>
+</ul></div><div class="pn" id="trading-history-thai-3" hidden><h4>If you don&#x27;t check it</h4><ul>
+<li>You can't confirm recorded trades and P/L match your activity and the rules before a payout request.</li>
+</ul></div><div class="pn" id="trading-history-thai-4" hidden><h4>What to do</h4><ul>
+<li>Review regularly: track results, verify P/L and records, confirm rule compliance before any payout.</li>
+</ul></div><div class="pn" id="trading-history-thai-5" hidden><h4>FAQ</h4><ul>
+<li><b>Where?</b> WeTraders → account → Trading History.</li>
+<li><b>What it shows?</b> Symbol, Order ID, type, lots, prices, P/L, times, commission, swap, SL/TP.</li>
+<li><b>Check before payout?</b> Yes.</li>
+<li><b>Data I don't understand?</b> Ask WMT to check and explain.</li>
+</ul></div></div></details>
+<details class="it" id="t-post-payout-quest-process-thai"><summary>Post-payout quests<small>Community chat and Facebook quests from the 2nd payout</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="post-payout-quest-process-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-3">Steps</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-4">Requirements</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="post-payout-quest-process-thai-r">CS reply</button></div><div class="pn" id="post-payout-quest-process-thai-0"><h4>What is a Quest</h4><ul>
+<li>Activities sharing WMT payout certificates that unlock payouts. Quest 1: share in the community chat (LINE OpenChat, Telegram, Discord or WhatsApp, depending on country). Quest 2: share on Facebook. Upload a screenshot and the post's public URL in the Client Dashboard; once approved it's recorded and linked to the wallet.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-1" hidden><h4>Why quests are needed</h4><ul>
+<li>Verifies payout claims and certificate sharing; reviewed before wallet funds are released. Complete in order with accurate evidence.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-2" hidden><h4>How to complete each quest</h4><ul>
+<li>Quest 1 (community chat – LINE OpenChat, Telegram, Discord or WhatsApp, depending on country): join, post certificate with a short review, screenshot, upload as Evidence, submit.</li>
+<li>Quest 2 (Facebook): join the Facebook Community, new post with payout certificate, write about the payout, add #WeMasterTrade, get reactions, copy the post link, submit screenshot as Evidence and the link under Related Link.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-3" hidden><h4>Quest and payout steps</h4><ul>
+<li>1st payout request creates Quest 1; wallet withdrawal allowed. To request the 2nd payout, complete Quest 1 (creates Quest 2), then withdraw. From the 3rd, complete the previous payout's quest before requesting. Each approval unlocks the next step.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-4" hidden><h4>Requirements</h4><ul>
+<li>Check which quest you owe before requesting; later payouts need the prior quest approved. Wallet withdrawals possible without a quest up to the second payout, then the prior quest is required. Screenshot + URL evidence; review up to 48 hours.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-5" hidden><h4>What clients must do</h4><ul>
+<li>Check for an owed quest, complete it accurately, upload evidence, submit, wait for approval; then request next payout or withdraw. Incomplete quest blocks the step.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Quest before first payout?</b> No.</li>
+<li><b>When?</b> From the 2nd payout, complete the previous payout's quest first.</li>
+<li><b>Withdraw right after a payout?</b> First withdrawal needs no quest; from the second, the previous quest must be done.</li>
+<li><b>Quest not completed – request/withdraw?</b> No, must be approved first.</li>
+<li><b>Someone else's certificate?</b> No.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>Your first payout doesn&#x27;t need a quest. From the second payout, the quest from your previous payout must be approved before you can request or withdraw: Quest 1 is posting your certificate in our community chat (LINE OpenChat, Telegram, Discord or WhatsApp, depending on your country), Quest 2 is a Facebook Community post with #WeMasterTrade. Upload the screenshot (and link for Facebook) in the Evidence field; reviews take up to 48 hours.</p><button class="cp" type="button">Copy</button></div></div></div></details>
+<div class="grp" id="g-package">Packages</div>
+<details class="it" id="t-instant-challenge-comparison"><summary>Instant vs Challenge<small>Challenge is 1-Phase · Instant 50 / 75 / 90%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="instant-challenge-comparison-0">What</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-2">Rules</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-5">Choose</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-6">FAQ</button></div><div class="pn" id="instant-challenge-comparison-0"><h4>What are Instant and Challenge</h4><ul>
+<li>Instant: no evaluation or trial. Buy a package, trade right away, request payouts on the stated schedule once rules (and tax handling) are complete. Flow: buy → trade → payout.</li>
+<li>Challenge: one evaluation stage, Phase 1, testing ability and discipline. Pass → Funded Account → trade under its rules and request payouts. Flow: buy → Phase 1 → Funded → payout.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-1" hidden><h4>Why compare them</h4><ul>
+<li>Instant suits traders who already have a strategy and want to start now. Challenge suits traders who want to prove consistency first.</li>
+<li>Instant reward: 50% for payouts 1–3, 75% for payouts 4–5, 90% from payout 6. Challenge: up to 90% once Funded.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-2" hidden><h4>Rules and conditions</h4><ul>
+<li>Challenge Phase 1: Daily Loss 3%, Max Loss 6%, target 10%, PC ≤ 30%.</li>
+<li>Funded: Daily Loss 3%, Max Loss 6%, RC 1%, no target, payout every 7 days, reward up to 90%.</li>
+<li>Instant: PC &lt; 20% → 50% (payouts 1–3), 75% (4–5), 90% (6+). PC 20–30% → 10%.</li>
+<li>510Zero: no target; profit below 6% → 10% (Thailand and Indonesia: below 8%); above that → payout-count schedule.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-3" hidden><h4>Examples ($100,000)</h4><ul>
+<li>Challenge Phase 1: daily $3,000, max $6,000, target $10,000. A $3,200 loss in one day breaks the daily limit → terminated.</li>
+<li>Funded: daily $3,000, max $6,000, RC 1% ($1,000 per trade idea), 90%. $4,000 profit in 7 days → $3,600 reward.</li>
+<li>Instant 51010: daily $5,000, max $10,000, target $10,000, PC under 20%, RC 2% ($2,000 per idea). $10,000 profit at 50% → $5,000.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-4" hidden><h4>Policy by account type</h4><ul>
+<li>Customize Instant (no add-on): Daily 2%, Max 4%, target 6%, PC ≤ 30% (under 20%: 50/75/90%; 20–30%: 10%), RC 2%.</li>
+<li>NoPC: Daily 2%, Max 4%, target 6%, no PC, RC 1%, single trade idea &lt; 40% of total profit.</li>
+<li>51010: 5% / 10%, target 10%, PC ≤ 30% (under 20%: 50/75/90%; 20–30%: 10%), RC 2%. 510Zero: 5% / 10%, no target, PC ≤ 20%, RC 2%.</li>
+<li>Instant with PC 20–30% can still request payouts at 10%. No login or trade within 30 days of purchase → permanently closed.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-5" hidden><h4>How to choose</h4><ul>
+<li>Five factors: timing and entry steps, reward rates, Daily/Max Loss rules, PC criteria, extra benefits/add-ons.</li>
+<li>Instant to start now without evaluation; Challenge to prove skill in Phase 1 for up to 90%.</li>
+<li>Customize and NoPC: 2% / 4%. 51010 and 510Zero: 5% / 10%. Also check EA rules, RC, payout timing and add-on costs before buying.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-6" hidden><h4>FAQ</h4><ul>
+<li><b>Instant needs Phase 1 or a trial?</b> No; Challenge requires passing Phase 1.</li>
+<li><b>How do rewards differ?</b> Instant 50% (1–3), 75% (4–5), 90% (6+); Challenge up to 90% once Funded.</li>
+<li><b>Same Daily/Max Loss?</b> No: Challenge 3% / 6%; Instant 2% / 4% or 5% / 10% by package.</li>
+<li><b>Which to choose?</b> Based on start time, reward goals, risk tolerance and strategy fit.</li>
+</ul></div></div></details>
+<details class="it" id="t-51010-thai"><summary>51010<small>Instant · 5% / 10% · target 10% · PC ≤ 30%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="51010-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-6">FAQ</button></div><div class="pn" id="51010-thai-0"><h4>What is 51010</h4><ul>
+<li>Instant account, no evaluation. Daily Loss 5%, Max Loss 10%, Profit Target 10%, PC ≤ 30%, RC 2% (RC not applied to $5K, $10K, $25K).</li>
+</ul></div><div class="pn" id="51010-thai-1" hidden><h4>Why it&#x27;s attractive</h4><ul>
+<li>Balance of risk and opportunity. PC sets the reward: within limit up to 90%; PC 20–30% → 10%. Steady daily profit keeps PC low.</li>
+</ul></div><div class="pn" id="51010-thai-2" hidden><h4>How the reward works</h4><ul>
+<li>PC &lt; 20%: 50% for payouts 1–3, 75% for payouts 4–5, 90% from payout 6.</li>
+<li>PC 20–30%: payout allowed at 10%.</li>
+<li>PC &gt; 30%: no payout; keep trading to bring PC within limit.</li>
+</ul></div><div class="pn" id="51010-thai-3" hidden><h4>Examples</h4><ul>
+<li>$10,000 account, 10% target = $1,000 profit. Best day $180 → PC 18% → 50% → $500.</li>
+<li>Best day $250 → PC 25% → 10% → $100.</li>
+</ul></div><div class="pn" id="51010-thai-4" hidden><h4>Policy</h4><ul>
+<li>Breaching Daily Loss 5% or Max Loss 10% terminates the account.</li>
+<li>RC waived for $5K/$10K/$25K; 2% for $50K/$100K/$200K. First RC breach: not terminated. In loss → reactivate at current balance (reward 20%). In profit → choose reactivate (20%) or reset to starting balance. Second breach: terminated.</li>
+<li>PC &gt; 30% blocks payouts. No login/trade for 30 days → closed.</li>
+</ul></div><div class="pn" id="51010-thai-5" hidden><h4>How to avoid violations</h4><ul>
+<li>Spread gains over many days (PC ≤ 20%, max 30%). Check whether RC 2% applies to your size. Track daily loss each day from the higher of Prev Balance / Prev Equity.</li>
+</ul></div><div class="pn" id="51010-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>PC 35% – payout?</b> No; trade more days to bring it to ≤ 30%.</li>
+<li><b>PC 25% – reward?</b> Payout allowed, 10%.</li>
+</ul></div></div></details>
+<details class="it" id="t-510zero-thai"><summary>510Zero<small>Instant · 5% / 10% · no target · PC ≤ 20%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="510zero-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-6">FAQ</button></div><div class="pn" id="510zero-thai-0"><h4>What is 510Zero</h4><ul>
+<li>Instant account, payouts with no profit target. Daily Loss 5%, Max Loss 10%, no target, PC ≤ 20%, RC 2% only for $50K/$100K/$200K ($5K/$10K/$25K exempt).</li>
+</ul></div><div class="pn" id="510zero-thai-1" hidden><h4>Why WMT created it</h4><ul>
+<li>Removes target pressure so traders focus on steady risk and profit. RC stops sudden risk spikes. Avoid oversized lots, trades without stop loss, unmanaged exposure.</li>
+</ul></div><div class="pn" id="510zero-thai-2" hidden><h4>How profit sharing works</h4><ul>
+<li>Profit below 6% → 10% reward (Thailand and Indonesia: below 8%).</li>
+<li>Profit at or above that threshold → 50% payouts 1–3, 75% payouts 4–5, 90% from payout 6.</li>
+<li>Rewards only if all 510Zero rules are followed.</li>
+</ul></div><div class="pn" id="510zero-thai-3" hidden><h4>Examples</h4><ul>
+<li>First payout with profit under the threshold (6%, or 8% in Thailand/Indonesia) → 10%; later payouts above it → 50%.</li>
+<li>Above the threshold: payouts 1–3 → 50%, payouts 4–5 → 75%, payout 6 onward → 90%.</li>
+</ul></div><div class="pn" id="510zero-thai-4" hidden><h4>Policy / overview</h4><ul>
+<li>Daily or Max Loss breach ends the account immediately; track equity. RC 2% only for $50K+ sizes. First RC breach: in loss → reactivate at current balance, 20% reward, normal at next payout; in profit → choose reactivate (20%) or reset to initial balance (normal reward). Second RC breach: terminated. No login and order within 30 days → closed.</li>
+</ul></div><div class="pn" id="510zero-thai-5" hidden><h4>How to avoid breaking rules</h4><ul>
+<li>Check if your size uses RC 2%; control lot size, use stop losses, avoid rapid exposure increases; monitor Daily and Max Loss.</li>
+</ul></div><div class="pn" id="510zero-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Profit target?</b> None.</li>
+<li><b>Payout below the threshold (6%; Thailand/Indonesia 8%)?</b> Yes, at 10%.</li>
+<li><b>Reward above the threshold?</b> 50% for payouts 1–3, 75% for 4–5, 90% from payout 6.</li>
+<li><b>Which sizes use RC 2%?</b> $50K, $100K, $200K.</li>
+<li><b>First RC breach?</b> Reactivate (20%) or reset (normal rate). Second? Permanently closed.</li>
+<li><b>Avoid RC reward loss?</b> Keep risk consistent, no sudden exposure jumps.</li>
+</ul></div></div></details>
+<details class="it" id="t-challenge-thai"><summary>Challenge (1-Phase)<small>Phase 1 3% / 6% / 10% → Funded 90%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="challenge-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-5">After passing</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="challenge-thai-r">CS reply</button></div><div class="pn" id="challenge-thai-0"><h4>What is the Challenge</h4><ul>
+<li>Evaluation to trade WMT capital. Pass the challenge phase (ability, risk management, consistency) → Funded Account → Trading Rewards.</li>
+</ul></div><div class="pn" id="challenge-thai-1" hidden><h4>Why choose it</h4><ul>
+<li>An evaluation, not a profit guarantee. Tests consistency, risk management and discipline; rules apply throughout.</li>
+</ul></div><div class="pn" id="challenge-thai-2" hidden><h4>How to pass (1-Phase)</h4><ul>
+<li>Phase 1: leverage 1:100, Daily Loss 3%, Max Loss 6%, target 10%, PC ≤ 30%.</li>
+<li>Funded: leverage 1:10 up to 1:100, Daily 3%, Max 6%, RC 1%, no target.</li>
+</ul></div><div class="pn" id="challenge-thai-3" hidden><h4>Example ($100,000)</h4><ul>
+<li>Earn $10,000 (10%) without breaching 3% daily, 6% max or 30% PC → request Funded Account from the dashboard → trade once it opens.</li>
+</ul></div><div class="pn" id="challenge-thai-4" hidden><h4>Rules and Funded rewards</h4><ul>
+<li>Funded: no target, 90% to trader, payout every 7 days, leverage starts 1:10 and can rise to 1:100 with results. No login/trade for 30 days → closed.</li>
+</ul></div><div class="pn" id="challenge-thai-5" hidden><h4>After passing</h4><ul>
+<li>Request Funded Account on the dashboard; processed within 24–72 hours; trade immediately once active. Support: Live Chat or the CS channels supported in the trader's country.</li>
+</ul></div><div class="pn" id="challenge-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Funded profit target?</b> None.</li>
+<li><b>30% discount on a new package after failing Phase 1?</b> No.</li>
+<li><b>Hold overnight / weekend?</b> Yes. News trading? Yes.</li>
+<li><b>Swap on 1-Phase?</b> No, swap-free.</li>
+<li><b>Contract signed?</b> After passing Phase 1.</li>
+<li><b>Funded starting leverage?</b> 1:10.</li>
+<li><b>Payout frequency?</b> Every 7 days. Reward share? 90%.</li>
+</ul></div><div class="pn" id="challenge-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>After passing Phase 1, go to Dashboard → Account Details, choose the passed account and submit the Funded request; it&#x27;s processed within 24–72 hours. The Funded account has no profit target, 3% daily and 6% max loss, 1% risk per trade idea, 90% reward and payouts every 7 days.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Funded request over 72 hours → Risk Team.</p></div></div></details>
+<details class="it" id="t-customize-thai"><summary>Customize<small>Instant $10K–$400K · Challenge $10K–$50K · add-ons</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="customize-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-4">Add-ons</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-5">Which one</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-6">FAQ</button></div><div class="pn" id="customize-thai-0"><h4>What is Customize</h4><ul>
+<li>Build an account around your needs. Two types: Customize Instant ($10,000–$400,000) and Customize Challenge ($10,000–$50,000). Each type has its own conditions.</li>
+</ul></div><div class="pn" id="customize-thai-1" hidden><h4>Why choose it</h4><ul>
+<li>When no standard package fits (e.g. a $40,000 balance). Instant add-ons: EA add-on (required to use an EA) and Max Daily Loss add-on (raises daily loss up to 5%).</li>
+</ul></div><div class="pn" id="customize-thai-2" hidden><h4>How to buy and set up</h4><ul>
+<li>7 steps: choose Customize → Instant or Challenge → balance → optional add-ons → review conditions → pay → trade.</li>
+<li>Instant without add-ons: Daily 2%, Max 4%, target 6%, PC ≤ 30% (under 20%: 50/75/90%; 20–30%: 10%), RC 2%.</li>
+<li>Challenge (1-Phase): Phase 1 Daily 3%, Max 6%, target 10%, PC ≤ 30%; Funded Daily 3%, Max 6%, RC 1%. Challenge supports EA without an add-on.</li>
+</ul></div><div class="pn" id="customize-thai-3" hidden><h4>Examples</h4><ul>
+<li>Instant $100,000, no add-ons: daily $2,000, max $4,000, target $6,000, PC ≤ 30% (under 20%: 50/75/90%; 20–30%: 10%), RC 2%.</li>
+<li>Instant $100,000 + EA add-on: +10% fee; without it no EA trading.</li>
+<li>Challenge $50,000: Phase 1 → Funded; balance selectable, phase conditions fixed.</li>
+</ul></div><div class="pn" id="customize-thai-4" hidden><h4>Add-ons and reward</h4><ul>
+<li>EA +10% fee; Max Daily Loss +45% fee (changes daily loss and max total loss). No add-on = no extra fee, standard conditions.</li>
+<li>Instant reward (PC &lt; 20%, within RC): 50% payouts 1–3, 75% payouts 4–5, 90% from payout 6.</li>
+<li>Challenge follows Daily/Max Loss, consistency and prohibited-conduct rules. No orders within 30 days of purchase → closed.</li>
+</ul></div><div class="pn" id="customize-thai-5" hidden><h4>Which option to choose</h4><ul>
+<li>Decide style and risk tolerance first. Add-ons only if needed: EA add-on for Instant EA users; Max Daily Loss add-on adjusts daily and max loss. Challenge needs no EA add-on.</li>
+</ul></div><div class="pn" id="customize-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Types?</b> Instant and Challenge. Instant range $10K–$400K; Challenge $10K–$50K.</li>
+<li><b>Add-ons required?</b> No; without them standard conditions apply, no fee.</li>
+<li><b>EA add-on fee?</b> +10%. Max Daily Loss add-on? +45%, daily loss up to 5%.</li>
+<li><b>Challenge needs EA add-on?</b> No.</li>
+<li><b>Instant reward?</b> 50% (1–3), 75% (4–5), 90% (6+).</li>
+<li><b>More on Challenge rules?</b> Challenge Guide Book.</li>
+</ul></div></div></details>
+<details class="it" id="t-nopc-thai"><summary>NoPC<small>Instant · 2% / 4% / 6% · RC 1% · best idea ≤ 40%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="nopc-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-5">Tips</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-6">FAQ</button></div><div class="pn" id="nopc-thai-0"><h4>What is NoPC</h4><ul>
+<li>No Profit Consistency rule. Main restriction: no single Trading Idea may exceed 40% of total profit (payout held until profit is spread). Daily 2%, Max 4%, target 6%, RC 1% per idea. Traders can keep opening new ideas. NoPC is an Instant package.</li>
+</ul></div><div class="pn" id="nopc-thai-1" hidden><h4>Why WMT offers it</h4><ul>
+<li>Removes PC so payout can be requested once the target is reached, without waiting a set period. Payout requests open 24 hours after purchase. 40% idea rule still applies.</li>
+</ul></div><div class="pn" id="nopc-thai-2" hidden><h4>How to reach the target</h4><ul>
+<li>$25,000 account: target 6% = $1,500. Idea share = largest idea profit ÷ total profit × 100. Three $500 ideas → 33.33% → allowed.</li>
+<li>Same day + same direction + same symbol = one idea. Daily 2% ($500), Max 4% ($1,000), RC 1% ($250) per idea. Floating losses count toward Daily Loss.</li>
+</ul></div><div class="pn" id="nopc-thai-3" hidden><h4>Withdrawal examples</h4><ul>
+<li>Total $1,500, largest idea $500 → 33.33% → approved.</li>
+<li>Total $1,000, largest idea $500 → 50% → rejected; keep trading new ideas until below 40%.</li>
+</ul></div><div class="pn" id="nopc-thai-4" hidden><h4>Policy</h4><ul>
+<li>Checked before payout: idea ≤ 40%, Daily 2%, Max 4%, RC 1%, target 6%. Review dashboard first. No login and order within 30 days → permanently closed.</li>
+</ul></div><div class="pn" id="nopc-thai-5" hidden><h4>Using it effectively</h4><ul>
+<li>Steady, repeatable trading; each idea ≤ 40%; monitor 2% / 4% / 1%; request only after 6% and the 40% condition are met.</li>
+</ul></div><div class="pn" id="nopc-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Reach 6% and withdraw?</b> Yes, if the other conditions are met.</li>
+<li><b>40% condition?</b> No single idea above 40% of total profit.</li>
+<li><b>PC rule?</b> None; the 40% condition applies instead.</li>
+<li><b>Minimum trading days?</b> None – target can be reached in any timeframe.</li>
+<li><b>Does a 40% rule apply?</b> Not PC, but a per-idea limit: e.g. $700 of $1,500 total = 46.67% → over the limit.</li>
+<li><b>Payout available?</b> From 24 hours after purchase.</li>
+</ul></div></div></details>
+<div class="grp" id="g-trading-rules">Trading rules</div>
+<details class="it" id="t-daily-loss-limit-thai"><summary>Daily loss limit<small>5% / 3% / 2% of initial balance by package, reset each server day</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="daily-loss-limit-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="daily-loss-limit-thai-r">CS reply</button></div><div class="pn" id="daily-loss-limit-thai-0"><h4>What Is Daily Loss?</h4><ul>
+<li>Daily Loss is the maximum amount a trader can lose in a single trading day.</li>
+<li>The limit is calculated from the account's Initial Balance and is set as a percentage.</li>
+<li>Initial Balance is the starting capital the trader received for the account.</li>
+<li>Balance is the account value from closed trades only.</li>
+<li>Equity is Balance plus the floating profit or loss from open positions, and it updates in real time.</li>
+<li>Example: $100,000 × 5% = $5,000, so the Daily Loss Limit is $5,000.</li>
+<li>Equity is what can breach the limit, based on server time.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-1" hidden><h4>Why Is Daily Loss Important?</h4><ul>
+<li>It protects traders from losing too much in one day.</li>
+<li>Balance changes only when trades close, but Equity moves with open positions, so traders should watch Equity rather than Balance alone.</li>
+<li>The daily loss check uses Prev Balance and Prev Equity, the values recorded at the start of each day by server time.</li>
+<li>Traders should monitor Balance and Equity along with server time to calculate and avoid breaching the limit.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-2" hidden><h4>How to Calculate Daily Loss</h4><ul>
+<li>Step 1: Daily Loss Limit = Initial Balance × Daily Loss %. Example: $100,000 × 5% = $5,000.</li>
+<li>Step 2: The daily loss threshold is calculated from Prev Balance and Prev Equity minus the Daily Loss Limit (the higher of the two is used).</li>
+<li>Prev Balance is the Balance at the start of the day, and Prev Equity is the Equity at the start of the day, both based on server time.</li>
+<li>Equity should stay above the threshold for the day.</li>
+<li>Traders should watch real-time Equity so it doesn't fall to the daily limit.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-3" hidden><h4>Example: Prev Equity vs Prev Balance</h4><ul>
+<li>The higher of the previous day's equity or balance is the starting point; threshold = that figure − daily limit. Breach only when equity falls to that threshold.</li>
+<li>Cases where Prev Equity &gt; Prev Balance and the reverse; floating losses count, floating profit at reset can raise the threshold.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-4" hidden><h4>Will the account be closed when equity reaches the limit?</h4><ul>
+<li>Yes. Equity at or below the threshold = breach. The system closes all open positions with market orders.</li>
+<li>Fill prices may differ from the trigger level, so the realised loss can exceed the limit. The limit is not reset during the day.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-5" hidden><h4>How to avoid breaching Daily Loss</h4><ul>
+<li>Monitor equity vs the daily threshold in real time; check the day's figure at the start of each session on the dashboard.</li>
+<li>Avoid holding positions that could push equity near the limit; close early if needed; reduce position size; avoid holding losers overnight.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Calculated from Balance only?</b> No – from the higher of Prev Balance / Prev Equity.</li>
+<li><b>Do floating losses count?</b> Yes, they lower equity.</li>
+<li><b>Equity hits the level while trades are open?</b> Still a breach; positions closed automatically.</li>
+<li><b>Equity recovers later in the day?</b> Breach still stands.</li>
+<li><b>Can the final loss exceed the limit?</b> Yes, due to market movement while closing – this does not mean larger losses are allowed.</li>
+<li><b>Reset?</b> Each new trading day at server time, using that moment's Prev Balance / Prev Equity.</li>
+<li><b>Overnight trades?</b> Their floating P&amp;L affects the next day's base.</li>
+<li><b>Keep trading after a breach?</b> No – account terminated, no reversal.</li>
+<li><b>Same % for every package?</b> No – depends on the package bought; check Daily Loss, Max Loss and package rules.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>Thanks for reaching out. The daily loss limit is measured on equity, including floating profit and loss, and resets each trading day at server time. The full rule and examples are in our FAQ under Daily Loss Limit. I&#x27;ve passed your account to our Risk team to check, and I&#x27;ll get back to you with their answer.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Always: account-specific questions go to the Risk Team before replying.</p></div></div></details>
+<details class="it" id="t-max-loss-limit-thai"><summary>Max loss limit<small>Static: 10% / 6% / 4% of initial balance</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="max-loss-limit-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="max-loss-limit-thai-r">CS reply</button></div><div class="pn" id="max-loss-limit-thai-0"><h4>What is Max Loss?</h4><ul>
+<li>Maximum drawdown allowed on the account, calculated from Initial Balance and checked against equity (not balance). Static threshold.</li>
+<li>$100,000 × 10% = $10,000 limit → threshold $90,000. Equity at or below $90,000 = breach.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-1" hidden><h4>Why Max Loss matters</h4><ul>
+<li>Protects capital, enforces discipline; works as the trader's risk-management system: manage trade risk, enforce loss limits, keep order size in check, avoid oversized losses.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-2" hidden><h4>How to calculate</h4><ul>
+<li>Step 1: Max Loss Limit = Initial Balance × Max Loss % ($10,000).</li>
+<li>Step 2: Threshold = Initial Balance − Max Loss Limit ($90,000).</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-3" hidden><h4>Examples</h4><ul>
+<li>$100K account, balance $92,000, floating loss $1,500 → equity $90,500: safe.</li>
+<li>Floating loss grows to $2,100 → equity $89,900: below $90,000, account failed.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-4" hidden><h4>Can you trade after breaching Max Loss?</h4><ul>
+<li>No. Trading stops, positions are liquidated automatically; a new package is needed to continue.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-5" hidden><h4>How to avoid reaching Max Loss</h4><ul>
+<li>Know your package's limit before trading; track equity (open losses count); limit or close losing positions early.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-6" hidden><h4>FAQ</h4><ul>
+<li>Set by the package; does not change with balance, does not reset daily or by trading days, does not move up with profit.</li>
+<li>After a breach the trader can buy a new account; the old limit is not reset.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>Thanks for your message. The max loss limit is fixed from the account&#x27;s initial balance and is measured on equity, including open positions. The full rule and examples are in our FAQ under Max Loss Limit. I&#x27;ve asked our Risk team to review your account and will update you as soon as I hear back.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Risk Team for anything about a specific account.</p></div></div></details>
+<details class="it" id="t-profit-consistency-thai"><summary>Profit consistency (PC)<small>Best day ÷ total profit; sets payout eligibility and reward</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="profit-consistency-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="profit-consistency-thai-r">CS reply</button></div><div class="pn" id="profit-consistency-thai-0"><h4>What is PC</h4><ul>
+<li>Rule that stops a payout built on one lucky day. PC = best single-day profit ÷ total profit × 100. E.g. total $2,000, best day $400 → 20%.</li>
+<li>Standard limit PC ≤ 20%. "Promotion Profit Consistency" allows payout requests with PC 20–30% on some packages.</li>
+<li>Promotion PC ≤ 30%: Customize (no add-on), 51010, Challenge Phase 1. PC under 20% → 50 / 75 / 90%; PC 20–30% → 10%. 20% limit: 510Zero, Learning Package. Not used: NoPC; Funded accounts from the Challenge are not checked.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-1" hidden><h4>Why it matters</h4><ul>
+<li>Encourages steady profit over many days. A high PC is lowered by normal trading on later days. Deliberate losses or fake trades = Profit Consistency Manipulation → account review or payout rejection.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-2" hidden><h4>How it&#x27;s calculated</h4><ul>
+<li>Best day vs total profit. Total $5,000, best day $1,500 → 30%: passes a 30% package; on a 20% package keep trading until PC ≤ 20%. The best day is never removed; only growing total profit lowers PC.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-3" hidden><h4>Examples</h4><ul>
+<li>Days +$100, +$200 (best), −$50, +$100, +$60 → total $410, PC 48.7% → fails 20%, no payout.</li>
+<li>More days until total $1,000, best day still $200 → PC 20% → passes.</li>
+<li>Best $300 of $1,550 → 19.35% → passes.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-4" hidden><h4>What happens if PC is high</h4><ul>
+<li>Not a violation in itself; keep trading normally. Forcing the ratio down is prohibited. Risk Team reviews trade history, style and suspicious patterns before approving payout. Packages without PC unaffected.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-5" hidden><h4>Lowering PC legitimately</h4><ul>
+<li>Allowed: keep trading the normal plan and add profit over time.</li>
+<li>Manipulation: trades opened only to add profit days, holding/closing positions to shape results, changing lot size or risk to game the ratio → denied payout.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Per trade or per day?</b> Daily results vs total profit.</li>
+<li><b>Reset after the best day?</b> No.</li>
+<li><b>Can trading lower PC?</b> Yes, by adding profit on new days.</li>
+<li><b>Deliberate losses to lower PC?</b> No – manipulation.</li>
+<li><b>Must total profit reach a set amount?</b> No, the ratio matters.</li>
+<li><b>More trading days lower PC?</b> Yes (if profitable).</li>
+<li><b>NoPC uses PC?</b> No.</li>
+<li><b>Check PC before requesting payout?</b> Yes, on the dashboard.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>Profit consistency compares your best trading day with your total profit, and it affects payout eligibility and the reward rate. The full rule, thresholds and examples are in our FAQ under Profit Consistency, and your current figure is shown on the dashboard. If you&#x27;d like us to confirm anything for your account, I&#x27;ll check with our Risk team and get back to you.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Never confirm whether a trader&#x27;s PC or trading pattern is acceptable; ask the Risk Team.</p></div></div></details>
+<details class="it" id="t-risk-consistency-thai"><summary>Risk consistency (RC)<small>Max risk per trade idea, incl. commission and spread</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="risk-consistency-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="risk-consistency-thai-r">CS reply</button></div><div class="pn" id="risk-consistency-thai-0"><h4>What is RC</h4><ul>
+<li>Caps the risk of one Trade Idea as % of initial balance: usually 2%, or 0.5% / 1% by account type. Floating loss, swap, commission and fees count.</li>
+<li>$100K at 2% → $2,000. Three XAUUSD orders risking $700 + $600 + $500 = $1,800 (1.8%) → within limit.</li>
+</ul></div><div class="pn" id="risk-consistency-thai-1" hidden><h4>Why it matters</h4><ul>
+<li>Steady risk and sustainable routine: disciplined sizing, consistent risk per trade, stable habits, fewer over-trading/over-sizing losses, protection from one large loss, long-term stability, predictable strategy.</li>
+</ul></div><div class="pn" id="risk-consistency-thai-2" hidden><h4>How it&#x27;s calculated</h4><ul>
+<li>Initial balance × RC %. Combined risk of all open orders in one Trade Idea must stay under it; include commission and spread.</li>
+</ul></div><div class="pn" id="risk-consistency-thai-3" hidden><h4>Examples (2%)</h4><ul>
+<li>3 BUY GOLD orders totalling 1.5% → compliant.</li>
+<li>4 SELL EURUSD, 1 closed, 2 added (5 open) → violation if combined risk &gt; 2%.</li>
+<li>2 BUY XAUUSD with 2.1% floating loss, not closed → violation.</li>
+<li>3 BUY XAUUSD, 2 closed with 2.1% loss → still a violation.</li>
+<li>BUY and SELL on the same symbol each count; hedging does not reduce RC risk.</li>
+</ul></div><div class="pn" id="risk-consistency-thai-4" hidden><h4>What happens on violation</h4><ul>
+<li>First violation, standard account: reactivated, reward drops to 20%, then recovers to 50/75/90% if rules are followed.</li>
+<li>Account in loss: reactivate only (no reset), continuing from the current balance. Account in profit: choose reactivate (20%) or reset to the initial balance.</li>
+<li>Funded Challenge account (1%): terminated immediately, no reset/reactivate.</li>
+<li>Second violation: terminated (package policies).</li>
+</ul></div><div class="pn" id="risk-consistency-thai-5" hidden><h4>How to avoid</h4><ol>
+<li>Define the Trade Idea before opening. 2. Calculate risk before entry. 3. Track total risk of all orders in the idea. 4. Keep it within 2% (or 0.5%/1%). 5. Don't add orders that exceed it. 6. New idea = fresh calculation after one closes. 7. Check dashboard risk data before adding.</li>
+</ol></div><div class="pn" id="risk-consistency-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>3 orders at 1% each = 1%?</b> No, 3% in one idea.</li>
+<li><b>Opening another order while one is open resets risk?</b> No.</li>
+<li><b>Close an idea then open a new one?</b> Allowed, new limit.</li>
+<li><b>Same as Daily Loss?</b> No – RC is per idea, Daily Loss per day.</li>
+<li><b>Same for every package?</b> No (2%, 0.5% or 1%).</li>
+<li><b>How to avoid?</b> Calculate before entry, check total exposure.</li>
+</ul></div><div class="pn" id="risk-consistency-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>Risk consistency limits the total risk of one trade idea, including commission and spread, as a percentage of the initial balance. The full rule and examples are in our FAQ under Risk Consistency. I&#x27;ve passed your question to our Risk team so they can review your account, and I&#x27;ll come back to you with their answer.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Risk Team decides whether a breach happened and which option applies.</p></div></div></details>
+<details class="it" id="t-scalping-thai"><summary>Scalping<small>Opened and closed in under 2 minutes; scalping P/L and profit each ≤ 40%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="scalping-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="scalping-thai-r">CS reply</button></div><div class="pn" id="scalping-thai-0"><h4>What is scalping</h4><ul>
+<li>Quick open/close for small moves. Orders opened and closed in under 2 minutes are automatically classed as scalping whatever the intent. Tick scalping (many orders in very short timeframes) is not allowed.</li>
+</ul></div><div class="pn" id="scalping-thai-1" hidden><h4>Why the rules matter</h4><ul>
+<li>Fairness; prevents latency arbitrage (feed vs platform delay), abnormal burst volume, and Copy Trade manipulation (mirroring scalps to followers).</li>
+</ul></div><div class="pn" id="scalping-thai-2" hidden><h4>How it&#x27;s calculated</h4><ul>
+<li>Scalping P&amp;L % = scalping profit/loss ÷ account total P&amp;L × 100. Total P&amp;L = ending − starting balance. Must not exceed 40% (both scalping P&amp;L and scalping profit-only).</li>
+</ul></div><div class="pn" id="scalping-thai-3" hidden><h4>Examples ($1,000 account)</h4><ul>
+<li>+$100, −$50, +$200 → scalping P&amp;L $250 (25%), profit-only $300 (30%) → pass.</li>
+<li>+$300, −$150, +$200 → P&amp;L $350 (35%) but profit-only $500 (50%) → fail.</li>
+</ul></div><div class="pn" id="scalping-thai-4" hidden><h4>Policy</h4><ul>
+<li>Not banned; must stay within 40%. System auto-flags sub-2-minute orders; Risk team reviews. Outcomes: payout rejection, reset or termination. CS passes review requests to the Risk Team.</li>
+</ul></div><div class="pn" id="scalping-thai-5" hidden><h4>How to avoid / what counts as evasion</h4><ul>
+<li>Holding just past 2:00 (≈2:01–2:05) to dodge classification – detected.</li>
+<li>Adjusting trades to control the ratio; diluting with extra non-scalping trades – violations.</li>
+</ul></div><div class="pn" id="scalping-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>100% scalping allowed?</b> No, 40% cap.</li>
+<li><b>Under 2 minutes auto-classified?</b> Yes.</li>
+<li><b>When checked?</b> At payout request or on review request.</li>
+<li><b>Payout rejected for scalping?</b> That cycle's profit cancelled; account reactivated or reset.</li>
+<li><b>Reward after violation?</b> 25% on the next payout, then the schedule restarts from 50% (payouts 1–3).</li>
+<li><b>Second violation same profile?</b> Terminated.</li>
+<li><b>Bot/EA used to exploit platform loopholes?</b> If that intent is detected, accounts are terminated without refund. Normal EAs are allowed (see EA / bots).</li>
+</ul></div><div class="pn" id="scalping-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>Trades held for a very short time are counted as scalping, and there is a limit on how much of your profit can come from them. The full rule and examples are in our FAQ under Scalping, and your scalping figures are shown on the dashboard. For a review of your account, I&#x27;ll check with our Risk team and get back to you.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Risk Team.</p></div></div></details>
+<details class="it" id="t-trading-interval-thai"><summary>Trading interval<small>60 minutes after a losing close before the same symbol on another account</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="trading-interval-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="trading-interval-thai-r">CS reply</button></div><div class="pn" id="trading-interval-thai-0"><h4>What is Trading Interval</h4><ul>
+<li>Waiting rule on the same symbol, only when a trader uses 2+ accounts. While account A holds a position on a symbol, B can't open it. After a losing close, wait at least 60 minutes.</li>
+</ul></div><div class="pn" id="trading-interval-thai-1" hidden><h4>Why</h4><ul>
+<li>Prevents Risk Cycling (passing risk between accounts) and cross-account offsetting/hedging on the same instrument; keeps risk managed genuinely per account.</li>
+</ul></div><div class="pn" id="trading-interval-thai-2" hidden><h4>How it works</h4><ul>
+<li>A has open XAUUSD → B can't open XAUUSD until A closes.</li>
+<li>A closes at a loss at 19:50:00 → earliest B entry shown as 20:51:00.</li>
+<li>A closes in profit → B may open immediately.</li>
+</ul></div><div class="pn" id="trading-interval-thai-3" hidden><h4>Examples</h4><ul>
+<li>A sells XAUUSD 19:16, still open at 20:40 (−$3.88); B sells XAUUSD 20:40 → violation.</li>
+<li>A closes 19:50 at a loss; B sells 20:40 (50 min later) → violation.</li>
+</ul></div><div class="pn" id="trading-interval-thai-4" hidden><h4>What happens</h4><ul>
+<li>Trader may ask CS for a pre-payout check (1 time per profile). Risk Team reviews flagged accounts.</li>
+<li>1st violation: may get Reset/Reactivate; next reward 25%, then the schedule restarts from 50% (payouts 1–3). 2nd: Terminated. Reset is not permission to repeat.</li>
+</ul></div><div class="pn" id="trading-interval-thai-5" hidden><h4>How to avoid</h4><ul>
+<li>Before each trade check symbol, other accounts' open positions and last close time. Wait 60 min after a losing close. Correlated symbols (XAUUSD/XAGUSD) may be treated as the same.</li>
+</ul></div><div class="pn" id="trading-interval-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Can't use the same symbol on several accounts?</b> You can, timing rules apply.</li>
+<li><b>XAUUSD on B while A has it open?</b> No.</li>
+<li><b>What to check first?</b> Symbol, open/closed status, time since last close.</li>
+<li><b>60-min wait after a losing close?</b> Yes. After a profitable close? No wait.</li>
+<li><b>Switch XAUUSD→XAGUSD to avoid it?</b> Not reliable; may be reviewed as correlated.</li>
+<li><b>Who decides?</b> Risk Team.</li>
+</ul></div><div class="pn" id="trading-interval-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>When you trade the same symbol on more than one account, the trading interval rule applies, including a waiting time after a losing trade is closed. The full rule and examples are in our FAQ under Trading Interval. If you&#x27;d like your recent trades reviewed, I can ask our Risk team to check before you request a payout.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Pre-checks and any question about specific trades go to the Risk Team.</p></div></div></details>
+<details class="it" id="t-hedge-thai"><summary>Hedging<small>Within one account ≤ 25% of orders; never across accounts</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="hedge-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="hedge-thai-r">CS reply</button></div><div class="pn" id="hedge-thai-0"><h4>What is hedging</h4><ul>
+<li>Opening a position opposite an existing one on the same asset to balance risk. Two cases: within one account, and across accounts. E.g. BUY EURUSD + SELL EURUSD in one account.</li>
+</ul></div><div class="pn" id="hedge-thai-1" hidden><h4>Why it must be managed</h4><ul>
+<li>Cross-account hedging not permitted. Same-account hedging allowed but adds costs (spread, commission, overnight charges). Keep hedge orders ≤ 25% of total orders; exceeding 25% is not automatic termination.</li>
+</ul></div><div class="pn" id="hedge-thai-2" hidden><h4>When trading counts as hedging</h4><ul>
+<li>Buy and sell on the same symbol in the same account at the same time. Hedge Ratio = hedge orders ÷ total orders × 100; keep below 25%.</li>
+</ul></div><div class="pn" id="hedge-thai-3" hidden><h4>Examples</h4><ul>
+<li>One account BUY + SELL XAUUSD → allowed within rules.</li>
+<li>100 orders, 20 hedge → 20%, fine. 100 orders, 40 hedge → 40%, closer review.</li>
+<li>Account A BUY XAUUSD, Account B SELL XAUUSD → cross-account hedge, not permitted; may be terminated at WMT's discretion.</li>
+</ul></div><div class="pn" id="hedge-thai-4" hidden><h4>Policy</h4><ul>
+<li>Same-account allowed (≤ 25% recommended; above may be reviewed). Cross-account = violation, possible termination. Traders can ask CS for review/guidance before continuing.</li>
+</ul></div><div class="pn" id="hedge-thai-5" hidden><h4>Using hedging safely</h4><ul>
+<li>Understand it first; use only as risk management; stay within 25%; never across accounts; monitor overall P&amp;L and keep risk in line with rules.</li>
+</ul></div><div class="pn" id="hedge-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>BUY and SELL same symbol at once?</b> Yes, within one account.</li>
+<li><b>Same-account hedging prohibited?</b> No, keep ≤ 25%.</li>
+<li><b>Across two accounts?</b> No.</li>
+<li><b>50% of orders are hedges?</b> Above 25% → Risk Management review.</li>
+<li><b>Does hedging affect RC?</b> It doesn't exempt from RC (each side counts).</li>
+</ul></div><div class="pn" id="hedge-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>Hedging within the same account is allowed within the limits in our rules, and opening opposite positions across different accounts is not allowed. The full rule and examples are in our FAQ under Hedge. For anything about your own trades, I&#x27;ll check with our Risk team and get back to you.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Risk Team; never confirm or deny a violation.</p></div></div></details>
+<details class="it" id="t-check-interval-scalping-hedge-thai"><summary>Pre-payout check (interval, scalping, hedge)<small>Risk Team review before payout, once per profile</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="check-interval-scalping-hedge-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-1">Process</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-2">Policy</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-4">Review</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-6">FAQ</button></div><div class="pn" id="check-interval-scalping-hedge-thai-0"><h4>What is the pre-payout check</h4><ul>
+<li>Traders can request a review of trading interval, scalping and hedging before requesting a payout. Scalping and hedge P/L are visible on the dashboard; questions via the CS channels supported in the trader's country.</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-1" hidden><h4>What WMT does</h4><ul>
+<li>Trader asks CS via the CS channels supported in the trader's country → CS passes to the Risk Team.</li>
+<li>Example: account 1201 opened trades 14:00:00 and 14:18:40, closed with a $250 loss; account 1202 opened the same symbol at 14:47:15 → gap 28 min 35 s, under the required 60 minutes → violation.</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-2" hidden><h4>Effect on payout</h4><ul>
+<li>No violation → account unaffected. Violation → reset or reactivate, trader may be asked to correct; next Trading Reward 25%, then the schedule restarts from 50% (payouts 1–3).</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-3" hidden><h4>Examples</h4><ul>
+<li>Scalping: $700 of $4,000 profit = 17.5% → OK. $1,350 of $3,000 = 45% → over 40%; after reset and total $6,000 → 22.5%.</li>
+<li>Hedge example on account 1208: buy and sell on the same symbol (same-account hedge, ratio checked against 25%).</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-4" hidden><h4>Risk Team review</h4><ul>
+<li>Interval violations are prohibited conduct; review available once per profile. Same-account hedging allowed (≤ 25% recommended); cross-account hedging prohibited, accounts may be terminated. Reset/reactivate decided by Risk Team.</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-5" hidden><h4>How to avoid impact</h4><ul>
+<li>Keep trades within rules before requesting payout; review own activity; contact CS via the CS channels supported in the trader's country if unsure; Risk Team decides outcome.</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Can my account be checked for interval/scalping/hedge?</b> Yes – give CS the Account ID; CS passes it to the Risk Team.</li>
+<li><b>When can I request?</b> Any time; recommended before a payout request (confirm scalping P/L and hedge on the dashboard).</li>
+<li><b>Are scalping trades always removed?</b> No – Risk Team reviews case by case; payouts aren't automatic.</li>
+<li><b>Wait before opening a new position?</b> Yes, 60 minutes after closing a losing position before the same symbol on another account.</li>
+<li><b>Who decides?</b> The Risk Team; its decision is final.</li>
+<li>Note: the Risk Team's check result (relayed by CS) is expected before submitting the payout; payout may be delayed while review is pending.</li>
+</ul></div></div></details>
+<details class="it" id="t-news-trading-thai"><summary>News trading<small>Allowed; Daily Loss, RC and PC still apply</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="news-trading-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-3">Daily loss</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-6">FAQ</button></div><div class="pn" id="news-trading-thai-0"><h4>What is news trading</h4><ul>
+<li>Trading around major announcements (NFP, CPI, etc.). WMT traders are not prohibited from holding orders through major news.</li>
+</ul></div><div class="pn" id="news-trading-thai-1" hidden><h4>Why be careful</h4><ul>
+<li>Slippage (stop loss may fill far from level) and sudden equity drops that can breach Daily Loss or RC.</li>
+</ul></div><div class="pn" id="news-trading-thai-2" hidden><h4>How the system checks</h4><ul>
+<li>Orders are not blocked during news. Activity is monitored and reviewed after the event; risky activity is recorded and rules applied automatically. E.g. buying XAUUSD just before NFP → reviewed against risk rules.</li>
+</ul></div><div class="pn" id="news-trading-thai-3" hidden><h4>Daily Loss during news</h4><ul>
+<li>Equity can hit the 5% Daily Loss within minutes → account suspended/terminated as a violation. No advance warnings; trader is responsible.</li>
+</ul></div><div class="pn" id="news-trading-thai-4" hidden><h4>Policy</h4><ul>
+<li>Allowed, with three rule sets: Daily Loss (equity below limit = violation), RC (spread/slippage pushing an idea over the limit = violation), PC (one trade's profit pushing PC over 20%/30% by package). Can affect later payouts.</li>
+</ul></div><div class="pn" id="news-trading-thai-5" hidden><h4>Avoiding risk</h4><ul>
+<li>Set stop loss in advance; check remaining Daily Loss before each order; reduce size when direction/volatility is uncertain, avoid holding through high volatility; plan to stay within Daily Loss and RC.</li>
+</ul></div><div class="pn" id="news-trading-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Is news trading prohibited?</b> No.</li>
+<li><b>Will WMT cover a news-driven Daily Loss?</b> No.</li>
+<li><b>Does it affect PC?</b> Yes – PC above 30% means payout conditions not met.</li>
+</ul></div></div></details>
+<details class="it" id="t-overnight-weekend-trading-thai"><summary>Overnight &amp; weekend holding<small>Allowed; limits keep applying</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="overnight-weekend-trading-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-5">What to do</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-6">FAQ</button></div><div class="pn" id="overnight-weekend-trading-thai-0"><h4>Must positions be closed overnight/weekend?</h4><ul>
+<li>No. Holding is allowed; package risk rules still apply.</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-1" hidden><h4>Why be careful</h4><ul>
+<li>Gap risk and wider spreads; equity includes floating P/L and Daily/Max Loss use equity, so positions can push equity to a limit while the trader is away.</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-2" hidden><h4>How it works</h4><ul>
+<li>Holding doesn't exempt from rules; check each symbol's trading hours; prices can be volatile at reopen.</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-3" hidden><h4>Examples</h4><ul>
+<li>Position held past day end continues into next session; weekend positions follow symbol hours at reopen.</li>
+<li>Prev Balance $105,000, Prev Equity $107,000, Daily Loss Limit $4,000 → threshold $107,000 − $4,000 = $103,000.</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-4" hidden><h4>Key rules</h4><ul>
+<li>Allowed; Daily Loss, Max Loss and RC still apply and can be flagged; trading hours vary by symbol (see website).</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-5" hidden><h4>What to do</h4><ul>
+<li>Monitor in order: Equity → Floating P/L → Daily Loss → Max Loss → other conditions. Check instrument hours and news. Close positions if losses near limits.</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Must close before weekend?</b> No.</li>
+<li><b>Can hold over weekend?</b> Yes, rules still apply.</li>
+<li><b>Daily Loss enforced overnight?</b> Yes.</li>
+<li><b>Why do Prev Equity and Prev Balance differ?</b> Open positions from the previous session.</li>
+</ul></div></div></details>
+<details class="it" id="t-ea-bot-thai"><summary>EA / bots<small>Allowed; Customize Instant needs the EA add-on</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="ea-bot-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="ea-bot-thai-1">Account types</button><button type="button" role="tab" aria-selected="false" data-p="ea-bot-thai-2">Policy</button><button type="button" role="tab" aria-selected="false" data-p="ea-bot-thai-3">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="ea-bot-thai-4">Summary</button><button type="button" role="tab" aria-selected="false" data-p="ea-bot-thai-5">FAQ</button></div><div class="pn" id="ea-bot-thai-0"><h4>Rules for EA/Bot</h4><ul>
+<li>EAs run automatically on cTrader and MT5; allowed within WMT rules. Bots exploiting system weaknesses (HFT, latency arbitrage) are prohibited → disqualification, profits withheld pending review.</li>
+</ul></div><div class="pn" id="ea-bot-thai-1" hidden><h4>Account-type difference</h4><ul>
+<li>Standard accounts: EA allowed by default.</li>
+<li>Customize accounts (Challenge and Instant): EA disabled by default; trader must select the EA/Bot Add-On and apply it.</li>
+</ul></div><div class="pn" id="ea-bot-thai-2" hidden><h4>Unpermitted EA</h4><ul>
+<li>Verify EA behaviour first. HFT bots and bots exploiting latency or broker systems → termination, profits may be forfeited.</li>
+</ul></div><div class="pn" id="ea-bot-thai-3" hidden><h4>Checking EA behaviour</h4><ul>
+<li>Review trading logic before deploying; avoid EAs that could breach Daily Loss / Max Loss or other limits.</li>
+</ul></div><div class="pn" id="ea-bot-thai-4" hidden><h4>Summary</h4><ul>
+<li>Allowed on all account types (Customize needs the Add-On). Prohibited: exploiting server lag, HFT, latency arbitrage. $400,000 cap on total funds of EA-linked accounts.</li>
+</ul></div><div class="pn" id="ea-bot-thai-5" hidden><h4>FAQ</h4><ul>
+<li><b>EA on Customize?</b> Yes, with the EA/Bot Add-On.</li>
+<li><b>EA on Standard by default?</b> Yes.</li>
+<li><b>EA = automatic disqualification?</b> No, if it follows the rules.</li>
+<li><b>HFT / latency-arbitrage bots?</b> Prohibited.</li>
+</ul></div></div></details>
+<details class="it" id="t-vpn-vps-ip-address-thai"><summary>VPN, VPS &amp; IP address<small>Allowed if the trader alone uses the account</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="vpn-vps-ip-address-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-1">Rules</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-6">FAQ</button></div><div class="pn" id="vpn-vps-ip-address-thai-0"><h4>What are VPN / VPS / IP</h4><ul>
+<li>VPN: encrypted connection that changes the visible IP. VPS: rented remote server (data centre) to run MT5 or an EA 24/7, with its own IP. IP address: device label online; changes with Wi-Fi, mobile data or VPN. An IP change alone is not automatically a violation.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-1" hidden><h4>Rules</h4><ul>
+<li>VPN and VPS allowed for connecting and trading. Must not support fraud, tax evasion, misconduct or hiding activity. Trader must be the real owner, keep logins private, no one else trades. No VPN to bypass rules, hide linked accounts or hedge across accounts. Company may review and enforce.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-2" hidden><h4>How to use</h4><ul>
+<li>The system sees the VPN/VPS server's IP. Acceptable for connection and continuity, not concealment.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-3" hidden><h4>Examples</h4><ul>
+<li>Allowed: owner uses VPN/VPS for a stable connection or to run an EA; IP changes → no violation.</li>
+<li>Not allowed: Account A trades normally while Account B (same control) counter-trades to offset it via VPN; hiding that accounts are linked; cross-account hedging. Intent decides.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-4" hidden><h4>Policy</h4><ul>
+<li>Not banned. Not permitted: sharing logins, others trading, hiding identity/avoiding verification, cross-account hedging. Company may check accounts and request verification; may change rules.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-5" hidden><h4>Do / avoid</h4><ul>
+<li>Do: legitimate use only, be the owner, secure login, follow rules, cooperate with verification.</li>
+<li>Avoid: sharing accounts/logins, letting others trade, hiding fraud or evading checks, cross-account hedging.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Use VPN/VPS while trading?</b> Yes.</li>
+<li><b>IP change = violation?</b> Not automatically.</li>
+<li><b>Someone else trades my account?</b> No.</li>
+<li><b>VPN to hide identity/avoid verification?</b> No.</li>
+<li><b>VPN to hedge across accounts?</b> No.</li>
+</ul></div></div></details>
+<details class="it" id="t-trading-device-thai"><summary>Trading device<small>Own devices only, never shared</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="trading-device-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-5">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="trading-device-thai-r">CS reply</button></div><div class="pn" id="trading-device-thai-0"><h4>What is a trading device</h4><ul>
+<li>Any computer, tablet, phone or similar used to access a trading account. Each trader uses their own devices; using a device to access another person's account breaks the rules.</li>
+</ul></div><div class="pn" id="trading-device-thai-1" hidden><h4>Why strictly regulated</h4><ul>
+<li>Fair trading and account integrity: each account used only by its own trader, no shared devices or access, prevents misuse that distorts evaluation results.</li>
+</ul></div><div class="pn" id="trading-device-thai-2" hidden><h4>Multiple-device rules</h4><ul>
+<li>Allowed: trader uses own devices in turn/at once. Prohibited: several people using the same account from different devices. Platform may review device usage.</li>
+</ul></div><div class="pn" id="trading-device-thai-3" hidden><h4>Examples</h4><ul>
+<li>Valid: switching between own computer and phone during the day.</li>
+<li>Violation: sharing a device with another person (including family, friends, spouse); different people trading the same account → review, blacklist.</li>
+</ul></div><div class="pn" id="trading-device-thai-4" hidden><h4>Policy and penalties</h4><ul>
+<li>Account review; suspension or device/account blacklisting; payouts withheld pending review; related accounts under strict risk review, possible permanent closure.</li>
+</ul></div><div class="pn" id="trading-device-thai-5" hidden><h4>How to avoid</h4><ul>
+<li>Only own devices; nobody else accesses the account; keep login private; check own device usage; contact support if unsure.</li>
+</ul></div><div class="pn" id="trading-device-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Multiple devices?</b> Yes, if they're yours and you trade.</li>
+<li><b>Trade on someone else's device?</b> Not recommended, even to open one order.</li>
+<li><b>Lend account to a friend?</b> No.</li>
+</ul></div><div class="pn" id="trading-device-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>You can trade from several of your own devices, but a device can&#x27;t be shared with another trader. The full rule is in our FAQ under Trading Device. If you have a question about your account, I&#x27;ll pass it to our Risk team and get back to you.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Risk Team.</p></div></div></details>
+<details class="it" id="t-prohibited-conduct-thai-trading-rules"><summary>Prohibited conduct<small>Denied payout, termination, forfeited fees</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="prohibited-conduct-thai-trading-rules-0">What</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-2">Example</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-3">Allowed</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-4">Avoid</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-5">Policy</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-6">FAQ</button></div><div class="pn" id="prohibited-conduct-thai-trading-rules-0"><h4>What is prohibited conduct</h4><ul>
+<li>Actions that break the spirit of the trading rules even without breaking a formal rule: exploiting bugs, latency or pricing errors (incl. arbitrage); insider/non-public information; front-running; profit or risk consistency manipulation; cross-account hedging; unrealistic or artificial trading; excessive activity; HFT/tick trading exploiting latency or slow feeds; spoofing; gambling-like risk; misuse of automated software or AI; third-party/off-the-shelf strategies; coordinated group trading; copying trades to maximise daily profit.</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-1" hidden><h4>Why WMT has these rules</h4><ul>
+<li>Profit must come from genuine skill, not system flaws or account tricks. Three concern areas: exploiting system errors (pricing, latency, feed, technical weakness, cross-account setups, arbitrage); hiding profit/loss to distort PC; hedging or cycling risk across accounts (transfers, offsets). Timing trades to smooth results is a violation.</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-2" hidden><h4>Examples</h4><ul>
+<li>Falsifying information to pass verification; exploiting latency, platform errors or feed glitches; artificial activity to inflate P&amp;L or PC; opposing positions across accounts; opening on a second account to get around the trading interval; latency or cross-account arbitrage; front-running with non-public information; spoofing (large orders cancelled before execution); gambling-like trading ($5,000 account risking $5,000 on one trade); tick scalping; misuse of AI/bots; copying to inflate effective capital above $400,000; PC manipulation.</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-3" hidden><h4>What is allowed (section 16)</h4><ul>
+<li>Many trades are not prohibited unless excessive/unrealistic or abusing execution. Profitable trading is allowed if legitimate. Different strategies, timeframes, instruments, entries/exits allowed within rules. Hedging within one account allowed (25% cap); cross-account hedging prohibited.</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-4" hidden><h4>How to avoid</h4><ul>
+<li>Scalping allowed, tick scalping not; scalp profit ≤ 40% of total. Hedge within the 25% cap. No same symbol on another account while a losing position is open. Trade your strategy and risk plan, not to hit a daily profit or PC target. No size-up after losses to recover.</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-5" hidden><h4>What happens on deliberate violation</h4><ul>
+<li>Withdrawal rejected even if conditions looked met; affected funds may be forfeited; account closed; future accounts may be refused; fees paid may be forfeited; Funded account may not be issued. Unintentional cases may be handled differently. Funded activity is reviewed too (profits may be removed).</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-6" hidden><h4>FAQ (selection)</h4><ul>
+<li><b>Scalping allowed?</b> Yes; trades opened and closed in under 2 minutes count; scalping P/L and scalping profit each ≤ 40%.</li>
+<li><b>Must I close at exactly 2 min?</b> No – manage by setup, not the timer.</li>
+<li><b>Tick scalping?</b> Prohibited; overall pattern decides, not one short trade.</li>
+<li><b>Low timeframes / many orders a day?</b> Allowed unless excessive or exploitative.</li>
+<li><b>Consecutive losing trades?</b> Allowed; deliberate losses to change PC are manipulation (e.g. $2,000 profit then deliberate $500 loss).</li>
+<li><b>Partial closes / splitting closes across days / small positions overnight to shift profit?</b> Reviewed as possible PC manipulation.</li>
+<li><b>Hedge to keep profit for the next day, or between two accounts (incl. third-party)?</b> No.</li>
+<li><b>Account A buy, B sell?</b> Violation if used to hedge, offset or transfer risk.</li>
+<li><b>Same symbol on several accounts?</b> Trading Interval applies (no new position while a losing one is open; wait 1 hour after a losing close).</li>
+<li><b>Price delays / platform errors?</b> Exploiting them deliberately is prohibited; unintentional errors are not violations.</li>
+<li><b>Arbitrage (latency, one-leg, two-leg, cross-account, broker-to-broker)?</b> Prohibited.</li>
+<li><b>Automation?</b> Not banned; misuse to distort execution or evade limits is.</li>
+<li><b>Size up after losses?</b> No – gambling-like.</li>
+<li><b>Unsure?</b> Don't test it; check the rules or ask.</li>
+</ul></div></div></details>
+<div class="grp" id="g-payout">Payout</div>
+<details class="it" id="t-reward-thai"><summary>Reward<small>Schedules, penalties and FAQ</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="reward-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-4">Policy</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-5">Requirements</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-6">FAQ</button></div><div class="pn" id="reward-thai-0"><h4>What is Reward</h4><ul>
+<li>Share of profit paid on a payout request per the account's profit-split terms; varies by account type, rules and payout number. Check before requesting. WMT does not guarantee trading profit or income.</li>
+</ul></div><div class="pn" id="reward-thai-1" hidden><h4>Why it matters</h4><ul>
+<li>Profit sharing that rewards performance and discipline; following rules consistently keeps reward flowing.</li>
+</ul></div><div class="pn" id="reward-thai-2" hidden><h4>How it&#x27;s calculated</h4><ul>
+<li>Depends on package and rules (Daily/Max Loss, target, RC, PC).</li>
+<li>Instant (bought from 26 Nov 2026, 10:30 GMT-7): 50% payouts 1–3, 75% payouts 4–5, 90% from payout 6.</li>
+<li>RC breach → 20% and reactivation process. PC 20–30% → 10%.</li>
+<li>Challenge Phase 1: target 10%, PC 30%, leverage 1:100. Funded: 90%, RC 1%, leverage 1:10.</li>
+<li>NoPC: a $1,000-profit account's single idea capped at $400 (40%).</li>
+</ul></div><div class="pn" id="reward-thai-3" hidden><h4>Examples</h4><ul>
+<li>Instant RC breach → reactivate at 20%; 50/75/90 tiers; 510Zero 10% when profit is below 6% (Thailand/Indonesia: 8%); Challenge Phase 1 rules; Funded 90% with RC 1%.</li>
+</ul></div><div class="pn" id="reward-thai-4" hidden><h4>If requirements are not met</h4><ul>
+<li>Instant RC breach → reactivation, next reward 20%. PC &gt; 30% → no payout until corrected. Challenge missing target/PC/rules → no Funded account. Funded RC 1% breach → terminated, no reset. NoPC → reset or reactivate depending on conditions.</li>
+</ul></div><div class="pn" id="reward-thai-5" hidden><h4>Meeting the requirements</h4><ul>
+<li>Challenge Phase 1: Daily 3%, Max 6%, target 10%, PC 30%, no RC, 1:100 – follow to pass and advance. (Similar per-package checks apply.)</li>
+<li>Funded: 90%; keep RC within 1%, follow rules, Daily 3% / Max 6%. Check requirements before requesting.</li>
+</ul></div><div class="pn" id="reward-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>RC breached – still paid?</b> Instant (Customize, 51010, 510Zero): reactivate with reward capped at 20%, then back to the schedule. Funded RC 1% breach: terminated, no reset/reactivate.</li>
+<li><b>Instant with PC under 20%?</b> 50% (1–3), 75% (4–5), 90% (6+) if rules followed.</li>
+<li><b>PC 20–30%?</b> 10% (Promotion Profit Consistency).</li>
+<li><b>PC above 30%?</b> No payout. The trader keeps trading until PC is back within the limit.</li>
+<li><b>510Zero target?</b> None; profit under 6% (Thailand/Indonesia: 8%) → 10%; above → 50/75/90 tiers; PC ≤ 20%.</li>
+<li><b>NoPC PC requirement?</b> None; 6% target, single idea ≤ 40% of profit; reward 50/75/90.</li>
+<li><b>Challenge phases?</b> One: Daily 3%, Max 6%, target 10%, PC 30%, no RC, 1:100.</li>
+<li><b>Funded reward?</b> 90%; Daily 3%, Max 6%, RC 1%, leverage 1:10 (up to 1:100); RC breach → terminated.</li>
+</ul></div></div></details>
+<details class="it" id="t-request-payout-thai"><summary>Request payout<small>Profit Request → wallet → withdrawal</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="request-payout-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-2">How</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-3">Example</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-4">Conditions</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-5">Before &amp; after</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="request-payout-thai-r">CS reply</button></div><div class="pn" id="request-payout-thai-0"><h4>What is Request Payout</h4><ul>
+<li>Asking to receive profit from a trading account. Requires target reached, rules followed, KYC complete. Sent from Profit Request on the WMT Dashboard. Approval moves the reward to the Wallet; withdrawing to a payment method is a separate second step.</li>
+</ul></div><div class="pn" id="request-payout-thai-1" hidden><h4>Why check first</h4><ul>
+<li>Confirm target, rule compliance, KYC verified, payment method added, Profit Sharing Rule understood, eligible amount and account details – otherwise rejection or delay.</li>
+</ul></div><div class="pn" id="request-payout-thai-2" hidden><h4>How to request</h4><ol>
+<li>Open the WMT account. 2. Dashboard → Profit Request. 3. Select the eligible account. 4. Check details → Submit. Reviewed within 24 working hours → Approved or Rejected. Approved reward goes to the Wallet.</li>
+</ol></div><div class="pn" id="request-payout-thai-3" hidden><h4>Example: 51010 $100K</h4><ul>
+<li>Target 10%, reached 12%. Daily 5%, Max 10%, PC &lt; 20%, RC 0 of 2 flags – all passed. $12,000 profit × 50% = $6,000 withdrawable. Trader withdraws $5,000 (within $50 min / $10,000 max), processed within 24 working hours.</li>
+</ul></div><div class="pn" id="request-payout-thai-4" hidden><h4>Payout conditions</h4><ul>
+<li>First payout: no Quest. From the second: complete the Quest before requesting.</li>
+<li>24-hour processing from 11 Sep 2026 (Vancouver time, UTC-7); free package ($10K–$100K by original package) if late.</li>
+<li>Wallet: $50 min, $10,000 max per transaction, 24 working hours, Bank / Crypto / Rise / Volet.</li>
+</ul></div><div class="pn" id="request-payout-thai-5" hidden><h4>Before and after</h4><ul>
+<li>Before: target, rules, KYC, payment method, Profit Sharing Rule, eligible amount → Submit.</li>
+<li>After approval: check Wallet and Withdrawable Balance → choose method → enter amount → review fees → confirm.</li>
+</ul></div><div class="pn" id="request-payout-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Request as soon as target is reached?</b> Only if rules/compliance are met.</li>
+<li><b>KYC first?</b> Yes. Payment method first? Yes. Confirm Profit Sharing Rule? Yes. Skip checking rules? No.</li>
+<li><b>First payout Quest?</b> No. Later payouts? Yes, from the 2nd.</li>
+<li><b>Approval withdraws automatically?</b> No, withdraw from the Wallet.</li>
+<li><b>Min/max withdrawal?</b> $50 / $10,000 per transaction. Methods? Bank, Crypto, Rise, Volet.</li>
+<li><b>Withdrawal time?</b> Up to 24 working hours. Fees? Yes, depend on method.</li>
+</ul></div><div class="pn" id="request-payout-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>To request a payout: make sure KYC is verified and a payment method is added, then go to Dashboard → Profit Request, choose the eligible account and submit. It&#x27;s reviewed within 24 working hours. Once approved the reward goes to your wallet, and you withdraw from there separately ($50 minimum, $10,000 per transaction).</p><button class="cp" type="button">Copy</button></div></div></div></details>
+<details class="it" id="t-payout-reject-pending-thai"><summary>Payout pending or rejected<small>Pending is not rejected; reasons and next steps</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="payout-reject-pending-thai-0">What</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-1">Why</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-2">Check</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-3">What to do</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-4">Example</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-5">Policy</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="payout-reject-pending-thai-r">CS reply</button></div><div class="pn" id="payout-reject-pending-thai-0"><h4>Pending or Rejected – what they mean</h4><ul>
+<li>Pending: review against Trading Rules and risk standards is ongoing; not a rejection, even after 24 hours.</li>
+<li>Rejected: review found a trading-rule or risk violation or prohibited practice (incl. deliberately working around a rule). Areas checked: trading interval, scalping, hedging, other prohibited conduct.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-1" hidden><h4>Why</h4><ul>
+<li>System or Risk Team reviews against Payout Conditions and Trading Rules; trader may be asked for more information. Rejection comes by email with the explanation; check against own trading records.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-2" hidden><h4>How to check</h4><ul>
+<li>Before requesting: confirm Payout Conditions, Trading Rules, no prohibited practices; ask WMT to check a trading style if unsure. Pending = awaiting review. Rejected = email with reason. No email or need clarification → contact CS via the CS channels supported in the trader's country.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-3" hidden><h4>What to do</h4><ul>
+<li>Payouts processed within 24 hours. Still Pending after 24 hours → Risk Team must review and decide (not a rejection). Violation found → rejected; email gives reason and appeal steps.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-4" hidden><h4>Examples</h4><ul>
+<li>Pending over 24 hours may still be under review; check email for reason and appeal steps; rejected only after a violation is found.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-5" hidden><h4>What happens</h4><ul>
+<li>Risk Team may ask for information or an interview. Reaching the target does not guarantee approval (history and compliance checked). Rejections by email with reason and appeal steps; contact WMT to dispute.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Pending = rejected?</b> No.</li>
+<li><b>Target reached = approved?</b> Not necessarily.</li>
+<li><b>What does Risk Team check?</b> Trading history and rule compliance – provide requested info promptly.</li>
+<li><b>Rejected – request again?</b> Read the email reason, resolve it first; contact WMT for details.</li>
+<li><b>How long?</b> From 11 Sep 2026, within 24 hours excluding weekends.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-r" hidden><h4>Reply to the trader</h4><div class="tpl"><p>Your payout request is still under review; pending doesn&#x27;t mean it has been rejected. Requests are normally processed within 24 working hours (weekends excluded), but it can take longer if the Risk Team needs more information or an interview. You&#x27;ll receive an email with the result. If the request is rejected, the email lists the reason and the appeal steps; please share a screenshot if anything is unclear and I&#x27;ll pass your questions to the Risk Team.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Hand over:</b> Pending past 24 working hours → Risk Team (check the free-package guarantee). Disputed rejection → Risk Team.</p></div></div></details>
+    </div>
+  </div>
+</div></section>
+<section class="sec" id="escalate"><div class="w">
+  <h2>When to hand over</h2>
+  <p class="lead">CS relays information. Anything about a specific account, the market or charts goes to the Risk Team before replying.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Situation</th><th>CS can</th><th>Hand to</th></tr></thead>
+    <tbody>
+      <tr><td>Daily or max loss breached</td><td>Explain the rule, point to the FAQ. No calculations</td><td>Risk Team for any account-specific answer</td></tr>
+      <tr><td>Payout pending past 24 working hours</td><td>Check whether Risk asked for info/interview</td><td>Risk Team; flag for the free-package guarantee</td></tr>
+      <tr><td>Payout rejected, trader disputes</td><td>Ask for the rejection email</td><td>Risk Team for further review</td></tr>
+      <tr><td>Trader asks for an interval / scalping / hedge pre-check</td><td>Confirm it's once per profile</td><td>Risk Team</td></tr>
+      <tr><td>RC first breach: reset or reactivate</td><td>Point to the FAQ</td><td>Risk Team to apply the choice</td></tr>
+      <tr><td>Suspected device sharing, cross-account hedge, arbitrage</td><td>Don't confirm or deny a violation</td><td>Risk Team</td></tr>
+      <tr><td>Trader asks "is this right?", or about the market or charts</td><td>Don't say right or wrong; point to the FAQ</td><td>Risk Team before any reply</td></tr>
+      <tr><td>Verification email or payment email missing</td><td>Run the checklist</td><td>Risk Team, with the registered email</td></tr>
+      <tr><td>Funded request over 72 hours</td><td>Confirm submission</td><td>Risk Team</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">All hand-overs go to the Risk Team only.</p>
+</div></section>
+
+
+
+<style>
+.ft{background:var(--teal);color:var(--on);padding:36px 0}
+.ft .w{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.ft a{color:var(--on)}.ft b{color:var(--on);margin-right:auto}
+</style>
+<footer class="ft"><div class="w">
+  <b>WeMasterTrade CS handbook · Internal</b>
+  <a href="https://my.wemastertrade.com/">Dashboard</a>
+  <a href="#top">Back to top</a>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const usd=n=>isFinite(n)?'$'+Math.round(n).toLocaleString('en-US'):'–';
+function loss(){
+  const ib=+$('ib').value,[d,m]=$('pk').value.split(',').map(Number);
+  const ref=Math.max(+$('cb').value||ib,+$('ce').value||ib),al=ib*d/100;
+  $('o-dl').textContent=usd(al);$('o-day').textContent=usd(ref-al);$('o-max').textContent=usd(ib*(1-m/100));
+}
+function sched(n){return n<=3?50:n<=5?75:90}
+function rw(){
+  const mk=+$('mk').value,b=+$('bd').value,t=+$('tp').value,n=Math.max(1,Math.floor(+$('pn').value||1)),k=$('rk').value,ib=+$('rib').value;
+  if(!(t>0)){['o-pc','o-rate','o-amt'].forEach(i=>$(i).textContent='–');return}
+  const pc=b/t*100;$('o-pc').textContent=pc.toFixed(1)+'%';
+  let r,why='';
+  if(k==='fund'){r=90;why='Funded accounts: 90%, payout every 7 days.'}
+  else if(k==='nopc'){r=sched(n);why='NoPC has no PC rule; best trade idea must be ≤ 40% of profit and the 6% target met.'}
+  else if(k==='zero'){
+    if(pc>20){r=null;why='510Zero requires PC ≤ 20%.'}
+    else if(ib>0&&t/ib<mk/100){r=10;why='510Zero: profit below '+mk+'% of initial balance pays 10%.'}
+    else{r=sched(n);why='510Zero: profit at or above '+mk+'%, standard schedule.'}
+  } else {
+    if(pc>30){r=null;why='PC above 30%: payout not available yet.'}
+    else if(pc>=20){r=10;why='PC 20–30%: payout allowed at 10%.'}
+    else{r=sched(n);why='PC below 20%: payouts 1–3 at 50%, 4–5 at 75%, 6+ at 90%.'}
+  }
+  $('o-rate').textContent=r==null?'Not eligible':r+'%';
+  $('o-amt').textContent=r==null?'–':usd(t*r/100);
+  $('o-why').textContent=why+' Assumes no RC, interval or scalping penalty.';
+}
+['ib','pk','cb','ce'].forEach(i=>$(i).addEventListener('input',loss));
+['bd','tp','pn','rk','rib','mk'].forEach(i=>$(i).addEventListener('input',rw));
+loss();rw();
+document.querySelectorAll('.tabs button').forEach(bt=>bt.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===bt));
+  $('p-loss').hidden=bt.dataset.t!=='loss';$('p-rw').hidden=bt.dataset.t!=='rw';
+}));
+const items=[...document.querySelectorAll('.it')];
+function showTab(btn){
+  const tb=btn.closest('.tb');
+  tb.querySelectorAll('button').forEach(x=>{const on=x===btn;x.setAttribute('aria-selected',on);document.getElementById(x.dataset.p).hidden=!on});
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.tb button');if(b)showTab(b)});
+function search(){
+  const q=$('q').value.trim().toLowerCase();let hit=null,n=0;
+  items.forEach(el=>{
+    const ok=!q||el.textContent.toLowerCase().includes(q);
+    el.classList.toggle('hide',!ok);
+    if(ok&&q){n++;if(!hit)hit=el}
+    if(q&&ok){
+      el.open=true;
+      const pn=[...el.querySelectorAll('.pn')].find(x=>x.textContent.toLowerCase().includes(q));
+      if(pn){const b=el.querySelector('.tb button[data-p="'+pn.id+'"]');if(b)showTab(b)}
+    } else if(!q) el.open=false;
+  });
+  document.querySelectorAll('.grp').forEach(g=>g.classList.toggle('hide',!!q));
+  $('nores').classList.toggle('hide',!q||n>0);
+  return hit;
+}
+function go(){const h=search();if(h)h.scrollIntoView({block:'start'});else if($('q').value.trim()){const t=$('q').value.trim().toLowerCase();const s=[...document.querySelectorAll('.box,#ref')].find(e=>e.textContent.toLowerCase().includes(t));(s||$('kb')).scrollIntoView({block:'start'})}}
+let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(search,200)});
+$('sf').addEventListener('submit',e=>{e.preventDefault();go()});
+document.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{$('q').value=b.dataset.q;go()}));
+$('openall').addEventListener('click',()=>items.forEach(d=>d.open=true));
+$('closeall').addEventListener('click',()=>items.forEach(d=>d.open=false));
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('.cp');if(!b)return;
+  const txt=b.parentElement.querySelector('p').textContent;
+  try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(_){const r=document.createRange();r.selectNodeContents(b.parentElement.querySelector('p'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'}
+  setTimeout(()=>b.textContent='Copy',1600);
+});
+}
+</script>
+</body>
+</html>

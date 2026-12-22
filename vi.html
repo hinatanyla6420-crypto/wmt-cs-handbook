@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cẩm nang CS WMT</title>
+<meta name="claude:search" content="An internal customer service handbook summarising WeMasterTrade trading rules in English and Vietnamese. Support agents search topics, check package limits in a quick-reference table, calculate a trader's loss levels and reward, copy ready-made English replies and see when to escalate to the Risk Team. Styled like a clean knowledge base with a pastel yellow header and expandable rule cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14110a);--alt:light-dark(#fffcf2,#1c170d);--ink:light-dark(#1a160d,#f2ecdf);--mut:light-dark(#625843,#b9ac8d);--rule:light-dark(#f0e3bd,#3b311d);--teal:#fbe08a;--on:#3a2d00;--tealhi:light-dark(#8a6800,#f3d36b);--lime:#fffaf0;--warn:light-dark(#b93a0c,#ff8a6b);--card:light-dark(#fff,#1e180e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,38px)}h3{font-size:19px}
+a{color:var(--tealhi)}.w{max-width:1240px;margin:0 auto;padding:0 20px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+button,input,select{font:inherit}input,select{font-size:16px}:focus-visible{outline:3px solid #ff6f59;outline-offset:2px}
+.mut{color:var(--mut)}.sm{font-size:14px}.note{font-size:13px;color:var(--mut);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{background:var(--teal);color:var(--on);position:sticky;top:0;z-index:5}
+.top .w{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+.brand{font:700 18px "Inter Tight",sans-serif;color:var(--on);text-decoration:none;margin-right:auto}
+.brand span{color:#7a5500;font-weight:600}
+.lang{color:#fff;background:var(--on);text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:99px;min-height:36px;display:inline-flex;align-items:center}
+.int{font-size:12px;font-weight:600;background:#ff6f59;color:#fff;padding:3px 9px;border-radius:99px}
+.top nav{display:flex;gap:2px;flex-wrap:wrap}
+.top nav a{color:var(--on);text-decoration:none;padding:10px 11px;border-radius:8px;font-size:15px}
+.top nav a:hover{background:#ffffff59}
+@media(max-width:900px){.top nav{display:none}}
+.top .w{row-gap:6px;padding-block:8px}
+</style>
+<header class="top"><div class="w">
+  <a class="brand" href="#top">WeMasterTrade <span>Cẩm nang CS</span></a>
+  <span class="int">Nội bộ</span>
+  <a class="lang" href="index.html" lang="en">English</a>
+  <nav aria-label="Sections">
+    <a href="#ref">Tra nhanh</a><a href="#payout">Reward &amp; payout</a><a href="#kb">Kho kiến thức</a><a href="#escalate">Chuyển tiếp</a>
+  </nav>
+</div></header>
+
+<style>
+.rules{background:#b42318;color:#fff}
+.rules .w{padding-block:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;align-items:start}
+.rules h2{font-size:20px;margin:2px 0 0;color:#fff;white-space:nowrap}
+.rules ol{margin:0;padding-left:1.2em;display:grid;gap:4px;font-size:16px;line-height:1.45}
+.rules b{color:#ffe08a}
+@media(max-width:700px){.rules .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="rules" role="note" aria-label="Lưu ý bắt buộc cho CS"><div class="w">
+  <h2>Lưu ý bắt buộc cho CS</h2>
+  <ol>
+    <li>Trả lời khách <b>đúng rule</b>. <b>Không tính toán</b> cho khách.</li>
+    <li>Khách hỏi "làm như vậy đúng không": <b>không khẳng định đúng hay sai</b>, báo khách check trên FAQ.</li>
+    <li>Mọi vấn đề liên quan đến thị trường, chart, hoặc chưa nắm rõ: <b>hỏi Team Risk trước khi reply</b>.</li>
+    <li>Khi không chắc, <b>không được tự ý reply</b>, phải hỏi Team Risk.</li>
+    <li>CS chỉ là <b>người truyền tải thông tin</b> giữa Team Risk và khách hàng.</li>
+  </ol>
+</div></section>
+<style>
+.hero{background:var(--teal);color:var(--on);padding:36px 0 52px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(32px,5vw,48px);line-height:1.05}
+.hero p{font-size:17px;color:#3d2c00;max-width:36em;margin:.4em 0}
+.search{display:flex;background:#fff;border-radius:12px;padding:6px;margin:22px 0 16px;max-width:560px}
+.search input{flex:1;border:0;padding:10px 12px;background:transparent;color:#14161a;outline:none}
+.search button{border:0;background:var(--on);color:#fff;border-radius:8px;padding:0 18px;min-height:44px;cursor:pointer;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;max-width:560px}
+.chips button{border:1px solid #3a2d0026;background:#ffffffa6;color:var(--on);border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer;font-size:14px}
+.chips button:hover{background:#ffffff99}
+.calc{background:var(--card);color:var(--ink);border-radius:16px;padding:22px;box-shadow:0 20px 50px #0004}
+.tabs{display:flex;gap:6px;margin-bottom:16px;background:var(--alt);padding:4px;border-radius:10px}
+.tabs button{flex:1;border:0;background:transparent;color:var(--ink);min-height:40px;border-radius:8px;cursor:pointer;font-weight:600;font-size:14px}
+.tabs button[aria-selected=true]{background:var(--teal);color:var(--on)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.calc label{display:block;font-size:13px;color:var(--mut);font-weight:500}
+.calc input,.calc select{width:100%;margin-top:4px;padding:10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.out{margin-top:16px;border-top:1px solid var(--rule);padding-top:14px;display:grid;gap:8px}
+.out div{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.out strong{font:700 20px "Inter Tight",sans-serif;color:var(--tealhi);text-align:right}
+.out .big strong{font-size:28px}
+.hero .calc .calcwarn{max-width:none;background:#fde8e6;color:#b42318;font-size:13px;font-weight:600;border-radius:8px;padding:6px 10px;margin:-4px 0 12px}
+.hero .calc .note{color:var(--mut);font-size:13px;margin:12px 0 0}
+</style>
+<section class="hero" id="top"><div class="w">
+  <div>
+    <h1>Trả lời trader nhanh, và đúng luật</h1>
+    <p>Tóm tắt luật giao dịch cho đội hỗ trợ nội bộ. Mỗi chủ đề có luật, hình phạt, mẫu trả lời để copy, và khi nào chuyển Risk Team.</p>
+    <form class="search" id="sf" role="search">
+      <input id="q" type="search" placeholder="Tìm: payout pending, KYC, scalping, 510Zero…" aria-label="Tìm trong cẩm nang">
+      <button type="submit">Tìm</button>
+    </form>
+    <div class="chips" aria-label="Common searches">
+      <button type="button" data-q="pending">Payout pending</button><button type="button" data-q="rejected">Payout bị từ chối</button><button type="button" data-q="daily loss">Vi phạm daily loss</button><button type="button" data-q="profit consistency">PC quá cao</button><button type="button" data-q="interval">Trading interval</button><button type="button" data-q="refund">Hoàn tiền</button><button type="button" data-q="KYC">KYC</button>
+    </div>
+  </div>
+
+  <div class="calc" aria-label="Account calculator">
+    <h3>Kiểm tra số liệu của trader</h3>
+    <p class="calcwarn">Chỉ để CS tự đối chiếu nội bộ. Không gửi kết quả tính cho khách.</p>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-t="loss" id="t-loss">Mức lỗ</button>
+      <button role="tab" aria-selected="false" data-t="rw" id="t-rw">PC &amp; reward</button>
+    </div>
+    <div id="p-loss">
+      <div class="grid2">
+        <label>Initial balance ($)<input id="ib" type="number" value="100000" min="0" inputmode="decimal"></label>
+        <label>Gói<select id="pk">
+          <option value="5,10">51010 / 510Zero (5% / 10%)</option>
+          <option value="3,6">Challenge &amp; Funded (3% / 6%)</option>
+          <option value="2,4">NoPC / Customize (2% / 4%)</option>
+        </select></label>
+        <label>Balance cuối ngày hôm trước ($)<input id="cb" type="number" value="101000" inputmode="decimal"></label>
+        <label>Equity cuối ngày hôm trước ($)<input id="ce" type="number" value="100500" inputmode="decimal"></label>
+      </div>
+      <div class="out">
+        <div class="big"><span>Mức chạm daily loss hôm nay</span><strong id="o-day">–</strong></div>
+        <div><span>Hạn mức daily loss</span><strong id="o-dl">–</strong></div>
+        <div><span>Mức chạm max loss (cố định)</span><strong id="o-max">–</strong></div>
+      </div>
+      <p class="note">Cả hai đều tính trên Equity thời gian thực. Chạm mức là vi phạm.</p>
+    </div>
+    <div id="p-rw" hidden>
+      <div class="grid2">
+        <label>Lãi ngày cao nhất ($)<input id="bd" type="number" value="1500" inputmode="decimal"></label>
+        <label>Tổng lãi ($)<input id="tp" type="number" value="12000" inputmode="decimal"></label>
+        <label>Lần payout thứ<input id="pn" type="number" value="1" min="1" inputmode="numeric"></label>
+        <label>Gói<select id="rk">
+          <option value="std">51010 / Customize</option>
+          <option value="zero">510Zero</option>
+          <option value="nopc">NoPC</option>
+          <option value="fund">Challenge Funded</option>
+        </select></label>
+        <label>Thị trường 510Zero<select id="mk"><option value="6">Đa số thị trường (6%)</option><option value="8">Thái Lan / Indonesia (8%)</option></select></label>
+        <label>Initial balance ($)<input id="rib" type="number" value="100000" inputmode="decimal"></label>
+      </div>
+      <div class="out">
+        <div><span>PC</span><strong id="o-pc">–</strong></div>
+        <div><span>Tỷ lệ reward</span><strong id="o-rate">–</strong></div>
+        <div class="big"><span>Trader nhận</span><strong id="o-amt">–</strong></div>
+      </div>
+      <p class="note" id="o-why">Lịch Instant áp dụng cho gói mua từ 26/11/2026. Giả định không bị phạt RC, interval hay scalping.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sec{padding:60px 0;border-bottom:1px solid var(--rule)}.sec.alt{background:var(--alt)}
+.lead{font-size:17px;color:var(--mut);max-width:46em;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600;background:var(--alt)}
+td b{font-family:"Inter Tight",sans-serif}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--tealhi) 16%,transparent);color:var(--tealhi);white-space:nowrap}
+.tag.o{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:22px}
+.facts div{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px}
+.facts b{display:block;font:700 26px "Inter Tight",sans-serif;color:var(--tealhi)}
+.facts span{font-size:14px;color:var(--mut)}
+</style>
+<section class="sec" id="ref"><div class="w">
+  <h2>Tra nhanh: hạn mức các gói</h2>
+  <p class="lead">Chạm daily hoặc max loss là tài khoản bị chấm dứt. PC, RC và giới hạn trade idea được kiểm tra khi payout.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Gói</th><th>Loại</th><th>Daily loss</th><th>Max loss</th><th>Profit target</th><th>PC</th><th>RC</th><th>Ghi chú</th></tr></thead>
+    <tbody>
+      <tr><td><b>51010</b></td><td><span class="tag">Instant</span></td><td>5%</td><td>10%</td><td>10%</td><td>≤ 30% (20–30% nhận 10%)</td><td>2%¹</td><td>—</td></tr>
+      <tr><td><b>510Zero</b></td><td><span class="tag">Instant</span></td><td>5%</td><td>10%</td><td>Không</td><td>≤ 20%</td><td>2%¹</td><td>Lãi dưới 6% nhận 10% (Thái Lan và Indonesia: dưới 8%)</td></tr>
+      <tr><td><b>Customize Instant</b> (không add-on)</td><td><span class="tag">Instant</span></td><td>2%</td><td>4%</td><td>6%</td><td>≤ 30% (20–30% nhận 10%)</td><td>2%</td><td>$10K–$400K. Dùng EA cần add-on (+10% phí); add-on Max Daily Loss +45% nâng daily loss tới 5%</td></tr>
+      <tr><td><b>NoPC</b></td><td><span class="tag">Instant</span></td><td>2%</td><td>4%</td><td>6%</td><td>Không</td><td>1%</td><td>Idea lớn nhất ≤ 40% tổng lãi; payout từ 24 giờ sau khi mua, không yêu cầu số ngày tối thiểu</td></tr>
+      <tr><td><b>Challenge Phase 1</b></td><td><span class="tag o">Challenge</span></td><td>3%</td><td>6%</td><td>10%</td><td>≤ 30%</td><td>—</td><td>Leverage 1:100, không swap. Customize Challenge $10K–$50K (được dùng EA, không cần add-on)</td></tr>
+      <tr><td><b>Funded</b></td><td><span class="tag o">Challenge</span></td><td>3%</td><td>6%</td><td>Không</td><td>—</td><td>1%²</td><td>Reward 90%, payout mỗi 7 ngày, leverage 1:10 tới 1:100</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">¹ RC không áp dụng cho tài khoản $5K, $10K và $25K; áp dụng cho $50K, $100K và $200K. ² Vi phạm RC trên tài khoản Funded là chấm dứt ngay, không reset.</p>
+  <div class="facts">
+    <div><b>30 ngày</b><span>Không đăng nhập và không có lệnh trong 30 ngày kể từ khi mua → đóng tài khoản vĩnh viễn (mọi gói)</span></div>
+    <div><b>$400K</b><span>Tổng vốn tối đa mỗi trader có tài khoản copy trade hoặc chạy chung EA trên tất cả tài khoản</span></div>
+    <div><b>60 phút</b><span>Chờ sau khi đóng lệnh lỗ mới được mở cùng mã hoặc mã tương quan ở tài khoản khác</span></div>
+    <div><b>&lt; 2 phút</b><span>Lệnh mở và đóng dưới 2 phút là scalping; scalping P/L và lãi scalping mỗi loại ≤ 40% tổng lãi</span></div>
+  </div>
+</div></section>
+
+<style>
+.pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:20px}
+.bars{display:grid;gap:10px;margin-top:10px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14px}
+.bar i{display:block;height:14px;border-radius:7px;background:#f2c94c}
+.bar.lo i{background:var(--warn)}.bar b{text-align:right}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px;margin:10px 0 0}
+.kv dt{color:var(--mut)}.kv dd{margin:0;font-weight:600}
+.box ol,.box ul{padding-left:1.2em;margin:.4em 0;font-size:15px}
+.box p{font-size:15px;margin:.4em 0}
+</style>
+<section class="sec alt" id="payout"><div class="w">
+  <h2>Reward và payout</h2>
+  <p class="lead">Payout được duyệt sẽ vào Wallet trước. Rút từ Wallet về ngân hàng, crypto, Rise hoặc Volet là bước thứ hai, riêng biệt.</p>
+  <div class="pay">
+    <div class="box">
+      <h3>Lịch reward Instant</h3>
+      <p class="sm mut">Gói mua từ 26/11/2026, 10:30 (GMT-7), PC dưới 20%, không vi phạm luật</p>
+      <div class="bars">
+        <div class="bar"><span>Payout 1–3</span><i style="width:50%"></i><b>50%</b></div>
+        <div class="bar"><span>Payout 4–5</span><i style="width:75%"></i><b>75%</b></div>
+        <div class="bar"><span>Payout 6+</span><i style="width:90%"></i><b>90%</b></div>
+        <div class="bar lo"><span>PC 20–30%</span><i style="width:10%"></i><b>10%</b></div>
+        <div class="bar lo"><span>Sau vi phạm RC</span><i style="width:20%"></i><b>20%</b></div>
+        <div class="bar lo"><span>Sau reset*</span><i style="width:25%"></i><b>25%</b></div>
+      </div>
+      <p class="note">PC trên 30%: chưa được payout. Tài khoản Funded: 90%. *Reset do vi phạm trading interval hoặc scalping lần đầu: payout kế tiếp nhận 25%, sau đó lịch tính lại từ 50% (payout 1–3).</p>
+    </div>
+    <div class="box">
+      <h3>Quy trình request</h3>
+      <ol><li>KYC đã duyệt và đã thêm phương thức thanh toán.</li><li>Dashboard → Profit Request → chọn tài khoản đủ điều kiện → Submit.</li><li>Xử lý trong 24 giờ làm việc (không tính thứ Bảy, Chủ nhật). Email báo Approved hoặc Rejected.</li><li>Reward vào Wallet; trader rút riêng.</li><li>Từ payout lần 2: Quest của lần trước phải được duyệt trước khi request, và Quest hiện tại trước khi rút. Quest được review trong 48 giờ.</li></ol>
+      <p class="sm"><b>Ví dụ:</b> 51010 $100K, lãi 12% = $12,000. Payout 1 ở mức 50% → $6,000 vào Wallet.</p>
+    </div>
+    <div class="box">
+      <h3>Rút tiền từ Wallet</h3>
+      <dl class="kv"><dt>Tối thiểu</dt><dd>$50</dd><dt>Tối đa</dt><dd>$10,000 mỗi giao dịch</dd><dt>Xử lý</dt><dd>Trong 24 giờ làm việc</dd><dt>Phương thức</dt><dd>Bank, Crypto, Rise, Volet</dd><dt>Phí</dt><dd>Tùy phương thức</dd></dl>
+      <h3 style="margin-top:18px">Cam kết 24 giờ</h3>
+      <p>Từ 11/9/2026, nếu payout request (không tính Quest hay rút Wallet) không được xử lý trong 24 giờ làm việc sau khi trader đã đủ điều kiện, trader được tặng gói miễn phí: $175 → $10K, $350 → $25K, $650 → $50K, Customize (tổng hạn mức $400K) → $100K. Không áp dụng khi Risk Team cần phỏng vấn hoặc thêm giấy tờ.</p>
+    </div>
+    <div class="box">
+      <h3>Quest</h3>
+      <p>Không cần cho payout đầu. Có hai Quest, đều nộp ở mục Evidence trên dashboard:</p>
+      <ul><li><b>Group cộng đồng</b> (LINE OpenChat, Telegram, Discord hoặc WhatsApp, tùy quốc gia): đăng chứng nhận payout kèm review ngắn, tải ảnh chụp màn hình.</li><li><b>Facebook Community:</b> đăng chứng nhận kèm #WeMasterTrade, chờ admin duyệt, tải ảnh chụp và dán link bài vào Related Link.</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.rl{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px}
+@media(max-width:900px){.rl{grid-template-columns:minmax(0,1fr)}.rl aside{position:static;display:flex;flex-wrap:wrap;gap:6px}}
+.rl aside{position:sticky;top:80px;align-self:start;display:grid;gap:2px}
+.rl aside a{text-decoration:none;color:var(--mut);padding:8px 10px;border-radius:8px;font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.rl aside a:hover{background:var(--alt);color:var(--ink)}
+.rl aside span{font-size:13px}
+.grp{font:700 22px "Inter Tight",sans-serif;margin:30px 0 12px;scroll-margin-top:80px}
+.grp:first-of-type{margin-top:0}
+details{background:var(--card);border:1px solid var(--rule);border-radius:12px;margin-bottom:10px;scroll-margin-top:80px}
+summary{cursor:pointer;list-style:none;padding:15px 48px 15px 18px;font:600 17px "Inter Tight",sans-serif;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:11px;font-size:24px;color:var(--tealhi);font-weight:400}
+details[open] summary::after{content:"–"}
+summary small{display:block;font:400 14px Inter,sans-serif;color:var(--mut);margin-top:2px}
+.bd{padding:0 18px 16px;font-size:15.5px}
+.tb{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--rule);padding-bottom:10px;margin-bottom:4px}
+.tb button{border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:99px;padding:0 14px;min-height:36px;cursor:pointer;font-size:14px;font-weight:500}
+.tb button[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.tb button.rt{border-color:color-mix(in srgb,var(--warn) 50%,transparent);color:var(--warn)}
+.tb button.rt[aria-selected=true]{background:var(--warn);color:#fff}
+.pn h4{margin:14px 0 6px;font-size:16px;font-family:"Inter Tight",sans-serif}
+.pn p{margin:.35em 0}.pn ul,.pn ol{margin:.35em 0;padding-left:1.25em}.pn li{margin:.25em 0}
+.tpl{position:relative;background:color-mix(in srgb,var(--tealhi) 7%,var(--card));border:1px solid color-mix(in srgb,var(--tealhi) 30%,transparent);border-radius:8px;padding:12px 90px 12px 14px;margin:8px 0;font-size:15px}
+.tpl p{margin:0}
+.cp{position:absolute;top:8px;right:8px;border:0;background:var(--teal);color:#fff;border-radius:6px;padding:0 12px;min-height:36px;cursor:pointer;font-size:13px;font-weight:600}
+.esc{border-left:3px solid var(--warn);padding:4px 0 4px 12px;margin:10px 0;font-size:15px}
+.esc b{color:var(--warn)}
+.warnline{background:color-mix(in srgb,var(--warn) 12%,transparent);color:var(--warn);border-radius:8px;padding:8px 12px;font-size:14px;font-weight:600;margin:0 0 10px}
+.src{font-size:13px;display:inline-block;margin-top:10px}
+.hide{display:none!important}
+#nores{padding:18px;background:var(--card);border:1px dashed var(--rule);border-radius:12px}
+.kbtools{display:flex;gap:8px;flex-wrap:wrap;margin:-8px 0 20px}
+.kbtools button{border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:8px;min-height:40px;padding:0 14px;cursor:pointer;font-size:14px}
+</style>
+<section class="sec" id="kb"><div class="w">
+  <h2>Kho kiến thức: đủ 30 chủ đề</h2>
+  <p class="lead">Mọi chủ đề trong guide, mỗi bài là một tab (Là gì, Tại sao, Cách làm, Ví dụ, Chính sách, Cách tránh, FAQ), kèm mẫu trả lời cho các câu CS hay bị hỏi.</p>
+  <div class="kbtools"><button type="button" id="openall">Mở tất cả</button><button type="button" id="closeall">Thu gọn</button></div>
+  <div class="rl">
+    <aside aria-label="Knowledge base groups"><a href="#g-dashboard">Dashboard <span>7</span></a><a href="#g-package">Gói tài khoản <span>6</span></a><a href="#g-trading-rules">Luật giao dịch <span>14</span></a><a href="#g-payout">Payout <span>3</span></a></aside>
+    <div id="rlist">
+      <p id="nores" class="hide">Không tìm thấy. Thử “loss”, “payout”, “KYC” hoặc tên gói.</p>
+      <div class="grp" id="g-dashboard">Dashboard</div>
+<details class="it" id="t-registration-email-verification-process-thai"><summary>Đăng ký &amp; xác minh email<small>Đăng ký, email xác minh, không nhận được email</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="registration-email-verification-process-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-4">Không có email</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-5">Vẫn chưa có</button><button type="button" role="tab" aria-selected="false" data-p="registration-email-verification-process-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="registration-email-verification-process-thai-r">Mẫu trả lời</button></div><div class="pn" id="registration-email-verification-process-thai-0"><h4>Đăng ký và xác minh email là gì?</h4><ul>
+<li>Sign Up tạo tài khoản WMT để vào Dashboard. Form: họ tên, email, số điện thoại, mật khẩu + nhập lại; mã giới thiệu tùy chọn; đồng ý điều khoản. Dùng email của chính mình. Xác minh email để chứng minh quyền sở hữu và kích hoạt tài khoản; email đã xác minh dùng để đăng nhập và nhận thông báo.</li>
+</ul></div><div class="pn" id="registration-email-verification-process-thai-1" hidden><h4>Vì sao quan trọng?</h4><ul>
+<li>Kích hoạt tài khoản, nhận thông báo, vào Dashboard, tăng bảo mật. Chưa xác minh thì chưa dùng đầy đủ được.</li>
+</ul></div><div class="pn" id="registration-email-verification-process-thai-2" hidden><h4>Cách đăng ký và xác minh</h4><ol>
+<li>Mở trang đăng ký chính thức. 2. Điền tên, email, số điện thoại, mật khẩu, mã giới thiệu (nếu có) → Create Account. 3. Mở email xác minh → Verify Account. 4. Đăng nhập.</li>
+</ol></div><div class="pn" id="registration-email-verification-process-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>example@gmail.com → Create Account → mở hộp thư → Verify Email → đăng nhập bằng email và mật khẩu.</li>
+</ul></div><div class="pn" id="registration-email-verification-process-thai-4" hidden><h4>Không nhận được email xác minh</h4><ul>
+<li>Chưa xác minh thì không vào được hệ thống. Kiểm tra Spam/Junk, Promotions (Gmail), All Mail; chuyển vào hộp thư chính và đánh dấu "Not Spam".</li>
+<li>Mỗi email một profile; KYC chỉ làm một lần – không tạo thêm profile để lách.</li>
+</ul></div><div class="pn" id="registration-email-verification-process-thai-5" hidden><h4>Vẫn chưa có email</h4><ol>
+<li>Kiểm tra chính tả (gmial.com và gmail.com). 2. Kiểm tra mọi thư mục. 3. Yêu cầu gửi lại, chờ vài phút. 4. Kiểm tra lỗi gõ, dấu cách, Caps Lock; đúng email đã đăng ký. 5. Liên hệ CS qua các kênh CS mà quốc gia của trader hỗ trợ kèm email đã đăng ký.</li>
+</ol></div><div class="pn" id="registration-email-verification-process-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Đăng ký có mất phí?</b> Miễn phí.</li>
+<li><b>Được bao nhiêu tài khoản?</b> Mỗi email một profile; không giới hạn số tài khoản (port) mua.</li>
+<li><b>Không có email xác minh?</b> Kiểm tra Spam/Junk; sau đó liên hệ CS qua các kênh CS mà quốc gia của trader hỗ trợ.</li>
+</ul></div><div class="pn" id="registration-email-verification-process-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>Please check that the email address was typed correctly, then look in Inbox, Spam/Junk, Promotions and All Mail, and request a resend if needed. If it still hasn&#x27;t arrived after a few minutes, send me the email you registered with and I&#x27;ll ask our team to check it.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Risk Team, kèm email đã đăng ký.</p></div></div></details>
+<details class="it" id="t-dashboard-access-process-thai"><summary>Truy cập Dashboard<small>Đăng nhập và những gì Dashboard hiển thị</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="dashboard-access-process-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="dashboard-access-process-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="dashboard-access-process-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="dashboard-access-process-thai-3">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="dashboard-access-process-thai-4">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="dashboard-access-process-thai-5">FAQ</button></div><div class="pn" id="dashboard-access-process-thai-0"><h4>Dashboard là gì?</h4><ul>
+<li>Nơi trader xem trạng thái tài khoản, Balance, Equity, P/L, daily và max loss, RC và PC, reward, điều kiện payout và lịch sử. Không đảm bảo lợi nhuận; trader tự theo dõi dữ liệu của mình.</li>
+</ul></div><div class="pn" id="dashboard-access-process-thai-1" hidden><h4>Vì sao nên dùng thường xuyên?</h4><ul>
+<li>Theo dõi Balance/Equity/P&amp;L, Daily và Max Loss, RC/PC, kiểm tra điều kiện payout, xem lịch sử, báo Support nếu dữ liệu sai.</li>
+</ul></div><div class="pn" id="dashboard-access-process-thai-2" hidden><h4>Cách đăng nhập</h4><ol>
+<li>Vào website WMT, nhập thông tin đăng nhập. 2. Bấm Login. 3. Hệ thống chuyển đến Dashboard. 4. Chọn tài khoản giao dịch. Không đăng nhập được → kiểm tra thông tin, "Forgot Password", hoặc Support.</li>
+</ol></div><div class="pn" id="dashboard-access-process-thai-3" hidden><h4>Luật sử dụng</h4><ul>
+<li>Trader là người dùng và người ra quyết định; không chia sẻ đăng nhập; Dashboard để xem, không đảm bảo kết quả; tuân thủ luật tài khoản; liên hệ Support khi có vấn đề.</li>
+</ul></div><div class="pn" id="dashboard-access-process-thai-4" hidden><h4>Trader nên làm gì?</h4><ul>
+<li>Đăng nhập thường xuyên; theo dõi Balance, Equity, Daily Loss, Max Loss; xem RC và luật; kiểm tra điều kiện payout trước khi request; dùng lịch sử để điều chỉnh; báo lỗi.</li>
+</ul></div><div class="pn" id="dashboard-access-process-thai-5" hidden><h4>FAQ</h4><ul>
+<li><b>Là gì?</b> Nơi theo dõi tài khoản WMT.</li>
+<li><b>Dùng trên điện thoại?</b> Được, qua trình duyệt di động.</li>
+<li><b>Nhiều thiết bị?</b> Được; trader vẫn chịu trách nhiệm.</li>
+<li><b>Quên mật khẩu?</b> "Forgot Password" hoặc Support.</li>
+<li><b>Đăng nhập xong kiểm tra gì?</b> Thông tin tài khoản và dữ liệu giao dịch.</li>
+<li><b>Có hiển thị luật?</b> Hiển thị dữ liệu liên quan đến luật của bạn.</li>
+</ul></div></div></details>
+<details class="it" id="t-package-purchase-process-thai"><summary>Mua gói, thanh toán &amp; hoàn tiền<small>Checkout, chuyển khoản, không hoàn tiền</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="package-purchase-process-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-5">Trước khi mua</button><button type="button" role="tab" aria-selected="false" data-p="package-purchase-process-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="package-purchase-process-thai-r">Mẫu trả lời</button></div><div class="pn" id="package-purchase-process-thai-0"><h4>WeMasterTrade là gì?</h4><ul>
+<li>Prop firm cấp tài khoản funded cho trader. Challenge Funding (chứng minh kỹ năng qua luật lợi nhuận và rủi ro) hoặc Instant Funding (có tài khoản funded ngay). Mua trên website, thanh toán, nhận thông tin đăng nhập qua email. Trader được chia lãi theo luật của công ty.</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-1" hidden><h4>Vì sao phải chọn đúng gói?</h4><ul>
+<li>So sánh loại tài khoản, size, daily loss, max loss, target, PC, RC và tỷ lệ chia lãi. Gói lớn nhất không tự động là tốt nhất. Lúc thanh toán kiểm tra phương thức, mã giảm giá và tổng tiền.</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-2" hidden><h4>Cách mua</h4><ul>
+<li>Đăng nhập → Dashboard → chọn gói → "Go to Checkout" → phương thức thanh toán → mã giảm giá → "Apply" → kiểm tra tổng → thanh toán → kiểm tra email nhận thông tin tài khoản (cả Spam/Promotions).</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-3" hidden><h4>Ví dụ mua hàng</h4><ul>
+<li>Dashboard → gói → Go to Checkout → phương thức → nhập mã + Apply → kiểm tra giảm giá và tổng → thanh toán → email có MT5 login, password, server → cài MT5, đăng nhập, giao dịch.</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-4" hidden><h4>Chính sách thanh toán và hoàn tiền</h4><ul>
+<li>Thẻ, chuyển khoản, crypto. Đã mua thì nhìn chung không hủy hay hoàn tiền. Không có phí hàng tháng hay subscription. Đọc Terms and Conditions, Refund Policy và Trading Rules trước khi bấm "Check Out".</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-5" hidden><h4>Trước khi mua</h4><ul>
+<li>Đúng gói, đúng phương thức thanh toán, nhập mã trước khi bấm "Apply". Thanh toán xong kiểm tra email (Spam, Junk, Promotions). Nhập MT5 hoặc cTrader login, password, server. Gặp vấn đề → liên hệ CS qua các kênh CS mà quốc gia của trader hỗ trợ.</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Phương thức thanh toán?</b> Thẻ tín dụng/ghi nợ, chuyển khoản, crypto.</li>
+<li><b>Dùng mã giảm giá được không?</b> Được nếu có – nhập trên dashboard hoặc lúc checkout.</li>
+<li><b>Chuyển khoản thế nào?</b> Lấy thông tin ngân hàng trên dashboard, chuyển đúng số tiền, tải biên lai lên website, chờ xác nhận.</li>
+<li><b>Đã trả tiền nhưng không có email?</b> Kiểm tra Spam/Junk/Promotions, rồi liên hệ CS qua các kênh CS mà quốc gia của trader hỗ trợ.</li>
+<li><b>Có thông tin tài khoản rồi?</b> Cài MT5, đăng nhập bằng login/password/server, giao dịch.</li>
+</ul></div><div class="pn" id="package-purchase-process-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>Thanks for reaching out. As set out in the Refund Policy accepted at checkout, a purchased package generally can&#x27;t be cancelled or refunded. I&#x27;m happy to help you get started on the account or pick a package that fits your trading better next time.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Lỗi thanh toán hoặc không có email tài khoản → Risk Team, kèm email đã đăng ký.</p></div></div></details>
+<details class="it" id="t-account-mt5-access-process-thai"><summary>Truy cập tài khoản MT5<small>Đăng nhập, server, luật sử dụng</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="account-mt5-access-process-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="account-mt5-access-process-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="account-mt5-access-process-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="account-mt5-access-process-thai-3">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="account-mt5-access-process-thai-4">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="account-mt5-access-process-thai-5">FAQ</button></div><div class="pn" id="account-mt5-access-process-thai-0"><h4>MT5 là gì?</h4><ul>
+<li>MetaTrader 5 dùng để đặt/hủy lệnh, xem biểu đồ, phân tích, theo dõi lệnh mở và lịch sử. Ba thông tin đăng nhập: số tài khoản, mật khẩu, tên server. Dashboard = quản lý tài khoản; MT5 = khớp lệnh.</li>
+</ul></div><div class="pn" id="account-mt5-access-process-thai-1" hidden><h4>Vì sao phải đăng nhập đúng?</h4><ul>
+<li>Vào đúng tài khoản (Balance, Equity, lệnh, giao dịch). Sai ID/mật khẩu/server → không đăng nhập, không xem dữ liệu, không quản lý lệnh được.</li>
+</ul></div><div class="pn" id="account-mt5-access-process-thai-2" hidden><h4>Cách đăng nhập</h4><ol>
+<li>Cài MT5 trên máy tính hoặc điện thoại. 2. Settings → New Account. 3. Nhập server WMT cấp (ví dụ WeMasterTrade-Virtual). 4. Nhập MT5 ID và mật khẩu → Sign In. 5. Kiểm tra số tài khoản, Balance, Equity, Market Watch, biểu đồ, chức năng giao dịch hiển thị. 6. Nếu không, kiểm tra lại ID, mật khẩu, server, internet.</li>
+</ol></div><div class="pn" id="account-mt5-access-process-thai-3" hidden><h4>Luật sử dụng</h4><ul>
+<li>Chủ tài khoản tự đăng nhập và tự giao dịch; giữ kín đăng nhập; không chia sẻ hoặc gian lận; kết nối ổn định (Wi-Fi, 4G/5G). MT5 không miễn luật WMT (Daily/Max Loss, RC, PC, hedge, scalping/tick scalping, trading interval…).</li>
+</ul></div><div class="pn" id="account-mt5-access-process-thai-4" hidden><h4>Trader nên làm gì?</h4><ol>
+<li>Lưu MT5 ID, mật khẩu, server. 2. Kiểm tra thông tin trước khi đăng nhập. 3. Xác nhận đúng tài khoản trước khi giao dịch. 4. Giữ kín đăng nhập. 5. Internet ổn định. 6. Không đăng nhập được → Support.</li>
+</ol></div><div class="pn" id="account-mt5-access-process-thai-5" hidden><h4>FAQ</h4><ul>
+<li><b>Cần thông tin gì?</b> MT5 ID, mật khẩu, server.</li>
+<li><b>Điện thoại và máy tính?</b> Được – iOS, Android, Windows, macOS.</li>
+<li><b>Nhiều thiết bị?</b> Được, nếu chỉ trader sử dụng.</li>
+<li><b>VPS?</b> Được, chỉ trader sử dụng.</li>
+<li><b>Không đăng nhập được?</b> Kiểm tra ID, mật khẩu, server, internet.</li>
+<li><b>Luật quan trọng nhất?</b> Giữ kín đăng nhập; chỉ chủ tài khoản được dùng.</li>
+</ul></div></div></details>
+<details class="it" id="t-kyc-verification-process-thai"><summary>Xác minh KYC<small>Giấy tờ, quy định file, duyệt 24–48 giờ</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="kyc-verification-process-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="kyc-verification-process-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="kyc-verification-process-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="kyc-verification-process-thai-3">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="kyc-verification-process-thai-4">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="kyc-verification-process-thai-5">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="kyc-verification-process-thai-r">Mẫu trả lời</button></div><div class="pn" id="kyc-verification-process-thai-0"><h4>KYC là gì?</h4><ul>
+<li>Know Your Customer: xác minh danh tính bằng thông tin và giấy tờ chính xác, còn hiệu lực.</li>
+<li>Danh tính: một giấy tờ – CCCD/ID card hoặc hộ chiếu. Địa chỉ: một giấy tờ chứng minh – bằng lái xe, sao kê ngân hàng gần nhất, hoặc hóa đơn tiện ích (điện, internet, nước). ID card cũng có thể dùng làm chứng minh địa chỉ.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-1" hidden><h4>Vì sao phải làm KYC?</h4><ul>
+<li>Bắt buộc trước khi payout. Nhập thông tin chính xác, dùng giấy tờ của chính mình, chọn đúng quốc gia cấp và loại giấy tờ, tải ảnh đạt yêu cầu. Dùng danh tính người khác hoặc giấy tờ không đạt → bị từ chối.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-2" hidden><h4>Cách làm KYC</h4><ul>
+<li>Dashboard → Profile → tab xác minh danh tính → "Verify now". Kiểm tra họ tên và ngày sinh khớp giấy tờ; chọn giấy tờ, nhập thông tin; tải ảnh rõ nét.</li>
+<li>Định dạng JPG/JPEG, PNG, DOCX, PDF; tối đa 10 MB mỗi file. Sao kê ngân hàng: bản mới nhất, không đặt mật khẩu.</li>
+<li>Duyệt thường 24–48 giờ, thứ Hai–thứ Sáu (trừ cuối tuần và ngày lễ). Hỏi đáp: liên hệ CS qua các kênh CS mà quốc gia của trader hỗ trợ.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-3" hidden><h4>Chính sách</h4><ul>
+<li>Thông tin thật, chỉ dùng giấy tờ của mình, đúng quốc gia và loại giấy tờ. Mỗi trader một email và một profile. Hồ sơ không đạt sẽ bị chậm hoặc không được duyệt.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-4" hidden><h4>Trader nên làm gì?</h4><ul>
+<li>Trước: giấy tờ còn hạn, khớp thông tin đăng ký. Trong khi làm: chọn quốc gia và loại giấy tờ, làm theo hướng dẫn, kiểm tra mọi ảnh rõ và đủ. Gặp vấn đề → liên hệ CS qua các kênh CS mà quốc gia của trader hỗ trợ. Thời gian duyệt có thể thay đổi theo lượng hồ sơ.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-5" hidden><h4>FAQ</h4><ul>
+<li><b>KYC là gì?</b> Xác minh danh tính.</li>
+<li><b>Giấy tờ gì?</b> ID card hoặc hộ chiếu + chứng minh địa chỉ.</li>
+<li><b>Dùng giấy tờ người khác?</b> Không.</li>
+<li><b>Nhiều email?</b> Không – một email, một profile.</li>
+<li><b>Quên email hoặc lỡ tạo profile thứ hai?</b> Liên hệ support.</li>
+<li><b>Liên hệ?</b> CS, qua các kênh CS mà quốc gia của trader hỗ trợ.</li>
+</ul></div><div class="pn" id="kyc-verification-process-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>For KYC please upload one identity document (ID card or passport) and one proof of address (driving licence, latest bank statement without a password, or a utility bill; your ID card can also count). Files can be JPG, PNG, DOCX or PDF up to 10 MB, and the details must match your profile. Review usually takes 24–48 hours on weekdays.</p><button class="cp" type="button">Copy</button></div></div></div></details>
+<details class="it" id="t-trading-history-thai"><summary>Lịch sử giao dịch<small>WeTraders → tài khoản → Trading History</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="trading-history-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="trading-history-thai-1">Kiểm tra</button><button type="button" role="tab" aria-selected="false" data-p="trading-history-thai-2">Hình minh họa</button><button type="button" role="tab" aria-selected="false" data-p="trading-history-thai-3">Tại sao kiểm tra</button><button type="button" role="tab" aria-selected="false" data-p="trading-history-thai-4">Nên làm gì</button><button type="button" role="tab" aria-selected="false" data-p="trading-history-thai-5">FAQ</button></div><div class="pn" id="trading-history-thai-0"><h4>Trading History là gì?</h4><ul>
+<li>Xem kết quả và hoạt động mua/bán của tài khoản: Symbol, Order ID, Type, Lots, Open/Close Price, P/L, Open/Close Time, Commission, Swap, SL/TP. Đường dẫn: đăng nhập → WeTraders → chọn tài khoản → Trading History.</li>
+</ul></div><div class="pn" id="trading-history-thai-1" hidden><h4>Cách kiểm tra</h4><ul>
+<li>Đăng nhập → WeTraders → tài khoản → Trading History. Xem giờ mở/đóng, lot, P/L để xác nhận giao dịch đúng luật.</li>
+</ul></div><div class="pn" id="trading-history-thai-2" hidden><h4>Cách xem (có ảnh minh họa)</h4><ul>
+<li>Cùng đường dẫn; đối chiếu dữ liệu với Trading Rules để xác nhận tuân thủ.</li>
+</ul></div><div class="pn" id="trading-history-thai-3" hidden><h4>Nếu không kiểm tra</h4><ul>
+<li>Không thể xác nhận lệnh và P/L ghi nhận khớp với hoạt động và luật trước khi request payout.</li>
+</ul></div><div class="pn" id="trading-history-thai-4" hidden><h4>Nên làm gì?</h4><ul>
+<li>Xem thường xuyên: theo dõi kết quả, kiểm tra P/L và lịch sử lệnh, xác nhận tuân thủ luật trước mỗi lần payout.</li>
+</ul></div><div class="pn" id="trading-history-thai-5" hidden><h4>FAQ</h4><ul>
+<li><b>Xem ở đâu?</b> WeTraders → tài khoản → Trading History.</li>
+<li><b>Hiển thị gì?</b> Symbol, Order ID, loại lệnh, lot, giá, P/L, thời gian, commission, swap, SL/TP.</li>
+<li><b>Kiểm tra trước khi payout?</b> Có.</li>
+<li><b>Thấy dữ liệu không hiểu?</b> Nhờ WMT kiểm tra và giải thích.</li>
+</ul></div></div></details>
+<details class="it" id="t-post-payout-quest-process-thai"><summary>Quest sau payout<small>Group cộng đồng và Facebook, từ payout lần 2</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="post-payout-quest-process-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-3">Các bước</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-4">Điều kiện</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="post-payout-quest-process-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="post-payout-quest-process-thai-r">Mẫu trả lời</button></div><div class="pn" id="post-payout-quest-process-thai-0"><h4>Quest là gì?</h4><ul>
+<li>Hoạt động chia sẻ chứng nhận payout của WMT để mở khóa payout. Quest 1: chia sẻ trong group cộng đồng (LINE OpenChat, Telegram, Discord hoặc WhatsApp, tùy quốc gia). Quest 2: chia sẻ lên Facebook. Tải ảnh chụp và URL công khai của bài đăng lên Client Dashboard; khi được duyệt sẽ được ghi nhận và liên kết với Wallet.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-1" hidden><h4>Vì sao phải làm Quest?</h4><ul>
+<li>Để xác minh payout và việc chia sẻ chứng nhận; Quest được review trước khi giải phóng tiền trong Wallet. Làm theo thứ tự, bằng chứng phải chính xác.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-2" hidden><h4>Cách làm từng Quest</h4><ul>
+<li>Quest 1 (group cộng đồng – LINE OpenChat, Telegram, Discord hoặc WhatsApp, tùy quốc gia): tham gia, đăng chứng nhận kèm review ngắn, chụp màn hình, tải lên mục Evidence, gửi.</li>
+<li>Quest 2 (Facebook): tham gia Facebook Community, tạo bài mới có chứng nhận payout, viết về lần payout, thêm #WeMasterTrade, kêu gọi tương tác, copy link bài, gửi ảnh chụp ở Evidence và link ở Related Link.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-3" hidden><h4>Các bước Quest và payout</h4><ul>
+<li>Request payout lần 1 tạo Quest 1; được rút Wallet. Để request lần 2, hoàn thành Quest 1 (tạo Quest 2), rồi rút. Từ lần 3, hoàn thành Quest của lần trước rồi mới request. Mỗi lần duyệt mở khóa bước tiếp theo.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-4" hidden><h4>Yêu cầu</h4><ul>
+<li>Kiểm tra mình đang nợ Quest nào trước khi request; các lần sau cần Quest trước đó được duyệt. Được rút Wallet không cần Quest đến lần payout thứ hai, sau đó bắt buộc Quest trước. Bằng chứng: ảnh chụp + URL; review tối đa 48 giờ.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-5" hidden><h4>Khách hàng cần làm gì?</h4><ul>
+<li>Kiểm tra Quest đang nợ, làm chính xác, tải bằng chứng, gửi, chờ duyệt; sau đó request payout tiếp hoặc rút tiền. Quest chưa xong sẽ chặn bước đó.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Cần Quest trước payout đầu?</b> Không.</li>
+<li><b>Khi nào phải làm?</b> Từ payout lần 2, làm Quest của lần trước trước.</li>
+<li><b>Rút ngay sau payout được không?</b> Lần rút đầu không cần Quest; từ lần hai phải xong Quest trước đó.</li>
+<li><b>Chưa làm Quest – request/rút được không?</b> Không, phải được duyệt trước.</li>
+<li><b>Dùng chứng nhận của người khác?</b> Không.</li>
+</ul></div><div class="pn" id="post-payout-quest-process-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>Your first payout doesn&#x27;t need a quest. From the second payout, the quest from your previous payout must be approved before you can request or withdraw: Quest 1 is posting your certificate in our community chat (LINE OpenChat, Telegram, Discord or WhatsApp, depending on your country), Quest 2 is a Facebook Community post with #WeMasterTrade. Upload the screenshot (and link for Facebook) in the Evidence field; reviews take up to 48 hours.</p><button class="cp" type="button">Copy</button></div></div></div></details>
+<div class="grp" id="g-package">Gói tài khoản</div>
+<details class="it" id="t-instant-challenge-comparison"><summary>Instant và Challenge<small>Challenge 1 phase · Instant 50 / 75 / 90%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="instant-challenge-comparison-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-2">Luật</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-5">Cách chọn</button><button type="button" role="tab" aria-selected="false" data-p="instant-challenge-comparison-6">FAQ</button></div><div class="pn" id="instant-challenge-comparison-0"><h4>Instant và Challenge là gì?</h4><ul>
+<li>Instant: không có giai đoạn đánh giá hay thử. Mua gói, giao dịch ngay, request payout theo lịch khi đã đủ luật (và thủ tục thuế). Luồng: mua → giao dịch → payout.</li>
+<li>Challenge: một giai đoạn đánh giá, Phase 1, kiểm tra năng lực và kỷ luật. Qua → tài khoản Funded → giao dịch theo luật và request payout. Luồng: mua → Phase 1 → Funded → payout.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-1" hidden><h4>Vì sao cần so sánh?</h4><ul>
+<li>Instant hợp với trader đã có chiến lược và muốn bắt đầu ngay. Challenge hợp với trader muốn chứng minh sự ổn định trước.</li>
+<li>Reward Instant: 50% cho payout 1–3, 75% cho payout 4–5, 90% từ payout 6. Challenge: tới 90% khi đã Funded.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-2" hidden><h4>Luật và điều kiện</h4><ul>
+<li>Challenge Phase 1: Daily Loss 3%, Max Loss 6%, target 10%, PC ≤ 30%.</li>
+<li>Funded: Daily Loss 3%, Max Loss 6%, RC 1%, không target, payout mỗi 7 ngày, reward tới 90%.</li>
+<li>Instant: PC &lt; 20% → 50% (payout 1–3), 75% (4–5), 90% (6+). PC 20–30% → 10%.</li>
+<li>510Zero: không target; lãi dưới 6% → 10% (Thái Lan và Indonesia: dưới 8%); trên ngưỡng → theo lịch số lần payout.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-3" hidden><h4>Ví dụ ($100,000)</h4><ul>
+<li>Challenge Phase 1: daily $3,000, max $6,000, target $10,000. Lỗ $3,200 trong một ngày vượt hạn mức ngày → chấm dứt.</li>
+<li>Funded: daily $3,000, max $6,000, RC 1% ($1,000 mỗi trade idea), 90%. Lãi $4,000 trong 7 ngày → reward $3,600.</li>
+<li>Instant 51010: daily $5,000, max $10,000, target $10,000, PC dưới 20%, RC 2% ($2,000 mỗi idea). Lãi $10,000 ở mức 50% → $5,000.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-4" hidden><h4>Chính sách theo loại tài khoản</h4><ul>
+<li>Customize Instant (không add-on): Daily 2%, Max 4%, target 6%, PC ≤ 30% (dưới 20%: 50/75/90%; 20–30%: 10%), RC 2%.</li>
+<li>NoPC: Daily 2%, Max 4%, target 6%, không PC, RC 1%, một trade idea &lt; 40% tổng lãi.</li>
+<li>51010: 5% / 10%, target 10%, PC ≤ 30% (dưới 20%: 50/75/90%; 20–30%: 10%), RC 2%. 510Zero: 5% / 10%, không target, PC ≤ 20%, RC 2%.</li>
+<li>Instant có PC 20–30% vẫn request payout được với mức 10%. Không đăng nhập hoặc không giao dịch trong 30 ngày kể từ khi mua → đóng vĩnh viễn.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-5" hidden><h4>Cách chọn</h4><ul>
+<li>Năm yếu tố: thời điểm và các bước bắt đầu, tỷ lệ reward, luật Daily/Max Loss, tiêu chí PC, quyền lợi/add-on.</li>
+<li>Instant để bắt đầu ngay không cần đánh giá; Challenge để chứng minh kỹ năng ở Phase 1, nhận tới 90%.</li>
+<li>Customize và NoPC: 2% / 4%. 51010 và 510Zero: 5% / 10%. Kiểm tra thêm luật EA, RC, lịch payout và phí add-on trước khi mua.</li>
+</ul></div><div class="pn" id="instant-challenge-comparison-6" hidden><h4>FAQ</h4><ul>
+<li><b>Instant có cần Phase 1 hay thử?</b> Không; Challenge phải qua Phase 1.</li>
+<li><b>Reward khác nhau thế nào?</b> Instant 50% (1–3), 75% (4–5), 90% (6+); Challenge tới 90% khi Funded.</li>
+<li><b>Daily/Max Loss giống nhau?</b> Không: Challenge 3% / 6%; Instant 2% / 4% hoặc 5% / 10% tùy gói.</li>
+<li><b>Nên chọn loại nào?</b> Tùy muốn bắt đầu nhanh cỡ nào, mục tiêu reward, khẩu vị rủi ro và chiến lược.</li>
+</ul></div></div></details>
+<details class="it" id="t-51010-thai"><summary>51010<small>Instant · 5% / 10% · target 10% · PC ≤ 30%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="51010-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="51010-thai-6">FAQ</button></div><div class="pn" id="51010-thai-0"><h4>51010 là gì?</h4><ul>
+<li>Tài khoản Instant, không đánh giá. Daily Loss 5%, Max Loss 10%, Profit Target 10%, PC ≤ 30%, RC 2% (không áp dụng RC cho $5K, $10K, $25K).</li>
+</ul></div><div class="pn" id="51010-thai-1" hidden><h4>Vì sao hấp dẫn?</h4><ul>
+<li>Cân bằng rủi ro và cơ hội. PC quyết định reward: trong ngưỡng được tới 90%; PC 20–30% → 10%. Lãi đều mỗi ngày giúp PC thấp.</li>
+</ul></div><div class="pn" id="51010-thai-2" hidden><h4>Reward hoạt động thế nào?</h4><ul>
+<li>PC &lt; 20%: 50% cho payout 1–3, 75% cho payout 4–5, 90% từ payout 6.</li>
+<li>PC 20–30%: được payout ở mức 10%.</li>
+<li>PC &gt; 30%: chưa được payout; giao dịch tiếp để đưa PC về ngưỡng.</li>
+</ul></div><div class="pn" id="51010-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Tài khoản $10,000, target 10% = lãi $1,000. Ngày cao nhất $180 → PC 18% → 50% → $500.</li>
+<li>Ngày cao nhất $250 → PC 25% → 10% → $100.</li>
+</ul></div><div class="pn" id="51010-thai-4" hidden><h4>Chính sách</h4><ul>
+<li>Vi phạm Daily Loss 5% hoặc Max Loss 10% là tài khoản bị chấm dứt.</li>
+<li>Miễn RC cho $5K/$10K/$25K; 2% cho $50K/$100K/$200K. Vi phạm RC lần đầu: không bị chấm dứt. Đang lỗ → reactivate ở Balance hiện tại (reward 20%). Đang lãi → chọn reactivate (20%) hoặc reset về Balance ban đầu. Lần hai: chấm dứt.</li>
+<li>PC &gt; 30% bị chặn payout. Không đăng nhập/giao dịch trong 30 ngày → đóng.</li>
+</ul></div><div class="pn" id="51010-thai-5" hidden><h4>Cách tránh vi phạm</h4><ul>
+<li>Chia lãi ra nhiều ngày (PC ≤ 20%, tối đa 30%). Kiểm tra size của mình có áp RC 2% không. Theo dõi Daily Loss mỗi ngày từ giá trị cao hơn giữa Prev Balance / Prev Equity.</li>
+</ul></div><div class="pn" id="51010-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>PC 35% – payout được không?</b> Không; giao dịch thêm nhiều ngày để đưa về ≤ 30%.</li>
+<li><b>PC 25% – reward bao nhiêu?</b> Được payout, 10%.</li>
+</ul></div></div></details>
+<details class="it" id="t-510zero-thai"><summary>510Zero<small>Instant · 5% / 10% · không target · PC ≤ 20%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="510zero-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="510zero-thai-6">FAQ</button></div><div class="pn" id="510zero-thai-0"><h4>510Zero là gì?</h4><ul>
+<li>Tài khoản Instant, payout không cần profit target. Daily Loss 5%, Max Loss 10%, không target, PC ≤ 20%, RC 2% chỉ cho $50K/$100K/$200K (miễn cho $5K/$10K/$25K).</li>
+</ul></div><div class="pn" id="510zero-thai-1" hidden><h4>Vì sao WMT tạo gói này?</h4><ul>
+<li>Bỏ áp lực target để trader tập trung rủi ro và lãi đều. RC chặn rủi ro tăng đột ngột. Tránh lot quá lớn, lệnh không stop loss, rủi ro không kiểm soát.</li>
+</ul></div><div class="pn" id="510zero-thai-2" hidden><h4>Chia lợi nhuận thế nào?</h4><ul>
+<li>Lãi dưới 6% → reward 10% (Thái Lan và Indonesia: dưới 8%).</li>
+<li>Lãi từ ngưỡng đó trở lên → 50% payout 1–3, 75% payout 4–5, 90% từ payout 6.</li>
+<li>Chỉ nhận reward khi tuân thủ toàn bộ luật 510Zero.</li>
+</ul></div><div class="pn" id="510zero-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Payout đầu với lãi dưới ngưỡng (6%, hoặc 8% ở Thái Lan/Indonesia) → 10%; các payout sau trên ngưỡng → 50%.</li>
+<li>Trên ngưỡng: payout 1–3 → 50%, payout 4–5 → 75%, từ payout 6 → 90%.</li>
+</ul></div><div class="pn" id="510zero-thai-4" hidden><h4>Chính sách / tổng quan</h4><ul>
+<li>Vi phạm Daily hoặc Max Loss là chấm dứt ngay; theo dõi Equity. RC 2% chỉ cho size từ $50K. Vi phạm RC lần đầu: đang lỗ → reactivate ở Balance hiện tại, reward 20%, về bình thường ở payout sau; đang lãi → chọn reactivate (20%) hoặc reset về Balance ban đầu (reward bình thường). Vi phạm RC lần hai: chấm dứt. Không đăng nhập và không có lệnh trong 30 ngày → đóng.</li>
+</ul></div><div class="pn" id="510zero-thai-5" hidden><h4>Cách tránh phạm luật</h4><ul>
+<li>Kiểm tra size có áp RC 2% không; kiểm soát lot, dùng stop loss, tránh tăng rủi ro đột ngột; theo dõi Daily và Max Loss.</li>
+</ul></div><div class="pn" id="510zero-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Có profit target?</b> Không.</li>
+<li><b>Payout khi lãi dưới ngưỡng (6%; Thái Lan/Indonesia 8%)?</b> Được, ở mức 10%.</li>
+<li><b>Reward khi trên ngưỡng?</b> 50% cho payout 1–3, 75% cho 4–5, 90% từ payout 6.</li>
+<li><b>Size nào áp RC 2%?</b> $50K, $100K, $200K.</li>
+<li><b>Vi phạm RC lần đầu?</b> Reactivate (20%) hoặc reset (mức thường). Lần hai? Đóng vĩnh viễn.</li>
+<li><b>Tránh mất reward vì RC?</b> Giữ rủi ro đều, không tăng đột ngột.</li>
+</ul></div></div></details>
+<details class="it" id="t-challenge-thai"><summary>Challenge (1-Phase)<small>Phase 1 3% / 6% / 10% → Funded 90%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="challenge-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-5">Sau khi qua</button><button type="button" role="tab" aria-selected="false" data-p="challenge-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="challenge-thai-r">Mẫu trả lời</button></div><div class="pn" id="challenge-thai-0"><h4>Challenge là gì?</h4><ul>
+<li>Bài đánh giá để giao dịch bằng vốn WMT. Qua giai đoạn challenge (năng lực, quản lý rủi ro, sự ổn định) → tài khoản Funded → nhận Trading Reward.</li>
+</ul></div><div class="pn" id="challenge-thai-1" hidden><h4>Vì sao chọn?</h4><ul>
+<li>Là bài đánh giá, không đảm bảo lợi nhuận. Kiểm tra sự ổn định, quản lý rủi ro và kỷ luật; luật áp dụng xuyên suốt.</li>
+</ul></div><div class="pn" id="challenge-thai-2" hidden><h4>Cách vượt qua (1-Phase)</h4><ul>
+<li>Phase 1: leverage 1:100, Daily Loss 3%, Max Loss 6%, target 10%, PC ≤ 30%.</li>
+<li>Funded: leverage 1:10 tới 1:100, Daily 3%, Max 6%, RC 1%, không target.</li>
+</ul></div><div class="pn" id="challenge-thai-3" hidden><h4>Ví dụ ($100,000)</h4><ul>
+<li>Lãi $10,000 (10%) mà không vượt 3% ngày, 6% tổng hay PC 30% → request tài khoản Funded trên dashboard → giao dịch khi tài khoản mở.</li>
+</ul></div><div class="pn" id="challenge-thai-4" hidden><h4>Luật và reward Funded</h4><ul>
+<li>Funded: không target, trader nhận 90%, payout mỗi 7 ngày, leverage bắt đầu 1:10 và có thể lên 1:100 theo kết quả. Không đăng nhập/giao dịch trong 30 ngày → đóng.</li>
+</ul></div><div class="pn" id="challenge-thai-5" hidden><h4>Sau khi vượt qua</h4><ul>
+<li>Request tài khoản Funded trên dashboard; xử lý trong 24–72 giờ; giao dịch ngay khi kích hoạt. Hỗ trợ: Live Chat hoặc các kênh CS mà quốc gia của trader hỗ trợ.</li>
+</ul></div><div class="pn" id="challenge-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Funded có profit target?</b> Không.</li>
+<li><b>Giảm 30% gói mới khi fail Phase 1?</b> Không.</li>
+<li><b>Giữ lệnh qua đêm / cuối tuần?</b> Được. Giao dịch tin? Được.</li>
+<li><b>1-Phase có swap?</b> Không, swap-free.</li>
+<li><b>Ký hợp đồng khi nào?</b> Sau khi qua Phase 1.</li>
+<li><b>Leverage Funded ban đầu?</b> 1:10.</li>
+<li><b>Tần suất payout?</b> Mỗi 7 ngày. Tỷ lệ reward? 90%.</li>
+</ul></div><div class="pn" id="challenge-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>After passing Phase 1, go to Dashboard → Account Details, choose the passed account and submit the Funded request; it&#x27;s processed within 24–72 hours. The Funded account has no profit target, 3% daily and 6% max loss, 1% risk per trade idea, 90% reward and payouts every 7 days.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Request Funded quá 72 giờ → Risk Team.</p></div></div></details>
+<details class="it" id="t-customize-thai"><summary>Customize<small>Instant $10K–$400K · Challenge $10K–$50K · add-on</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="customize-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-4">Add-on</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-5">Chọn loại nào</button><button type="button" role="tab" aria-selected="false" data-p="customize-thai-6">FAQ</button></div><div class="pn" id="customize-thai-0"><h4>Customize là gì?</h4><ul>
+<li>Tự thiết kế tài khoản theo nhu cầu. Hai loại: Customize Instant ($10,000–$400,000) và Customize Challenge ($10,000–$50,000). Mỗi loại có điều kiện riêng.</li>
+</ul></div><div class="pn" id="customize-thai-1" hidden><h4>Vì sao chọn?</h4><ul>
+<li>Khi không gói chuẩn nào phù hợp (ví dụ muốn Balance $40,000). Add-on cho Instant: EA add-on (bắt buộc nếu dùng EA) và Max Daily Loss add-on (nâng daily loss tới 5%).</li>
+</ul></div><div class="pn" id="customize-thai-2" hidden><h4>Cách mua và thiết lập</h4><ul>
+<li>7 bước: chọn Customize → Instant hoặc Challenge → Balance → add-on (tùy chọn) → xem điều kiện → thanh toán → giao dịch.</li>
+<li>Instant không add-on: Daily 2%, Max 4%, target 6%, PC ≤ 30% (dưới 20%: 50/75/90%; 20–30%: 10%), RC 2%.</li>
+<li>Challenge (1-Phase): Phase 1 Daily 3%, Max 6%, target 10%, PC ≤ 30%; Funded Daily 3%, Max 6%, RC 1%. Challenge dùng EA không cần add-on.</li>
+</ul></div><div class="pn" id="customize-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Instant $100,000, không add-on: daily $2,000, max $4,000, target $6,000, PC ≤ 30% (dưới 20%: 50/75/90%; 20–30%: 10%), RC 2%.</li>
+<li>Instant $100,000 + EA add-on: phí +10%; không có thì không chạy EA.</li>
+<li>Challenge $50,000: Phase 1 → Funded; chọn được Balance, điều kiện các phase cố định.</li>
+</ul></div><div class="pn" id="customize-thai-4" hidden><h4>Add-on và reward</h4><ul>
+<li>EA +10% phí; Max Daily Loss +45% phí (thay đổi daily loss và max loss). Không add-on = không thêm phí, điều kiện chuẩn.</li>
+<li>Reward Instant (PC &lt; 20%, trong RC): 50% payout 1–3, 75% payout 4–5, 90% từ payout 6.</li>
+<li>Challenge theo luật Daily/Max Loss, consistency và hành vi bị cấm. Không có lệnh trong 30 ngày kể từ khi mua → đóng.</li>
+</ul></div><div class="pn" id="customize-thai-5" hidden><h4>Nên chọn phương án nào?</h4><ul>
+<li>Xác định phong cách và khẩu vị rủi ro trước. Chỉ thêm add-on khi cần: EA add-on cho Instant nếu dùng EA; Max Daily Loss add-on để điều chỉnh daily và max loss. Challenge không cần EA add-on.</li>
+</ul></div><div class="pn" id="customize-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Có mấy loại?</b> Instant và Challenge. Instant $10K–$400K; Challenge $10K–$50K.</li>
+<li><b>Add-on có bắt buộc?</b> Không; không có thì áp điều kiện chuẩn, không phí.</li>
+<li><b>Phí EA add-on?</b> +10%. Max Daily Loss add-on? +45%, daily loss tới 5%.</li>
+<li><b>Challenge cần EA add-on?</b> Không.</li>
+<li><b>Reward Instant?</b> 50% (1–3), 75% (4–5), 90% (6+).</li>
+<li><b>Xem thêm luật Challenge?</b> Challenge Guide Book.</li>
+</ul></div></div></details>
+<details class="it" id="t-nopc-thai"><summary>NoPC<small>Instant · 2% / 4% / 6% · RC 1% · idea lớn nhất ≤ 40%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="nopc-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-5">Mẹo</button><button type="button" role="tab" aria-selected="false" data-p="nopc-thai-6">FAQ</button></div><div class="pn" id="nopc-thai-0"><h4>NoPC là gì?</h4><ul>
+<li>Không có luật Profit Consistency. Giới hạn chính: không trade idea nào vượt 40% tổng lãi (giữ payout đến khi lãi dàn đều hơn). Daily 2%, Max 4%, target 6%, RC 1% mỗi idea. Trader được mở idea mới liên tục. NoPC là gói Instant.</li>
+</ul></div><div class="pn" id="nopc-thai-1" hidden><h4>Vì sao WMT có gói này?</h4><ul>
+<li>Bỏ PC để request payout ngay khi đạt target, không phải chờ. Request payout được từ 24 giờ sau khi mua. Luật 40% mỗi idea vẫn áp dụng.</li>
+</ul></div><div class="pn" id="nopc-thai-2" hidden><h4>Cách đạt target</h4><ul>
+<li>Tài khoản $25,000: target 6% = $1,500. Tỷ lệ idea = lãi idea lớn nhất ÷ tổng lãi × 100. Ba idea $500 → 33.33% → được.</li>
+<li>Cùng ngày + cùng hướng + cùng mã = một idea. Daily 2% ($500), Max 4% ($1,000), RC 1% ($250) mỗi idea. Lỗ thả nổi tính vào Daily Loss.</li>
+</ul></div><div class="pn" id="nopc-thai-3" hidden><h4>Ví dụ rút tiền</h4><ul>
+<li>Tổng $1,500, idea lớn nhất $500 → 33.33% → duyệt.</li>
+<li>Tổng $1,000, idea lớn nhất $500 → 50% → từ chối; giao dịch thêm idea mới đến khi dưới 40%.</li>
+</ul></div><div class="pn" id="nopc-thai-4" hidden><h4>Chính sách</h4><ul>
+<li>Kiểm tra trước khi payout: idea ≤ 40%, Daily 2%, Max 4%, RC 1%, target 6%. Xem dashboard trước. Không đăng nhập và không có lệnh trong 30 ngày → đóng vĩnh viễn.</li>
+</ul></div><div class="pn" id="nopc-thai-5" hidden><h4>Dùng hiệu quả</h4><ul>
+<li>Giao dịch đều, lặp lại được; mỗi idea ≤ 40%; theo dõi 2% / 4% / 1%; chỉ request khi đạt 6% và điều kiện 40%.</li>
+</ul></div><div class="pn" id="nopc-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Đạt 6% là rút được?</b> Được, nếu đủ các điều kiện khác.</li>
+<li><b>Điều kiện 40%?</b> Không idea nào vượt 40% tổng lãi.</li>
+<li><b>Có luật PC?</b> Không; thay bằng điều kiện 40%.</li>
+<li><b>Số ngày giao dịch tối thiểu?</b> Không có – đạt target trong bao lâu cũng được.</li>
+<li><b>Có luật 40%?</b> Không phải PC mà là giới hạn mỗi idea: ví dụ $700 trên tổng $1,500 = 46.67% → vượt.</li>
+<li><b>Khi nào payout được?</b> Từ 24 giờ sau khi mua.</li>
+</ul></div></div></details>
+<div class="grp" id="g-trading-rules">Luật giao dịch</div>
+<details class="it" id="t-daily-loss-limit-thai"><summary>Daily loss limit<small>5% / 3% / 2% Initial Balance tùy gói, reset mỗi ngày theo giờ server</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="daily-loss-limit-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="daily-loss-limit-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="daily-loss-limit-thai-r">Mẫu trả lời</button></div><div class="pn" id="daily-loss-limit-thai-0"><h4>Daily Loss là gì?</h4><ul>
+<li>Daily Loss là số tiền lỗ tối đa được phép trong một ngày giao dịch.</li>
+<li>Hạn mức tính theo Initial Balance (vốn ban đầu của tài khoản) và đặt theo %.</li>
+<li>Balance là giá trị tài khoản chỉ tính các lệnh đã đóng.</li>
+<li>Equity = Balance + lãi/lỗ thả nổi của lệnh đang mở, cập nhật theo thời gian thực.</li>
+<li>Ví dụ: $100,000 × 5% = $5,000 → Daily Loss Limit là $5,000.</li>
+<li>Equity là thứ có thể chạm hạn mức, tính theo giờ server.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-1" hidden><h4>Vì sao Daily Loss quan trọng?</h4><ul>
+<li>Bảo vệ trader khỏi lỗ quá nhiều trong một ngày.</li>
+<li>Balance chỉ đổi khi đóng lệnh, còn Equity chạy theo lệnh đang mở, nên phải theo dõi Equity chứ không chỉ Balance.</li>
+<li>Hệ thống dùng Prev Balance và Prev Equity, tức giá trị ghi nhận đầu mỗi ngày theo giờ server.</li>
+<li>Trader cần theo dõi Balance, Equity và giờ server để tự tính và tránh chạm hạn mức.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-2" hidden><h4>Cách tính Daily Loss</h4><ul>
+<li>Bước 1: Daily Loss Limit = Initial Balance × % Daily Loss. Ví dụ $100,000 × 5% = $5,000.</li>
+<li>Bước 2: Mức chạm trong ngày = giá trị cao hơn giữa Prev Balance và Prev Equity, trừ Daily Loss Limit.</li>
+<li>Prev Balance và Prev Equity là Balance và Equity lúc đầu ngày theo giờ server.</li>
+<li>Equity phải luôn nằm trên mức chạm trong ngày.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-3" hidden><h4>Ví dụ: Prev Equity và Prev Balance</h4><ul>
+<li>Lấy giá trị cao hơn giữa Equity hoặc Balance cuối ngày hôm trước làm mốc; mức chạm = mốc − hạn mức ngày. Chỉ vi phạm khi Equity rơi xuống mức chạm.</li>
+<li>Có trường hợp Prev Equity &gt; Prev Balance và ngược lại; lỗ thả nổi được tính, lãi thả nổi lúc reset có thể nâng mức chạm.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-4" hidden><h4>Equity chạm hạn mức thì tài khoản bị đóng?</h4><ul>
+<li>Có. Equity bằng hoặc thấp hơn mức chạm là vi phạm. Hệ thống đóng toàn bộ lệnh bằng lệnh thị trường.</li>
+<li>Giá khớp có thể khác mức kích hoạt nên lỗ thực tế có thể vượt hạn mức. Hạn mức không reset trong ngày.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-5" hidden><h4>Cách tránh vi phạm Daily Loss</h4><ul>
+<li>Theo dõi Equity so với mức chạm theo thời gian thực; đầu mỗi phiên kiểm tra mức của ngày trên dashboard.</li>
+<li>Tránh giữ lệnh có thể kéo Equity sát hạn mức; cắt lỗ sớm khi cần; giảm khối lượng; tránh ôm lệnh lỗ qua đêm.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Chỉ tính theo Balance?</b> Không, theo giá trị cao hơn giữa Prev Balance / Prev Equity.</li>
+<li><b>Lỗ thả nổi có tính?</b> Có, nó làm giảm Equity.</li>
+<li><b>Equity chạm mức khi lệnh còn mở?</b> Vẫn là vi phạm, lệnh bị đóng tự động.</li>
+<li><b>Equity hồi lại sau đó trong ngày?</b> Vi phạm vẫn giữ nguyên.</li>
+<li><b>Lỗ cuối cùng có thể vượt hạn mức?</b> Có, do giá chạy khi đóng lệnh; không có nghĩa được phép lỗ nhiều hơn.</li>
+<li><b>Khi nào reset?</b> Mỗi ngày giao dịch mới theo giờ server, dùng Prev Balance / Prev Equity lúc đó.</li>
+<li><b>Lệnh qua đêm?</b> Lãi/lỗ thả nổi ảnh hưởng mốc của ngày hôm sau.</li>
+<li><b>Giao dịch tiếp sau khi vi phạm?</b> Không, tài khoản bị chấm dứt, không đảo ngược.</li>
+<li><b>Mọi gói cùng %?</b> Không, tùy gói đã mua; xem Daily Loss, Max Loss và luật của gói.</li>
+</ul></div><div class="pn" id="daily-loss-limit-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>Thanks for reaching out. The daily loss limit is measured on equity, including floating profit and loss, and resets each trading day at server time. The full rule and examples are in our FAQ under Daily Loss Limit. I&#x27;ve passed your account to our Risk team to check, and I&#x27;ll get back to you with their answer.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Luôn hỏi Risk Team trước khi trả lời câu hỏi về tài khoản cụ thể.</p></div></div></details>
+<details class="it" id="t-max-loss-limit-thai"><summary>Max loss limit<small>Cố định: 10% / 6% / 4% Initial Balance</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="max-loss-limit-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="max-loss-limit-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="max-loss-limit-thai-r">Mẫu trả lời</button></div><div class="pn" id="max-loss-limit-thai-0"><h4>Max Loss là gì?</h4><ul>
+<li>Mức sụt giảm tối đa cho phép, tính từ Initial Balance và so với Equity (không phải Balance). Mức cố định.</li>
+<li>$100,000 × 10% = $10,000 → mức chạm $90,000. Equity bằng hoặc dưới $90,000 là vi phạm.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-1" hidden><h4>Vì sao Max Loss quan trọng?</h4><ul>
+<li>Bảo vệ vốn, giữ kỷ luật; là hệ thống quản lý rủi ro của trader: kiểm soát rủi ro lệnh, giới hạn lỗ, khối lượng hợp lý, tránh lỗ quá lớn.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-2" hidden><h4>Cách tính</h4><ul>
+<li>Bước 1: Max Loss Limit = Initial Balance × % Max Loss ($10,000).</li>
+<li>Bước 2: Mức chạm = Initial Balance − Max Loss Limit ($90,000).</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Tài khoản $100K, Balance $92,000, lỗ thả nổi $1,500 → Equity $90,500: an toàn.</li>
+<li>Lỗ thả nổi tăng lên $2,100 → Equity $89,900: dưới $90,000, tài khoản fail.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-4" hidden><h4>Vi phạm Max Loss rồi có giao dịch tiếp được không?</h4><ul>
+<li>Không. Giao dịch dừng, lệnh bị đóng tự động; muốn tiếp tục phải mua gói mới.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-5" hidden><h4>Cách tránh chạm Max Loss</h4><ul>
+<li>Nắm rõ hạn mức của gói trước khi giao dịch; theo dõi Equity (lỗ đang mở được tính); hạn chế hoặc cắt lệnh lỗ sớm.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-6" hidden><h4>FAQ</h4><ul>
+<li>Do gói quy định; không đổi theo Balance, không reset theo ngày, không nâng lên khi có lãi.</li>
+<li>Sau khi vi phạm, trader có thể mua tài khoản mới; hạn mức cũ không được reset.</li>
+</ul></div><div class="pn" id="max-loss-limit-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>Thanks for your message. The max loss limit is fixed from the account&#x27;s initial balance and is measured on equity, including open positions. The full rule and examples are in our FAQ under Max Loss Limit. I&#x27;ve asked our Risk team to review your account and will update you as soon as I hear back.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Risk Team cho mọi câu hỏi về tài khoản cụ thể.</p></div></div></details>
+<details class="it" id="t-profit-consistency-thai"><summary>Profit consistency (PC)<small>Ngày lãi cao nhất ÷ tổng lãi; quyết định payout và mức reward</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="profit-consistency-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="profit-consistency-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="profit-consistency-thai-r">Mẫu trả lời</button></div><div class="pn" id="profit-consistency-thai-0"><h4>PC là gì?</h4><ul>
+<li>Luật ngăn payout dựa vào một ngày ăn may. PC = lãi ngày cao nhất ÷ tổng lãi × 100. Ví dụ tổng $2,000, ngày cao nhất $400 → 20%.</li>
+<li>Mức chuẩn PC ≤ 20%. "Promotion Profit Consistency" cho phép request payout khi PC 20–30% ở một số gói.</li>
+<li>Promotion PC ≤ 30%: Customize (không add-on), 51010, Challenge Phase 1. PC dưới 20% → 50 / 75 / 90%; PC 20–30% → 10%. Ngưỡng 20%: 510Zero, Learning Package. Không áp dụng: NoPC; tài khoản Funded từ Challenge không bị kiểm tra.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-1" hidden><h4>Vì sao quan trọng?</h4><ul>
+<li>Khuyến khích lãi đều qua nhiều ngày. PC cao sẽ giảm khi tiếp tục giao dịch bình thường những ngày sau. Cố tình tạo lỗ hoặc lệnh giả = Profit Consistency Manipulation → bị review hoặc từ chối payout.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-2" hidden><h4>Cách tính</h4><ul>
+<li>So ngày lãi cao nhất với tổng lãi. Tổng $5,000, ngày cao nhất $1,500 → 30%: đạt với gói ngưỡng 30%; gói ngưỡng 20% phải giao dịch tiếp đến khi PC ≤ 20%. Ngày cao nhất không bị loại bỏ; chỉ tổng lãi tăng mới làm PC giảm.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Các ngày +$100, +$200 (cao nhất), −$50, +$100, +$60 → tổng $410, PC 48.7% → không đạt 20%, chưa payout.</li>
+<li>Giao dịch thêm đến tổng $1,000, ngày cao nhất vẫn $200 → PC 20% → đạt.</li>
+<li>Cao nhất $300 trên tổng $1,550 → 19.35% → đạt.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-4" hidden><h4>PC cao thì sao?</h4><ul>
+<li>Bản thân PC cao không phải vi phạm; cứ giao dịch bình thường. Ép tỷ lệ xuống là bị cấm. Risk Team xem lịch sử, phong cách và dấu hiệu bất thường trước khi duyệt payout. Gói không có PC không bị ảnh hưởng.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-5" hidden><h4>Hạ PC đúng cách</h4><ul>
+<li>Được phép: tiếp tục giao dịch theo kế hoạch và tích lũy lãi theo thời gian.</li>
+<li>Thao túng: mở lệnh chỉ để có thêm ngày lãi, giữ/đóng lệnh để chỉnh kết quả, đổi lot hoặc rủi ro để lách tỷ lệ → bị từ chối payout.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Tính theo lệnh hay theo ngày?</b> Kết quả theo ngày so với tổng lãi.</li>
+<li><b>Ngày cao nhất có bị reset?</b> Không.</li>
+<li><b>Giao dịch thêm có hạ PC?</b> Có, khi có thêm lãi ở ngày mới.</li>
+<li><b>Cố tình lỗ để hạ PC?</b> Không, đó là thao túng.</li>
+<li><b>Tổng lãi phải đạt mức nhất định?</b> Không, chỉ xét tỷ lệ.</li>
+<li><b>Nhiều ngày giao dịch hơn có hạ PC?</b> Có (nếu có lãi).</li>
+<li><b>NoPC có PC?</b> Không.</li>
+<li><b>Xem PC trước khi request payout?</b> Có, trên dashboard.</li>
+</ul></div><div class="pn" id="profit-consistency-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>Profit consistency compares your best trading day with your total profit, and it affects payout eligibility and the reward rate. The full rule, thresholds and examples are in our FAQ under Profit Consistency, and your current figure is shown on the dashboard. If you&#x27;d like us to confirm anything for your account, I&#x27;ll check with our Risk team and get back to you.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Không xác nhận PC hay cách giao dịch của trader là đúng/sai; hỏi Risk Team.</p></div></div></details>
+<details class="it" id="t-risk-consistency-thai"><summary>Risk consistency (RC)<small>Rủi ro tối đa mỗi trade idea, gồm commission và spread</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="risk-consistency-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="risk-consistency-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="risk-consistency-thai-r">Mẫu trả lời</button></div><div class="pn" id="risk-consistency-thai-0"><h4>RC là gì?</h4><ul>
+<li>Giới hạn rủi ro của một Trade Idea theo % Initial Balance: thường 2%, hoặc 0.5% / 1% tùy loại tài khoản. Lỗ thả nổi, swap, commission và phí đều tính.</li>
+<li>$100K ở mức 2% → $2,000. Ba lệnh XAUUSD rủi ro $700 + $600 + $500 = $1,800 (1.8%) → trong hạn mức.</li>
+</ul></div><div class="pn" id="risk-consistency-thai-1" hidden><h4>Vì sao quan trọng?</h4><ul>
+<li>Rủi ro đều đặn và thói quen bền vững: khối lượng kỷ luật, rủi ro mỗi lệnh ổn định, tránh overtrade/oversize, tránh một lần lỗ lớn, ổn định lâu dài, chiến lược dễ dự đoán.</li>
+</ul></div><div class="pn" id="risk-consistency-thai-2" hidden><h4>Cách tính</h4><ul>
+<li>Initial Balance × % RC. Tổng rủi ro của mọi lệnh đang mở trong một Trade Idea phải dưới mức này; tính cả commission và spread.</li>
+</ul></div><div class="pn" id="risk-consistency-thai-3" hidden><h4>Ví dụ (2%)</h4><ul>
+<li>3 lệnh BUY GOLD tổng 1.5% → hợp lệ.</li>
+<li>4 lệnh SELL EURUSD, đóng 1, thêm 2 (còn 5 lệnh) → vi phạm nếu tổng rủi ro &gt; 2%.</li>
+<li>2 lệnh BUY XAUUSD lỗ thả nổi 2.1%, chưa đóng → vi phạm.</li>
+<li>3 lệnh BUY XAUUSD, đóng 2 lệnh với lỗ 2.1% → vẫn vi phạm.</li>
+<li>BUY và SELL cùng mã đều được tính; hedge không làm giảm rủi ro RC.</li>
+</ul></div><div class="pn" id="risk-consistency-thai-4" hidden><h4>Vi phạm thì sao?</h4><ul>
+<li>Lần đầu, tài khoản thường: được reactivate, reward giảm còn 20%, sau đó về 50/75/90% nếu tuân thủ luật.</li>
+<li>Tài khoản đang lỗ: chỉ được reactivate (không reset), tiếp tục từ Balance hiện tại. Tài khoản đang lãi: chọn reactivate (20%) hoặc reset về Initial Balance.</li>
+<li>Tài khoản Funded của Challenge (1%): chấm dứt ngay, không reset/reactivate.</li>
+<li>Vi phạm lần hai: chấm dứt (theo chính sách các gói).</li>
+</ul></div><div class="pn" id="risk-consistency-thai-5" hidden><h4>Cách tránh</h4><ol>
+<li>Xác định Trade Idea trước khi vào lệnh. 2. Tính rủi ro trước khi vào. 3. Theo dõi tổng rủi ro mọi lệnh trong idea. 4. Giữ trong 2% (hoặc 0.5%/1%). 5. Không thêm lệnh làm vượt mức. 6. Idea mới = tính lại sau khi idea cũ đóng. 7. Xem dữ liệu rủi ro trên dashboard trước khi thêm lệnh.</li>
+</ol></div><div class="pn" id="risk-consistency-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>3 lệnh mỗi lệnh 1% = 1%?</b> Không, là 3% trong một idea.</li>
+<li><b>Mở thêm lệnh khi lệnh cũ còn mở thì rủi ro reset?</b> Không.</li>
+<li><b>Đóng idea rồi mở idea mới?</b> Được, hạn mức mới.</li>
+<li><b>Giống Daily Loss?</b> Không: RC tính theo idea, Daily Loss theo ngày.</li>
+<li><b>Mọi gói như nhau?</b> Không (2%, 0.5% hoặc 1%).</li>
+<li><b>Cách tránh?</b> Tính trước khi vào lệnh, kiểm tra tổng rủi ro.</li>
+</ul></div><div class="pn" id="risk-consistency-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>Risk consistency limits the total risk of one trade idea, including commission and spread, as a percentage of the initial balance. The full rule and examples are in our FAQ under Risk Consistency. I&#x27;ve passed your question to our Risk team so they can review your account, and I&#x27;ll come back to you with their answer.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Risk Team quyết định có vi phạm hay không và áp dụng lựa chọn nào.</p></div></div></details>
+<details class="it" id="t-scalping-thai"><summary>Scalping<small>Mở và đóng lệnh dưới 2 phút; scalping P/L và lãi scalping mỗi loại ≤ 40%</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="scalping-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="scalping-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="scalping-thai-r">Mẫu trả lời</button></div><div class="pn" id="scalping-thai-0"><h4>Scalping là gì?</h4><ul>
+<li>Mở/đóng nhanh để ăn biến động nhỏ. Lệnh mở và đóng trong vòng dưới 2 phút tự động bị tính là scalping dù ý định thế nào. Tick scalping (rất nhiều lệnh trong khung thời gian cực ngắn) không được phép.</li>
+</ul></div><div class="pn" id="scalping-thai-1" hidden><h4>Vì sao có luật?</h4><ul>
+<li>Công bằng; chặn latency arbitrage (chênh lệch giữa feed và nền tảng), khối lượng dồn bất thường, và thao túng Copy Trade (nhân bản lệnh scalp cho người theo).</li>
+</ul></div><div class="pn" id="scalping-thai-2" hidden><h4>Cách tính</h4><ul>
+<li>% Scalping P&amp;L = lãi/lỗ scalping ÷ tổng P&amp;L tài khoản × 100. Tổng P&amp;L = Balance cuối − Balance đầu. Không vượt 40% (cả scalping P&amp;L và scalping chỉ tính lãi).</li>
+</ul></div><div class="pn" id="scalping-thai-3" hidden><h4>Ví dụ (tài khoản $1,000)</h4><ul>
+<li>+$100, −$50, +$200 → scalping P&amp;L $250 (25%), chỉ tính lãi $300 (30%) → đạt.</li>
+<li>+$300, −$150, +$200 → P&amp;L $350 (35%) nhưng chỉ tính lãi $500 (50%) → không đạt.</li>
+</ul></div><div class="pn" id="scalping-thai-4" hidden><h4>Chính sách</h4><ul>
+<li>Không cấm; phải trong 40%. Hệ thống tự gắn cờ lệnh dưới 2 phút; Risk Team review. Kết quả có thể là từ chối payout, reset hoặc chấm dứt. CS chuyển yêu cầu review cho Risk Team.</li>
+</ul></div><div class="pn" id="scalping-thai-5" hidden><h4>Cách tránh / thế nào là lách luật</h4><ul>
+<li>Giữ lệnh vừa quá 2:00 (khoảng 2:01–2:05) để né phân loại – vẫn bị phát hiện.</li>
+<li>Chỉnh lệnh để kiểm soát tỷ lệ; pha loãng bằng lệnh không phải scalping – là vi phạm.</li>
+</ul></div><div class="pn" id="scalping-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Scalping 100% được không?</b> Không, tối đa 40%.</li>
+<li><b>Dưới 2 phút tự động bị tính?</b> Có.</li>
+<li><b>Kiểm tra khi nào?</b> Khi request payout hoặc khi yêu cầu review.</li>
+<li><b>Payout bị từ chối vì scalping?</b> Lãi kỳ đó bị hủy; tài khoản được reactivate hoặc reset.</li>
+<li><b>Reward sau vi phạm?</b> 25% ở payout kế tiếp, sau đó lịch tính lại từ 50% (payout 1–3).</li>
+<li><b>Vi phạm lần hai cùng profile?</b> Chấm dứt.</li>
+<li><b>Dùng Bot/EA để khai thác lỗ hổng nền tảng?</b> Nếu phát hiện có ý đồ này, tài khoản bị chấm dứt, không hoàn tiền. EA bình thường vẫn được phép (xem EA / bot).</li>
+</ul></div><div class="pn" id="scalping-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>Trades held for a very short time are counted as scalping, and there is a limit on how much of your profit can come from them. The full rule and examples are in our FAQ under Scalping, and your scalping figures are shown on the dashboard. For a review of your account, I&#x27;ll check with our Risk team and get back to you.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Risk Team.</p></div></div></details>
+<details class="it" id="t-trading-interval-thai"><summary>Trading interval<small>Chờ 60 phút sau khi đóng lỗ mới mở cùng mã ở tài khoản khác</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="trading-interval-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="trading-interval-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="trading-interval-thai-r">Mẫu trả lời</button></div><div class="pn" id="trading-interval-thai-0"><h4>Trading Interval là gì?</h4><ul>
+<li>Luật chờ trên cùng một mã, chỉ áp dụng khi trader dùng từ 2 tài khoản. Khi tài khoản A đang giữ lệnh một mã, B không được mở mã đó. Sau khi đóng lệnh lỗ, chờ ít nhất 60 phút.</li>
+</ul></div><div class="pn" id="trading-interval-thai-1" hidden><h4>Vì sao?</h4><ul>
+<li>Chặn Risk Cycling (chuyển rủi ro giữa các tài khoản) và hedge/bù trừ chéo tài khoản trên cùng công cụ; buộc quản lý rủi ro thật trên từng tài khoản.</li>
+</ul></div><div class="pn" id="trading-interval-thai-2" hidden><h4>Cách hoạt động</h4><ul>
+<li>A đang mở XAUUSD → B không được mở XAUUSD cho đến khi A đóng.</li>
+<li>A đóng lỗ lúc 19:50:00 → B sớm nhất được vào lúc 20:51:00 (theo ví dụ trong guide).</li>
+<li>A đóng có lãi → B được mở ngay.</li>
+</ul></div><div class="pn" id="trading-interval-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>A SELL XAUUSD lúc 19:16, vẫn mở đến 20:40 (−$3.88); B SELL XAUUSD lúc 20:40 → vi phạm.</li>
+<li>A đóng lỗ lúc 19:50; B SELL lúc 20:40 (50 phút sau) → vi phạm.</li>
+</ul></div><div class="pn" id="trading-interval-thai-4" hidden><h4>Vi phạm thì sao?</h4><ul>
+<li>Trader có thể nhờ CS kiểm tra trước khi payout (1 lần mỗi profile). Risk Team review tài khoản bị gắn cờ.</li>
+<li>Lần 1: có thể được Reset/Reactivate; reward lần kế tiếp 25%, sau đó lịch tính lại từ 50% (payout 1–3). Lần 2: chấm dứt. Được reset không có nghĩa được phép tái phạm.</li>
+</ul></div><div class="pn" id="trading-interval-thai-5" hidden><h4>Cách tránh</h4><ul>
+<li>Trước mỗi lệnh kiểm tra mã, lệnh đang mở ở các tài khoản khác và giờ đóng lệnh gần nhất. Chờ 60 phút sau khi đóng lỗ. Mã tương quan (XAUUSD/XAGUSD) có thể bị xem như cùng một mã.</li>
+</ul></div><div class="pn" id="trading-interval-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Không được dùng cùng mã trên nhiều tài khoản?</b> Được, nhưng có luật thời gian.</li>
+<li><b>B mở XAUUSD khi A đang giữ XAUUSD?</b> Không.</li>
+<li><b>Cần kiểm tra gì trước?</b> Mã, trạng thái mở/đóng, thời gian từ lần đóng gần nhất.</li>
+<li><b>Chờ 60 phút sau khi đóng lỗ?</b> Có. Sau khi đóng lãi? Không cần chờ.</li>
+<li><b>Đổi XAUUSD sang XAGUSD để né?</b> Không chắc; có thể bị xem là mã tương quan.</li>
+<li><b>Ai quyết định?</b> Risk Team.</li>
+</ul></div><div class="pn" id="trading-interval-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>When you trade the same symbol on more than one account, the trading interval rule applies, including a waiting time after a losing trade is closed. The full rule and examples are in our FAQ under Trading Interval. If you&#x27;d like your recent trades reviewed, I can ask our Risk team to check before you request a payout.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Kiểm tra trước payout và mọi câu hỏi về lệnh cụ thể → Risk Team.</p></div></div></details>
+<details class="it" id="t-hedge-thai"><summary>Hedging<small>Trong một tài khoản ≤ 25% số lệnh; không bao giờ chéo tài khoản</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="hedge-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="hedge-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="hedge-thai-r">Mẫu trả lời</button></div><div class="pn" id="hedge-thai-0"><h4>Hedging là gì?</h4><ul>
+<li>Mở lệnh ngược chiều với lệnh đang có trên cùng tài sản để cân bằng rủi ro. Hai trường hợp: trong cùng một tài khoản, và giữa các tài khoản. Ví dụ BUY EURUSD + SELL EURUSD trong một tài khoản.</li>
+</ul></div><div class="pn" id="hedge-thai-1" hidden><h4>Vì sao phải quản lý?</h4><ul>
+<li>Hedge chéo tài khoản không được phép. Hedge trong cùng tài khoản được phép nhưng tốn thêm chi phí (spread, commission, phí qua đêm). Giữ lệnh hedge ≤ 25% tổng số lệnh; vượt 25% không tự động bị chấm dứt.</li>
+</ul></div><div class="pn" id="hedge-thai-2" hidden><h4>Khi nào bị tính là hedge?</h4><ul>
+<li>BUY và SELL cùng mã, cùng tài khoản, cùng lúc. Hedge Ratio = số lệnh hedge ÷ tổng lệnh × 100; giữ dưới 25%.</li>
+</ul></div><div class="pn" id="hedge-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Một tài khoản BUY + SELL XAUUSD → được phép trong giới hạn.</li>
+<li>100 lệnh, 20 lệnh hedge → 20%, ổn. 100 lệnh, 40 lệnh hedge → 40%, bị xem xét kỹ hơn.</li>
+<li>Tài khoản A BUY XAUUSD, tài khoản B SELL XAUUSD → hedge chéo, không được phép; có thể bị chấm dứt theo quyết định của WMT.</li>
+</ul></div><div class="pn" id="hedge-thai-4" hidden><h4>Chính sách</h4><ul>
+<li>Trong cùng tài khoản: được phép (khuyến nghị ≤ 25%; vượt có thể bị review). Chéo tài khoản: vi phạm, có thể bị chấm dứt. Trader có thể nhờ CS xem xét/hướng dẫn trước khi giao dịch tiếp.</li>
+</ul></div><div class="pn" id="hedge-thai-5" hidden><h4>Dùng hedge an toàn</h4><ul>
+<li>Hiểu rõ trước khi dùng; chỉ dùng để quản lý rủi ro; giữ trong 25%; không bao giờ chéo tài khoản; theo dõi tổng P&amp;L và giữ rủi ro đúng luật.</li>
+</ul></div><div class="pn" id="hedge-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>BUY và SELL cùng mã cùng lúc?</b> Được, trong một tài khoản.</li>
+<li><b>Hedge cùng tài khoản bị cấm?</b> Không, giữ ≤ 25%.</li>
+<li><b>Giữa hai tài khoản?</b> Không.</li>
+<li><b>50% lệnh là hedge?</b> Trên 25% → Risk Management review.</li>
+<li><b>Hedge có ảnh hưởng RC?</b> Không được miễn RC (mỗi chiều đều tính).</li>
+</ul></div><div class="pn" id="hedge-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>Hedging within the same account is allowed within the limits in our rules, and opening opposite positions across different accounts is not allowed. The full rule and examples are in our FAQ under Hedge. For anything about your own trades, I&#x27;ll check with our Risk team and get back to you.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Risk Team; không xác nhận hay phủ nhận vi phạm.</p></div></div></details>
+<details class="it" id="t-check-interval-scalping-hedge-thai"><summary>Kiểm tra trước payout (interval, scalping, hedge)<small>Risk Team review trước payout, 1 lần mỗi profile</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="check-interval-scalping-hedge-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-1">Quy trình</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-2">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-4">Review</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="check-interval-scalping-hedge-thai-6">FAQ</button></div><div class="pn" id="check-interval-scalping-hedge-thai-0"><h4>Kiểm tra trước payout là gì?</h4><ul>
+<li>Trader có thể yêu cầu review trading interval, scalping và hedge trước khi request payout. Scalping và hedge P/L xem được trên dashboard; hỏi qua các kênh CS mà quốc gia của trader hỗ trợ.</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-1" hidden><h4>WMT làm gì?</h4><ul>
+<li>Trader nhắn CS qua các kênh CS mà quốc gia của trader hỗ trợ → CS chuyển Risk Team.</li>
+<li>Ví dụ: tài khoản 1201 mở lệnh lúc 14:00:00 và 14:18:40, đóng lỗ $250; tài khoản 1202 mở cùng mã lúc 14:47:15 → cách 28 phút 35 giây, chưa đủ 60 phút → vi phạm.</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-2" hidden><h4>Ảnh hưởng đến payout</h4><ul>
+<li>Không vi phạm → tài khoản không bị ảnh hưởng. Có vi phạm → reset hoặc reactivate, trader có thể được yêu cầu điều chỉnh; Trading Reward lần kế tiếp 25%, sau đó lịch tính lại từ 50% (payout 1–3).</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Scalping: $700 trên tổng lãi $4,000 = 17.5% → ổn. $1,350 trên $3,000 = 45% → vượt 40%; sau reset và tổng lãi $6,000 → 22.5%.</li>
+<li>Hedge trên tài khoản 1208: buy và sell cùng mã (hedge cùng tài khoản, tỷ lệ so với 25%).</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-4" hidden><h4>Risk Team review</h4><ul>
+<li>Vi phạm interval là hành vi bị cấm; review được 1 lần mỗi profile. Hedge cùng tài khoản được phép (khuyến nghị ≤ 25%); hedge chéo bị cấm, có thể chấm dứt tài khoản. Reset/reactivate do Risk Team quyết định.</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-5" hidden><h4>Cách tránh ảnh hưởng</h4><ul>
+<li>Giữ lệnh đúng luật trước khi request payout; tự rà soát hoạt động; nhắn CS qua các kênh CS mà quốc gia của trader hỗ trợ nếu chưa chắc; Risk Team quyết định kết quả.</li>
+</ul></div><div class="pn" id="check-interval-scalping-hedge-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Có kiểm tra giúp interval/scalping/hedge được không?</b> Được, gửi Account ID cho CS; CS chuyển Risk Team.</li>
+<li><b>Khi nào yêu cầu?</b> Bất kỳ lúc nào; nên làm trước khi request payout (xem scalping P/L và hedge trên dashboard).</li>
+<li><b>Lệnh scalping có luôn bị loại?</b> Không, Risk Team xem từng trường hợp; payout không tự động.</li>
+<li><b>Phải chờ trước khi mở lệnh mới?</b> Có, 60 phút sau khi đóng lệnh lỗ mới được mở cùng mã ở tài khoản khác.</li>
+<li><b>Ai quyết định?</b> Risk Team, quyết định là cuối cùng.</li>
+<li>Lưu ý: nên chờ CS báo kết quả kiểm tra của Risk Team trước khi gửi payout; payout có thể chậm khi còn đang review.</li>
+</ul></div></div></details>
+<details class="it" id="t-news-trading-thai"><summary>Giao dịch tin tức<small>Được phép; Daily Loss, RC và PC vẫn áp dụng</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="news-trading-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-3">Daily loss</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="news-trading-thai-6">FAQ</button></div><div class="pn" id="news-trading-thai-0"><h4>News trading là gì?</h4><ul>
+<li>Giao dịch quanh các tin lớn (NFP, CPI…). Trader WMT không bị cấm giữ lệnh qua tin lớn.</li>
+</ul></div><div class="pn" id="news-trading-thai-1" hidden><h4>Vì sao cần cẩn thận?</h4><ul>
+<li>Trượt giá (stop loss có thể khớp xa mức đặt) và Equity giảm đột ngột có thể làm vượt Daily Loss hoặc RC.</li>
+</ul></div><div class="pn" id="news-trading-thai-2" hidden><h4>Hệ thống kiểm tra thế nào?</h4><ul>
+<li>Không chặn lệnh khi ra tin. Hoạt động được theo dõi và review sau sự kiện; hành vi rủi ro được ghi nhận và áp luật tự động. Ví dụ mua XAUUSD ngay trước NFP → được review theo luật rủi ro.</li>
+</ul></div><div class="pn" id="news-trading-thai-3" hidden><h4>Daily Loss khi ra tin</h4><ul>
+<li>Equity có thể chạm 5% Daily Loss trong vài phút → tài khoản bị đình chỉ/chấm dứt như vi phạm thường. Không có cảnh báo trước; trader tự chịu trách nhiệm.</li>
+</ul></div><div class="pn" id="news-trading-thai-4" hidden><h4>Chính sách</h4><ul>
+<li>Được phép, với ba nhóm luật: Daily Loss (Equity dưới hạn mức = vi phạm), RC (spread/trượt giá đẩy idea vượt hạn mức = vi phạm), PC (lãi một lệnh đẩy PC vượt 20%/30% tùy gói). Có thể ảnh hưởng payout sau đó.</li>
+</ul></div><div class="pn" id="news-trading-thai-5" hidden><h4>Tránh rủi ro</h4><ul>
+<li>Đặt stop loss trước; kiểm tra Daily Loss còn lại trước mỗi lệnh; giảm khối lượng khi hướng/biến động chưa rõ, tránh giữ lệnh qua biến động mạnh; lên kế hoạch để nằm trong Daily Loss và RC.</li>
+</ul></div><div class="pn" id="news-trading-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>News trading có bị cấm?</b> Không.</li>
+<li><b>WMT có bù Daily Loss do tin?</b> Không.</li>
+<li><b>Có ảnh hưởng PC?</b> Có; PC trên 30% là chưa đủ điều kiện payout.</li>
+</ul></div></div></details>
+<details class="it" id="t-overnight-weekend-trading-thai"><summary>Giữ lệnh qua đêm &amp; cuối tuần<small>Được phép; hạn mức vẫn áp dụng</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="overnight-weekend-trading-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-5">Nên làm gì</button><button type="button" role="tab" aria-selected="false" data-p="overnight-weekend-trading-thai-6">FAQ</button></div><div class="pn" id="overnight-weekend-trading-thai-0"><h4>Có phải đóng lệnh qua đêm/cuối tuần?</h4><ul>
+<li>Không. Được giữ lệnh; luật rủi ro của gói vẫn áp dụng.</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-1" hidden><h4>Vì sao cần cẩn thận?</h4><ul>
+<li>Rủi ro gap và spread giãn; Equity gồm lãi/lỗ thả nổi và Daily/Max Loss tính theo Equity, nên lệnh có thể đẩy Equity chạm hạn mức khi trader không theo dõi.</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-2" hidden><h4>Cách hoạt động</h4><ul>
+<li>Giữ lệnh không được miễn luật; kiểm tra giờ giao dịch từng mã; giá có thể biến động mạnh lúc mở cửa lại.</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Lệnh giữ qua cuối ngày tiếp tục sang phiên sau; lệnh cuối tuần theo giờ của mã khi mở cửa lại.</li>
+<li>Prev Balance $105,000, Prev Equity $107,000, Daily Loss Limit $4,000 → mức chạm $107,000 − $4,000 = $103,000.</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-4" hidden><h4>Luật chính</h4><ul>
+<li>Được phép; Daily Loss, Max Loss và RC vẫn áp dụng và có thể bị gắn cờ; giờ giao dịch khác nhau theo mã (xem website).</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-5" hidden><h4>Nên làm gì</h4><ul>
+<li>Theo dõi theo thứ tự: Equity → lãi/lỗ thả nổi → Daily Loss → Max Loss → điều kiện khác. Kiểm tra giờ giao dịch và tin tức. Đóng lệnh nếu lỗ sát hạn mức.</li>
+</ul></div><div class="pn" id="overnight-weekend-trading-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Phải đóng trước cuối tuần?</b> Không.</li>
+<li><b>Giữ qua cuối tuần được không?</b> Được, luật vẫn áp dụng.</li>
+<li><b>Daily Loss có tính qua đêm?</b> Có.</li>
+<li><b>Sao Prev Equity và Prev Balance khác nhau?</b> Do lệnh còn mở từ phiên trước.</li>
+</ul></div></div></details>
+<details class="it" id="t-ea-bot-thai"><summary>EA / bot<small>Được phép; Customize Instant cần EA add-on</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="ea-bot-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="ea-bot-thai-1">Loại tài khoản</button><button type="button" role="tab" aria-selected="false" data-p="ea-bot-thai-2">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="ea-bot-thai-3">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="ea-bot-thai-4">Tóm tắt</button><button type="button" role="tab" aria-selected="false" data-p="ea-bot-thai-5">FAQ</button></div><div class="pn" id="ea-bot-thai-0"><h4>Luật dùng EA/Bot</h4><ul>
+<li>EA chạy tự động trên cTrader và MT5; được phép trong khuôn khổ luật WMT. Bot khai thác điểm yếu hệ thống (HFT, latency arbitrage) bị cấm → loại, lợi nhuận bị giữ chờ review.</li>
+</ul></div><div class="pn" id="ea-bot-thai-1" hidden><h4>Khác biệt theo loại tài khoản</h4><ul>
+<li>Tài khoản thường: mặc định được dùng EA.</li>
+<li>Tài khoản Customize (Challenge và Instant): mặc định tắt EA; trader phải chọn EA/Bot Add-On khi mua.</li>
+</ul></div><div class="pn" id="ea-bot-thai-2" hidden><h4>EA không được phép</h4><ul>
+<li>Kiểm tra hành vi EA trước. Bot HFT và bot khai thác độ trễ hoặc hệ thống broker → chấm dứt, lợi nhuận có thể bị hủy.</li>
+</ul></div><div class="pn" id="ea-bot-thai-3" hidden><h4>Kiểm tra hành vi EA</h4><ul>
+<li>Xem logic giao dịch trước khi chạy; tránh EA có thể làm vượt Daily Loss / Max Loss hoặc các hạn mức khác.</li>
+</ul></div><div class="pn" id="ea-bot-thai-4" hidden><h4>Tóm tắt</h4><ul>
+<li>Được dùng trên mọi loại tài khoản (Customize cần Add-On). Cấm: khai thác lag server, HFT, latency arbitrage. Tổng vốn các tài khoản chạy EA tối đa $400,000.</li>
+</ul></div><div class="pn" id="ea-bot-thai-5" hidden><h4>FAQ</h4><ul>
+<li><b>EA trên Customize?</b> Được, với EA/Bot Add-On.</li>
+<li><b>Tài khoản thường mặc định dùng EA?</b> Có.</li>
+<li><b>Dùng EA là bị loại?</b> Không, nếu tuân thủ luật.</li>
+<li><b>Bot HFT / latency arbitrage?</b> Bị cấm.</li>
+</ul></div></div></details>
+<details class="it" id="t-vpn-vps-ip-address-thai"><summary>VPN, VPS &amp; địa chỉ IP<small>Được phép nếu chỉ trader dùng tài khoản</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="vpn-vps-ip-address-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-1">Luật</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="vpn-vps-ip-address-thai-6">FAQ</button></div><div class="pn" id="vpn-vps-ip-address-thai-0"><h4>VPN / VPS / IP là gì?</h4><ul>
+<li>VPN: kết nối mã hóa, đổi IP hiển thị. VPS: máy chủ thuê (data centre) để chạy MT5 hoặc EA 24/7, có IP riêng. IP: địa chỉ của thiết bị trên mạng; đổi khi đổi Wi-Fi, 4G hoặc VPN. Chỉ đổi IP thì không tự động là vi phạm.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-1" hidden><h4>Luật</h4><ul>
+<li>Được dùng VPN và VPS để kết nối và giao dịch. Không được dùng để gian lận, trốn thuế, sai phạm hoặc che giấu hoạt động. Trader phải là chủ thật, giữ kín đăng nhập, không ai khác giao dịch. Không dùng VPN để lách luật, giấu tài khoản liên kết hoặc hedge chéo. Công ty có thể kiểm tra và xử lý.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-2" hidden><h4>Cách dùng</h4><ul>
+<li>Hệ thống thấy IP của máy chủ VPN/VPS. Chấp nhận khi dùng để kết nối ổn định, không phải để che giấu.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Được phép: chủ tài khoản dùng VPN/VPS cho kết nối ổn định hoặc chạy EA; IP thay đổi → không vi phạm.</li>
+<li>Không được: tài khoản A giao dịch bình thường, tài khoản B (cùng người kiểm soát) đánh ngược để bù trừ qua VPN; giấu việc các tài khoản liên kết; hedge chéo. Ý định là yếu tố quyết định.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-4" hidden><h4>Chính sách</h4><ul>
+<li>Không cấm. Không được: chia sẻ đăng nhập, để người khác giao dịch, che danh tính/né xác minh, hedge chéo tài khoản. Công ty có thể kiểm tra và yêu cầu xác minh; có thể thay đổi luật.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-5" hidden><h4>Nên / không nên</h4><ul>
+<li>Nên: dùng hợp pháp, là chủ tài khoản, bảo mật đăng nhập, tuân thủ luật, hợp tác xác minh.</li>
+<li>Không nên: chia sẻ tài khoản/đăng nhập, để người khác giao dịch, che gian lận hoặc né kiểm tra, hedge chéo.</li>
+</ul></div><div class="pn" id="vpn-vps-ip-address-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Dùng VPN/VPS khi giao dịch?</b> Được.</li>
+<li><b>Đổi IP = vi phạm?</b> Không tự động.</li>
+<li><b>Người khác giao dịch tài khoản của tôi?</b> Không.</li>
+<li><b>Dùng VPN để che danh tính/né xác minh?</b> Không.</li>
+<li><b>Dùng VPN để hedge chéo tài khoản?</b> Không.</li>
+</ul></div></div></details>
+<details class="it" id="t-trading-device-thai"><summary>Thiết bị giao dịch<small>Chỉ thiết bị của mình, không dùng chung</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="trading-device-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-5">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="trading-device-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="trading-device-thai-r">Mẫu trả lời</button></div><div class="pn" id="trading-device-thai-0"><h4>Thiết bị giao dịch là gì?</h4><ul>
+<li>Máy tính, tablet, điện thoại… dùng để truy cập tài khoản giao dịch. Mỗi trader dùng thiết bị của mình; dùng thiết bị để vào tài khoản người khác là vi phạm.</li>
+</ul></div><div class="pn" id="trading-device-thai-1" hidden><h4>Vì sao quản lý chặt?</h4><ul>
+<li>Công bằng và toàn vẹn tài khoản: mỗi tài khoản chỉ do chính trader dùng, không dùng chung thiết bị hay quyền truy cập, tránh làm sai lệch kết quả đánh giá.</li>
+</ul></div><div class="pn" id="trading-device-thai-2" hidden><h4>Luật dùng nhiều thiết bị</h4><ul>
+<li>Được: trader dùng các thiết bị của mình, luân phiên hoặc cùng lúc. Cấm: nhiều người dùng cùng một tài khoản từ các thiết bị khác nhau. Nền tảng có thể review việc dùng thiết bị.</li>
+</ul></div><div class="pn" id="trading-device-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Hợp lệ: chuyển giữa máy tính và điện thoại của mình trong ngày.</li>
+<li>Vi phạm: dùng chung thiết bị với người khác (kể cả gia đình, bạn bè, vợ/chồng); nhiều người giao dịch cùng tài khoản → review, blacklist.</li>
+</ul></div><div class="pn" id="trading-device-thai-4" hidden><h4>Chính sách và hình phạt</h4><ul>
+<li>Review tài khoản; đình chỉ hoặc blacklist thiết bị/tài khoản; giữ payout chờ review; các tài khoản liên quan bị review rủi ro nghiêm ngặt, có thể đóng vĩnh viễn.</li>
+</ul></div><div class="pn" id="trading-device-thai-5" hidden><h4>Cách tránh</h4><ul>
+<li>Chỉ dùng thiết bị của mình; không ai khác truy cập tài khoản; giữ kín đăng nhập; tự kiểm tra việc dùng thiết bị; liên hệ support nếu chưa rõ.</li>
+</ul></div><div class="pn" id="trading-device-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Nhiều thiết bị?</b> Được, nếu là của bạn và bạn tự giao dịch.</li>
+<li><b>Giao dịch trên thiết bị người khác?</b> Không khuyến khích, kể cả chỉ mở một lệnh.</li>
+<li><b>Cho bạn mượn tài khoản?</b> Không.</li>
+</ul></div><div class="pn" id="trading-device-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>You can trade from several of your own devices, but a device can&#x27;t be shared with another trader. The full rule is in our FAQ under Trading Device. If you have a question about your account, I&#x27;ll pass it to our Risk team and get back to you.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Risk Team.</p></div></div></details>
+<details class="it" id="t-prohibited-conduct-thai-trading-rules"><summary>Hành vi bị cấm<small>Từ chối payout, chấm dứt tài khoản, mất phí</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="prohibited-conduct-thai-trading-rules-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-2">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-3">Được phép</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-4">Cách tránh</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-5">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="prohibited-conduct-thai-trading-rules-6">FAQ</button></div><div class="pn" id="prohibited-conduct-thai-trading-rules-0"><h4>Hành vi bị cấm là gì?</h4><ul>
+<li>Hành động đi ngược tinh thần luật dù không phạm luật cụ thể: khai thác lỗi, độ trễ hoặc giá sai (kể cả arbitrage); dùng thông tin nội bộ; front-running; thao túng PC hoặc RC; hedge chéo tài khoản; giao dịch không thực tế hoặc giả tạo; hoạt động quá mức; HFT/tick trading khai thác độ trễ; spoofing; rủi ro kiểu cờ bạc; lạm dụng phần mềm tự động hoặc AI; chiến lược mua sẵn của bên thứ ba; giao dịch theo nhóm; copy lệnh để tối đa lãi ngày.</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-1" hidden><h4>Vì sao WMT có luật này?</h4><ul>
+<li>Lợi nhuận phải đến từ kỹ năng thật, không phải lỗi hệ thống hay mánh tài khoản. Ba nhóm cần lưu ý: khai thác lỗi hệ thống (giá, độ trễ, feed, điểm yếu kỹ thuật, setup chéo tài khoản, arbitrage); giấu lãi/lỗ để làm méo PC; hedge hoặc luân chuyển rủi ro giữa các tài khoản. Canh thời điểm vào lệnh để làm đẹp kết quả là vi phạm.</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-2" hidden><h4>Ví dụ</h4><ul>
+<li>Khai gian thông tin để qua xác minh; khai thác độ trễ, lỗi nền tảng hoặc feed; tạo hoạt động giả để thổi P&amp;L hoặc PC; lệnh đối nghịch giữa các tài khoản; mở lệnh ở tài khoản thứ hai để né trading interval; latency hoặc cross-account arbitrage; front-running bằng thông tin không công khai; spoofing (đặt lệnh lớn rồi hủy trước khi khớp); giao dịch kiểu cờ bạc (tài khoản $5,000 đặt rủi ro $5,000 cho một lệnh); tick scalping; lạm dụng AI/bot; copy lệnh để vốn thực tế vượt $400,000; thao túng PC.</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-3" hidden><h4>Những gì được phép (mục 16)</h4><ul>
+<li>Nhiều lệnh không bị cấm trừ khi quá mức/không thực tế hoặc lạm dụng khớp lệnh. Giao dịch có lãi được phép nếu hợp lệ. Được dùng nhiều chiến lược, khung thời gian, sản phẩm, điểm vào/ra trong khuôn khổ luật. Hedge trong một tài khoản được phép (trần 25%); hedge chéo bị cấm.</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-4" hidden><h4>Cách tránh</h4><ul>
+<li>Scalping được phép, tick scalping thì không; lãi scalping ≤ 40% tổng lãi. Hedge trong trần 25%. Không mở cùng mã ở tài khoản khác khi đang có lệnh lỗ. Giao dịch theo chiến lược và kế hoạch rủi ro, không vì mục tiêu lãi ngày hay PC. Không tăng khối lượng sau khi lỗ để gỡ.</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-5" hidden><h4>Cố tình vi phạm thì sao?</h4><ul>
+<li>Từ chối rút tiền dù tưởng đã đủ điều kiện; tiền liên quan có thể bị tịch thu; đóng tài khoản; có thể từ chối tài khoản sau này; phí đã trả có thể mất; có thể không cấp tài khoản Funded. Trường hợp vô ý có thể xử lý khác. Hoạt động trên tài khoản Funded cũng bị review (có thể bị trừ lãi).</li>
+</ul></div><div class="pn" id="prohibited-conduct-thai-trading-rules-6" hidden><h4>FAQ (chọn lọc)</h4><ul>
+<li><b>Scalping được không?</b> Được; lệnh mở và đóng trong vòng dưới 2 phút bị tính; scalping P/L và lãi scalping mỗi loại ≤ 40%.</li>
+<li><b>Phải đóng đúng 2 phút?</b> Không, quản lý theo setup, không theo đồng hồ.</li>
+<li><b>Tick scalping?</b> Bị cấm; xét cả mô thức, không chỉ một lệnh ngắn.</li>
+<li><b>Khung thời gian nhỏ / nhiều lệnh mỗi ngày?</b> Được, trừ khi quá mức hoặc khai thác.</li>
+<li><b>Thua liên tiếp?</b> Được; cố tình lỗ để chỉnh PC là thao túng (ví dụ lãi $2,000 rồi cố tình lỗ $500).</li>
+<li><b>Đóng từng phần / chia lệnh đóng qua nhiều ngày / để lệnh nhỏ qua đêm để dời lãi?</b> Bị review như dấu hiệu thao túng PC.</li>
+<li><b>Hedge để giữ lãi sang ngày sau, hoặc giữa hai tài khoản (kể cả bên thứ ba)?</b> Không.</li>
+<li><b>Tài khoản A buy, B sell?</b> Vi phạm nếu dùng để hedge, bù trừ hoặc chuyển rủi ro.</li>
+<li><b>Cùng mã trên nhiều tài khoản?</b> Áp dụng Trading Interval (không mở khi đang có lệnh lỗ; chờ 1 giờ sau khi đóng lỗ).</li>
+<li><b>Giá trễ / lỗi nền tảng?</b> Cố tình khai thác bị cấm; lỗi vô ý không phải vi phạm.</li>
+<li><b>Arbitrage (latency, one-leg, two-leg, chéo tài khoản, giữa các broker)?</b> Bị cấm.</li>
+<li><b>Tự động hóa?</b> Không cấm; lạm dụng để làm méo khớp lệnh hoặc né hạn mức thì bị cấm.</li>
+<li><b>Tăng khối lượng sau khi lỗ?</b> Không, đó là kiểu cờ bạc.</li>
+<li><b>Chưa chắc?</b> Đừng thử; xem luật hoặc hỏi.</li>
+</ul></div></div></details>
+<div class="grp" id="g-payout">Payout</div>
+<details class="it" id="t-reward-thai"><summary>Reward<small>Các mức reward, hình phạt và FAQ</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="reward-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-4">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-5">Điều kiện</button><button type="button" role="tab" aria-selected="false" data-p="reward-thai-6">FAQ</button></div><div class="pn" id="reward-thai-0"><h4>Reward là gì?</h4><ul>
+<li>Phần lợi nhuận trader nhận khi request payout theo điều khoản chia lãi của tài khoản; khác nhau theo loại tài khoản, luật và số lần payout. Kiểm tra trước khi request. WMT không đảm bảo lợi nhuận hay thu nhập.</li>
+</ul></div><div class="pn" id="reward-thai-1" hidden><h4>Vì sao quan trọng?</h4><ul>
+<li>Chia lãi để thưởng cho hiệu quả và kỷ luật; tuân thủ luật đều đặn giúp reward được duy trì.</li>
+</ul></div><div class="pn" id="reward-thai-2" hidden><h4>Cách tính</h4><ul>
+<li>Tùy gói và luật (Daily/Max Loss, target, RC, PC).</li>
+<li>Instant (mua từ 26/11/2026, 10:30 GMT-7): 50% payout 1–3, 75% payout 4–5, 90% từ payout 6.</li>
+<li>Vi phạm RC → 20% và quy trình reactivate. PC 20–30% → 10%.</li>
+<li>Challenge Phase 1: target 10%, PC 30%, leverage 1:100. Funded: 90%, RC 1%, leverage 1:10.</li>
+<li>NoPC: tài khoản lãi $1,000 thì mỗi idea tối đa $400 (40%).</li>
+</ul></div><div class="pn" id="reward-thai-3" hidden><h4>Ví dụ</h4><ul>
+<li>Instant vi phạm RC → reactivate với 20%; các mức 50/75/90; 510Zero 10% khi lãi dưới 6% (Thái Lan/Indonesia: 8%); luật Challenge Phase 1; Funded 90% với RC 1%.</li>
+</ul></div><div class="pn" id="reward-thai-4" hidden><h4>Không đủ điều kiện thì sao?</h4><ul>
+<li>Instant vi phạm RC → reactivate, reward lần sau 20%. PC &gt; 30% → chưa payout đến khi chỉnh. Challenge chưa đạt target/PC/luật → không có tài khoản Funded. Funded vi phạm RC 1% → chấm dứt, không reset. NoPC → reset hoặc reactivate tùy điều kiện.</li>
+</ul></div><div class="pn" id="reward-thai-5" hidden><h4>Đáp ứng điều kiện</h4><ul>
+<li>Challenge Phase 1: Daily 3%, Max 6%, target 10%, PC 30%, không RC, 1:100 – tuân thủ để qua và lên Funded. (Các gói khác kiểm tra tương tự.)</li>
+<li>Funded: 90%; giữ RC trong 1%, tuân thủ luật, Daily 3% / Max 6%. Kiểm tra điều kiện trước khi request.</li>
+</ul></div><div class="pn" id="reward-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Vi phạm RC có còn được trả?</b> Instant (Customize, 51010, 510Zero): reactivate với reward tối đa 20%, rồi về lịch thường. Funded vi phạm RC 1%: chấm dứt, không reset/reactivate.</li>
+<li><b>Instant có PC dưới 20%?</b> 50% (1–3), 75% (4–5), 90% (6+) nếu tuân thủ luật.</li>
+<li><b>PC 20–30%?</b> 10% (Promotion Profit Consistency).</li>
+<li><b>PC trên 30%?</b> Không được payout. Trader giao dịch tiếp đến khi PC về trong giới hạn.</li>
+<li><b>510Zero có target?</b> Không; lãi dưới 6% (Thái Lan/Indonesia: 8%) → 10%; trên ngưỡng → các mức 50/75/90; PC ≤ 20%.</li>
+<li><b>NoPC cần PC?</b> Không; target 6%, một idea ≤ 40% tổng lãi; reward 50/75/90.</li>
+<li><b>Challenge có mấy phase?</b> Một: Daily 3%, Max 6%, target 10%, PC 30%, không RC, 1:100.</li>
+<li><b>Reward Funded?</b> 90%; Daily 3%, Max 6%, RC 1%, leverage 1:10 (tới 1:100); vi phạm RC → chấm dứt.</li>
+</ul></div></div></details>
+<details class="it" id="t-request-payout-thai"><summary>Request payout<small>Profit Request → Wallet → rút tiền</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="request-payout-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-2">Cách làm</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-3">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-4">Điều kiện</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-5">Trước &amp; sau</button><button type="button" role="tab" aria-selected="false" data-p="request-payout-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="request-payout-thai-r">Mẫu trả lời</button></div><div class="pn" id="request-payout-thai-0"><h4>Request Payout là gì?</h4><ul>
+<li>Yêu cầu nhận lợi nhuận từ tài khoản giao dịch. Cần đạt target, tuân thủ luật, xong KYC. Gửi ở mục Profit Request trên WMT Dashboard. Được duyệt thì reward vào Wallet; rút về phương thức thanh toán là bước thứ hai riêng.</li>
+</ul></div><div class="pn" id="request-payout-thai-1" hidden><h4>Vì sao phải kiểm tra trước?</h4><ul>
+<li>Xác nhận đạt target, đúng luật, KYC đã duyệt, đã thêm phương thức thanh toán, hiểu Profit Sharing Rule, số tiền đủ điều kiện và thông tin tài khoản – nếu không sẽ bị từ chối hoặc chậm.</li>
+</ul></div><div class="pn" id="request-payout-thai-2" hidden><h4>Cách request</h4><ol>
+<li>Vào tài khoản WMT. 2. Dashboard → Profit Request. 3. Chọn tài khoản đủ điều kiện. 4. Kiểm tra thông tin → Submit. Duyệt trong 24 giờ làm việc → Approved hoặc Rejected. Reward được duyệt vào Wallet.</li>
+</ol></div><div class="pn" id="request-payout-thai-3" hidden><h4>Ví dụ: 51010 $100K</h4><ul>
+<li>Target 10%, đạt 12%. Daily 5%, Max 10%, PC &lt; 20%, RC 0/2 lần cảnh báo – đều đạt. Lãi $12,000 × 50% = $6,000 có thể rút. Trader rút $5,000 (trong khoảng tối thiểu $50 / tối đa $10,000), xử lý trong 24 giờ làm việc.</li>
+</ul></div><div class="pn" id="request-payout-thai-4" hidden><h4>Điều kiện payout</h4><ul>
+<li>Payout đầu: không cần Quest. Từ lần thứ hai: hoàn thành Quest trước khi request.</li>
+<li>Xử lý 24 giờ kể từ 11/9/2026 (giờ Vancouver, UTC-7); trễ thì được tặng gói miễn phí ($10K–$100K tùy gói gốc).</li>
+<li>Wallet: tối thiểu $50, tối đa $10,000 mỗi giao dịch, 24 giờ làm việc, Bank / Crypto / Rise / Volet.</li>
+</ul></div><div class="pn" id="request-payout-thai-5" hidden><h4>Trước và sau</h4><ul>
+<li>Trước: target, luật, KYC, phương thức thanh toán, Profit Sharing Rule, số tiền đủ điều kiện → Submit.</li>
+<li>Sau khi duyệt: kiểm tra Wallet và Withdrawable Balance → chọn phương thức → nhập số tiền → xem phí → xác nhận.</li>
+</ul></div><div class="pn" id="request-payout-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Đạt target là request ngay?</b> Chỉ khi đúng luật/tuân thủ.</li>
+<li><b>KYC trước?</b> Có. Phương thức thanh toán trước? Có. Xác nhận Profit Sharing Rule? Có. Bỏ qua kiểm tra luật? Không.</li>
+<li><b>Payout đầu cần Quest?</b> Không. Các lần sau? Có, từ lần 2.</li>
+<li><b>Duyệt rồi có tự rút?</b> Không, rút từ Wallet.</li>
+<li><b>Rút tối thiểu/tối đa?</b> $50 / $10,000 mỗi giao dịch. Phương thức? Bank, Crypto, Rise, Volet.</li>
+<li><b>Thời gian rút?</b> Tối đa 24 giờ làm việc. Phí? Có, tùy phương thức.</li>
+</ul></div><div class="pn" id="request-payout-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>To request a payout: make sure KYC is verified and a payment method is added, then go to Dashboard → Profit Request, choose the eligible account and submit. It&#x27;s reviewed within 24 working hours. Once approved the reward goes to your wallet, and you withdraw from there separately ($50 minimum, $10,000 per transaction).</p><button class="cp" type="button">Copy</button></div></div></div></details>
+<details class="it" id="t-payout-reject-pending-thai"><summary>Payout pending hoặc bị từ chối<small>Pending không phải bị từ chối; lý do và bước tiếp theo</small></summary><div class="bd"><div class="tb" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="payout-reject-pending-thai-0">Là gì</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-1">Tại sao</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-2">Kiểm tra</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-3">Nên làm gì</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-4">Ví dụ</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-5">Chính sách</button><button type="button" role="tab" aria-selected="false" data-p="payout-reject-pending-thai-6">FAQ</button><button type="button" role="tab" class="rt" aria-selected="false" data-p="payout-reject-pending-thai-r">Mẫu trả lời</button></div><div class="pn" id="payout-reject-pending-thai-0"><h4>Pending và Rejected nghĩa là gì?</h4><ul>
+<li>Pending: đang review theo Trading Rules và tiêu chuẩn rủi ro; không phải bị từ chối, kể cả quá 24 giờ.</li>
+<li>Rejected: review phát hiện vi phạm luật giao dịch, rủi ro hoặc hành vi bị cấm (kể cả cố tình lách luật). Các mục kiểm tra: trading interval, scalping, hedge, hành vi bị cấm khác.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-1" hidden><h4>Vì sao?</h4><ul>
+<li>Hệ thống hoặc Risk Team đối chiếu với Payout Conditions và Trading Rules; trader có thể được yêu cầu cung cấp thêm thông tin. Kết quả từ chối gửi qua email kèm giải thích; đối chiếu với lịch sử giao dịch của mình.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-2" hidden><h4>Cách kiểm tra</h4><ul>
+<li>Trước khi request: xác nhận Payout Conditions, Trading Rules, không có hành vi bị cấm; nhờ WMT kiểm tra phong cách giao dịch nếu chưa chắc. Pending = chờ review. Rejected = email có lý do. Không thấy email hoặc cần giải thích → liên hệ CS qua các kênh CS mà quốc gia của trader hỗ trợ.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-3" hidden><h4>Nên làm gì?</h4><ul>
+<li>Payout xử lý trong 24 giờ. Quá 24 giờ vẫn Pending → Risk Team cần review và quyết định (không phải từ chối). Phát hiện vi phạm → từ chối; email ghi lý do và cách khiếu nại.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-4" hidden><h4>Ví dụ</h4><ul>
+<li>Pending quá 24 giờ có thể vẫn đang review; xem email để biết lý do và cách khiếu nại; chỉ bị từ chối khi phát hiện vi phạm.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-5" hidden><h4>Điều gì xảy ra?</h4><ul>
+<li>Risk Team có thể yêu cầu thông tin hoặc phỏng vấn. Đạt target không đảm bảo được duyệt (xét lịch sử và mức tuân thủ). Từ chối qua email có lý do và cách khiếu nại; liên hệ WMT để khiếu nại.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-6" hidden><h4>FAQ</h4><ul>
+<li><b>Pending = bị từ chối?</b> Không.</li>
+<li><b>Đạt target = được duyệt?</b> Chưa chắc.</li>
+<li><b>Risk Team kiểm tra gì?</b> Lịch sử giao dịch và mức tuân thủ – gửi thông tin được yêu cầu sớm.</li>
+<li><b>Bị từ chối – request lại được không?</b> Đọc lý do trong email, xử lý trước; liên hệ WMT để biết chi tiết.</li>
+<li><b>Mất bao lâu?</b> Từ 11/9/2026, trong 24 giờ không tính cuối tuần.</li>
+</ul></div><div class="pn" id="payout-reject-pending-thai-r" hidden><h4>Mẫu trả lời gửi trader (tiếng Anh)</h4><div class="tpl"><p>Your payout request is still under review; pending doesn&#x27;t mean it has been rejected. Requests are normally processed within 24 working hours (weekends excluded), but it can take longer if the Risk Team needs more information or an interview. You&#x27;ll receive an email with the result. If the request is rejected, the email lists the reason and the appeal steps; please share a screenshot if anything is unclear and I&#x27;ll pass your questions to the Risk Team.</p><button class="cp" type="button">Copy</button></div><p class="esc"><b>Chuyển tiếp:</b> Pending quá 24 giờ làm việc → Risk Team (kiểm tra cam kết tặng gói). Khiếu nại từ chối → Risk Team.</p></div></div></details>
+    </div>
+  </div>
+</div></section>
+<section class="sec" id="escalate"><div class="w">
+  <h2>Khi nào chuyển tiếp</h2>
+  <p class="lead">CS chỉ truyền tải thông tin. Mọi câu hỏi về tài khoản cụ thể, thị trường hay chart phải hỏi Risk Team trước khi reply.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Tình huống</th><th>CS làm được</th><th>Chuyển cho</th></tr></thead>
+    <tbody>
+      <tr><td>Vi phạm daily hoặc max loss</td><td>Giải thích rule, hướng khách xem FAQ. Không tính toán</td><td>Risk Team cho mọi câu trả lời về tài khoản cụ thể</td></tr>
+      <tr><td>Payout pending quá 24 giờ làm việc</td><td>Kiểm tra Risk có yêu cầu thông tin/phỏng vấn không</td><td>Risk Team; đánh dấu cho cam kết tặng gói</td></tr>
+      <tr><td>Payout bị từ chối, trader khiếu nại</td><td>Xin email từ chối</td><td>Risk Team review thêm</td></tr>
+      <tr><td>Trader nhờ kiểm tra trước interval / scalping / hedge</td><td>Xác nhận chỉ được 1 lần mỗi profile</td><td>Risk Team</td></tr>
+      <tr><td>Vi phạm RC lần đầu: reset hay reactivate</td><td>Hướng khách xem FAQ</td><td>Risk Team áp dụng lựa chọn</td></tr>
+      <tr><td>Nghi dùng chung thiết bị, hedge chéo, arbitrage</td><td>Không xác nhận hay phủ nhận vi phạm</td><td>Risk Team</td></tr>
+      <tr><td>Khách hỏi "làm vậy đúng không", hoặc hỏi về thị trường, chart</td><td>Không khẳng định đúng/sai; hướng khách xem FAQ</td><td>Risk Team trước khi reply</td></tr>
+      <tr><td>Không có email xác minh hoặc email thanh toán</td><td>Làm theo checklist</td><td>Risk Team, kèm email đã đăng ký</td></tr>
+      <tr><td>Request Funded quá 72 giờ</td><td>Xác nhận đã gửi</td><td>Risk Team</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Mọi trường hợp chuyển tiếp chỉ chuyển cho Team Risk.</p>
+</div></section>
+
+
+
+<style>
+.ft{background:var(--teal);color:var(--on);padding:36px 0}
+.ft .w{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.ft a{color:var(--on)}.ft b{color:var(--on);margin-right:auto}
+</style>
+<footer class="ft"><div class="w">
+  <b>Cẩm nang CS WeMasterTrade · Nội bộ</b>
+  <a href="https://my.wemastertrade.com/">Dashboard</a>
+  <a href="#top">Lên đầu trang</a>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const usd=n=>isFinite(n)?'$'+Math.round(n).toLocaleString('en-US'):'–';
+function loss(){
+  const ib=+$('ib').value,[d,m]=$('pk').value.split(',').map(Number);
+  const ref=Math.max(+$('cb').value||ib,+$('ce').value||ib),al=ib*d/100;
+  $('o-dl').textContent=usd(al);$('o-day').textContent=usd(ref-al);$('o-max').textContent=usd(ib*(1-m/100));
+}
+function sched(n){return n<=3?50:n<=5?75:90}
+function rw(){
+  const mk=+$('mk').value,b=+$('bd').value,t=+$('tp').value,n=Math.max(1,Math.floor(+$('pn').value||1)),k=$('rk').value,ib=+$('rib').value;
+  if(!(t>0)){['o-pc','o-rate','o-amt'].forEach(i=>$(i).textContent='–');return}
+  const pc=b/t*100;$('o-pc').textContent=pc.toFixed(1)+'%';
+  let r,why='';
+  if(k==='fund'){r=90;why='Tài khoản Funded: 90%, payout mỗi 7 ngày.'}
+  else if(k==='nopc'){r=sched(n);why='NoPC không có luật PC; idea lớn nhất phải ≤ 40% tổng lãi và đạt target 6%.'}
+  else if(k==='zero'){
+    if(pc>20){r=null;why='510Zero yêu cầu PC ≤ 20%.'}
+    else if(ib>0&&t/ib<mk/100){r=10;why='510Zero: lãi dưới '+mk+'% Initial Balance nhận 10%.'}
+    else{r=sched(n);why='510Zero: lãi từ '+mk+'% trở lên, theo lịch chuẩn.'}
+  } else {
+    if(pc>30){r=null;why='PC trên 30%: chưa được payout.'}
+    else if(pc>=20){r=10;why='PC 20–30%: được payout ở mức 10%.'}
+    else{r=sched(n);why='PC dưới 20%: payout 1–3 nhận 50%, 4–5 nhận 75%, từ 6 nhận 90%.'}
+  }
+  $('o-rate').textContent=r==null?'Chưa đủ điều kiện':r+'%';
+  $('o-amt').textContent=r==null?'–':usd(t*r/100);
+  $('o-why').textContent=why+' Giả định không bị phạt RC, interval hay scalping.';
+}
+['ib','pk','cb','ce'].forEach(i=>$(i).addEventListener('input',loss));
+['bd','tp','pn','rk','rib','mk'].forEach(i=>$(i).addEventListener('input',rw));
+loss();rw();
+document.querySelectorAll('.tabs button').forEach(bt=>bt.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===bt));
+  $('p-loss').hidden=bt.dataset.t!=='loss';$('p-rw').hidden=bt.dataset.t!=='rw';
+}));
+const items=[...document.querySelectorAll('.it')];
+function showTab(btn){
+  const tb=btn.closest('.tb');
+  tb.querySelectorAll('button').forEach(x=>{const on=x===btn;x.setAttribute('aria-selected',on);document.getElementById(x.dataset.p).hidden=!on});
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.tb button');if(b)showTab(b)});
+function search(){
+  const q=$('q').value.trim().toLowerCase();let hit=null,n=0;
+  items.forEach(el=>{
+    const ok=!q||el.textContent.toLowerCase().includes(q);
+    el.classList.toggle('hide',!ok);
+    if(ok&&q){n++;if(!hit)hit=el}
+    if(q&&ok){
+      el.open=true;
+      const pn=[...el.querySelectorAll('.pn')].find(x=>x.textContent.toLowerCase().includes(q));
+      if(pn){const b=el.querySelector('.tb button[data-p="'+pn.id+'"]');if(b)showTab(b)}
+    } else if(!q) el.open=false;
+  });
+  document.querySelectorAll('.grp').forEach(g=>g.classList.toggle('hide',!!q));
+  $('nores').classList.toggle('hide',!q||n>0);
+  return hit;
+}
+function go(){const h=search();if(h)h.scrollIntoView({block:'start'});else if($('q').value.trim()){const t=$('q').value.trim().toLowerCase();const s=[...document.querySelectorAll('.box,#ref')].find(e=>e.textContent.toLowerCase().includes(t));(s||$('kb')).scrollIntoView({block:'start'})}}
+let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(search,200)});
+$('sf').addEventListener('submit',e=>{e.preventDefault();go()});
+document.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{$('q').value=b.dataset.q;go()}));
+$('openall').addEventListener('click',()=>items.forEach(d=>d.open=true));
+$('closeall').addEventListener('click',()=>items.forEach(d=>d.open=false));
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('.cp');if(!b)return;
+  const txt=b.parentElement.querySelector('p').textContent;
+  try{await navigator.clipboard.writeText(txt);b.textContent='Đã copy'}catch(_){const r=document.createRange();r.selectNodeContents(b.parentElement.querySelector('p'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Đã chọn'}
+  setTimeout(()=>b.textContent='Copy',1600);
+});
+}
+</script>
+</body>
+</html>
